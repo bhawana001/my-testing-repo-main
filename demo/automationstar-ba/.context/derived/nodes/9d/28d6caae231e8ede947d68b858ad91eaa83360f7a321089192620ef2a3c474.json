@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"A seat that is already taken cannot be selected.","kind":"forbidden-presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"selection of a seat that is already taken"}}}

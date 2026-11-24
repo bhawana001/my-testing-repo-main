@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"\"Continue\" remains disabled while any chosen passenger does not have a seat.","kind":"forbidden-presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"an enabled \"Continue\" control while any chosen passenger has no seat"}}}

@@ -1,0 +1,1 @@
+{"label":"scenario","content":{"title":"Malformed email submission","intent":"Submitting notanemail with other identity values valid shows Enter a valid email and stays on About you.","case_type":"negative","derived":true,"technique_notes":"eqp malformed-vs-well-formed and negative formats/error-messages; strength=2 risk gate; no ceiling."}}

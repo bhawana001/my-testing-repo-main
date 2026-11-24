@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Continuing with any one required identity field omitted keeps About you active.","kind":"absolute","risk":"high","derived":true,"expected_answer":{"kind":"absolute","operator":"equals","operand":"About you","baseline":null}}}

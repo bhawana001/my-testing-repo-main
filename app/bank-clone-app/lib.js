@@ -21,3 +21,9 @@ export function titleize(slug) {
 export function articleHref(label) {
   return `${BASE}/article/${slugify(label)}`;
 }
+
+// Monthly amount to reach a goal, rounded up to the next cent so the goal is
+// always reached: (1000, 3) -> 333.34
+export function monthlySavings(goal, months) {
+  return Math.ceil((goal * 100) / months) / 100;
+}

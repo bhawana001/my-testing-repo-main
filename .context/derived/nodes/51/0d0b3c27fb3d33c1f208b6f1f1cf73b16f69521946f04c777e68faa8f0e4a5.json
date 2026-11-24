@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Back from Fund it returns to About you.","kind":"absolute","risk":"high","derived":true,"expected_answer":{"kind":"absolute","operator":"equals","operand":"About you","baseline":null}}}

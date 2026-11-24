@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Back from About you returns to Account type.","kind":"absolute","risk":"high","derived":true,"expected_answer":{"kind":"absolute","operator":"equals","operand":"Account type","baseline":null}}}

@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"The \"← Back\" control is available on every step after Account type.","kind":"presence","risk":"high","derived":true,"expected_answer":{"kind":"presence","operator":"exists","operand":"← Back control","baseline":null}}}

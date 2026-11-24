@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Passengers on the booking who are already checked in can view their boarding passes again.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"already checked-in passengers can open their boarding passes again from the same booking"}}}

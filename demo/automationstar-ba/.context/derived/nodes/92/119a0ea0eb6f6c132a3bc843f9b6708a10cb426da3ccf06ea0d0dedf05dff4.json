@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"\"Continue\" remains disabled until at least one passenger is chosen for check-in.","kind":"forbidden-presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"an enabled \"Continue\" control before any passenger is chosen for check-in"}}}

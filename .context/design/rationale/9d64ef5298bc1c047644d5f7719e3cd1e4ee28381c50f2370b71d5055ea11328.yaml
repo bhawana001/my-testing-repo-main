@@ -1,0 +1,9 @@
+anchor: ac-19
+combinatorial:
+  reason: (user-reach only), collapsed same-outcome product variations into parameters; no ceiling.
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: eqp product equivalence representatives High-Yield Savings, Everyday Savings, Money Market; state_flow transition; covering_array product × identity × navigation at strength=2 (user-reach only), collapsed same-outcome product variations into parameters; no ceiling.

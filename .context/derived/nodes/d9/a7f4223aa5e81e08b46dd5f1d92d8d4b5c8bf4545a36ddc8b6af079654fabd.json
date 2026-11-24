@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Continuing with email notanemail shows \"Enter a valid email\" beneath the email field.","kind":"absolute","risk":"high","derived":true,"expected_answer":{"kind":"absolute","operator":"equals","operand":"Enter a valid email","baseline":null}}}

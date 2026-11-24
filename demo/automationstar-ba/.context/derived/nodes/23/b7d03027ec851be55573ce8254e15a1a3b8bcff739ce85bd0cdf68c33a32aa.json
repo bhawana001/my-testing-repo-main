@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"After the check-in window closes, the page shows \"Online check-in has closed for this booking. Please go to the airport check-in desk.\"","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"Online check-in has closed for this booking. Please go to the airport check-in desk."}}}

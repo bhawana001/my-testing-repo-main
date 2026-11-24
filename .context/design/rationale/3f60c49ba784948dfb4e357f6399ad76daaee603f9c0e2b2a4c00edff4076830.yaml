@@ -1,0 +1,9 @@
+anchor: ac-38
+combinatorial:
+  reason: (user-reach), same outcome across selected products; no ceiling.
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: state_flow back navigation, source AC-B3; covering_array strength=2 (user-reach), same outcome across selected products; no ceiling.

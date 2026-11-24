@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Each chosen passenger must provide a passport number before check-in can continue.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"forall","operand":"every chosen passenger has a passport number that must be provided"}}}

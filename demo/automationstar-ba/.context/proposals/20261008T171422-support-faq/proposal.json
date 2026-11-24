@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "read_basis": "sha256:6d9d6c2c192ef070d9b89d2b40a66442587254359d5c9bce243aca43a17494e2",
+  "source": {
+    "source_id": "support-faq",
+    "source_cid": "sha256:6b85acd0efac6cb2bb3a7b5fd8b6c9f88419f7aaaaa935b4bb9338e54a069503"
+  },
+  "use_cases": [
+    {
+      "temp_ref": "n1",
+      "title": "Check in booked passengers online",
+      "description": "A passenger retrieves an existing booking using the 6-character booking reference and last name on the booking, completes online check-in only during the stated 24-hours-before to 1-hour-before departure window, can choose a seat for free once check-in is open, must meet the stated passport-validity requirement of at least 6 months after the trip ends, and can check in only the ready travellers now while leaving other travellers on the same booking to check in later.",
+      "summary": "Check in selected passengers from an existing booking online.",
+      "actors": [
+        "passenger"
+      ],
+      "value": "Lets passengers complete pre-departure check-in remotely while validating booking access, seat choice, and traveller readiness.",
+      "risk": "high",
+      "cite": {
+        "anchor": "L6-L6",
+        "quote": "From 24 hours before your flight leaves, until 1 hour before it leaves."
+      },
+      "cites": [
+        {
+          "anchor": "L6-L6",
+          "quote": "From 24 hours before your flight leaves, until 1 hour before it leaves."
+        },
+        {
+          "anchor": "L9-L9",
+          "quote": "Your 6-character booking reference and the last name on the booking."
+        },
+        {
+          "anchor": "L12-L12",
+          "quote": "No. Once check-in is open, choosing a seat is free."
+        },
+        {
+          "anchor": "L15-L15",
+          "quote": "At least 6 months after your trip ends."
+        },
+        {
+          "anchor": "L18-L18",
+          "quote": "Yes. Check in whoever is ready now. The others can check in later from the same booking."
+        }
+      ],
+      "criteria": [
+        {
+          "text": "Online check-in is available only from 24 hours before departure until 1 hour before departure.",
+          "cite": {
+            "anchor": "L6-L6",
+            "quote": "From 24 hours before your flight leaves, until 1 hour before it leaves."
+          }
+        },
+        {
+          "text": "Booking lookup requires a 6-character booking reference and the last name on the booking.",
+          "cite": {
+            "anchor": "L9-L9",
+            "quote": "Your 6-character booking reference and the last name on the booking."
+          }
+        },
+        {
+          "text": "Once check-in is open, choosing a seat is free.",
+          "cite": {
+            "anchor": "L12-L12",
+            "quote": "No. Once check-in is open, choosing a seat is free."
+          }
+        },
+        {
+          "text": "Passport validity must extend at least 6 months after the trip ends.",
+          "cite": {
+            "anchor": "L15-L15",
+            "quote": "At least 6 months after your trip ends."
+          }
+        },
+        {
+          "text": "Passengers on the same booking can be checked in in separate sessions; travellers not ready now can check in later from the same booking.",
+          "cite": {
+            "anchor": "L18-L18",
+            "quote": "Yes. Check in whoever is ready now. The others can check in later from the same booking."
+          }
+        },
+        {
+          "text": "The boarding pass shows the exact boarding time and gate.",
+          "cite": {
+            "anchor": "L21-L21",
+            "quote": "45 minutes before departure. Your boarding pass shows the exact time and your gate."
+          }
+        }
+      ],
+      "depends_on_hint": [],
+      "matches_existing": {
+        "cid": "sha256:aec9ceeb2af13d863e088b07a2f4c5aec023fedf074f9ad5dee636339183c9e1"
+      }
+    }
+  ]
+}

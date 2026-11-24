@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"The boarding pass shows a boarding time that is 45 minutes before departure.","kind":"absolute","risk":"high","derived":true,"expected_answer":{"operator":"equals","operand":"boarding time is 45 minutes before departure"}}}

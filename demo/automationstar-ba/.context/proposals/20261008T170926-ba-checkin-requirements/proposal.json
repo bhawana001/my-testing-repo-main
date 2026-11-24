@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "read_basis": "sha256:0014576f3f30a1caa43157dee4fcbe189a99416d6bf5fd851fd6780b415d782e",
+  "source": {
+    "source_id": "ba-checkin-requirements",
+    "source_cid": "sha256:632fb860030954c415a6cd9ba0c36ab9afdea010b9b5872cd94073aa642ee2aa"
+  },
+  "use_cases": [
+    {
+      "temp_ref": "n1",
+      "title": "Check in booked passengers online",
+      "description": "A passenger finds an existing booking with a 6-character booking reference and case-insensitive last name, starts check-in only within the 24-hours-before to 60-minutes-before departure window, chooses at least one passenger, provides each chosen passenger's passport number, nationality, and expiry date with at least 6 months' validity after the last flight, assigns every chosen passenger a unique free Economy seat from the available map, confirms the dangerous-goods declaration, and completes online check-in so the selected passengers receive mobile boarding passes without going to an airport desk, while leaving any unselected passengers available to be checked in later from the same booking.",
+      "summary": "Check in selected passengers from an existing booking online.",
+      "actors": [
+        "passenger"
+      ],
+      "value": "Completes airport check-in remotely while collecting required travel details and assigning seats.",
+      "risk": "high",
+      "cite": {
+        "anchor": "L10-L10",
+        "quote": "A passenger with a booking can check in online, choose a seat for free and get a mobile boarding pass, without visiting an airport desk."
+      },
+      "cites": [
+        {
+          "anchor": "L10-L10",
+          "quote": "A passenger with a booking can check in online, choose a seat for free and get a mobile boarding pass, without visiting an airport desk."
+        },
+        {
+          "anchor": "L16-L16",
+          "quote": "The passenger finds their booking by entering a 6-character booking reference and their last name, then selecting \"Find my booking\". The last name is not case-sensitive."
+        },
+        {
+          "anchor": "L22-L22",
+          "quote": "Online check-in opens 24 hours before departure and closes 60 minutes before departure."
+        },
+        {
+          "anchor": "L28-L30",
+          "quote": "The passenger chooses who on the booking is checking in. \"Continue\" stays disabled until at least one passenger is chosen."
+        },
+        {
+          "anchor": "L29-L30",
+          "quote": "Each chosen passenger must give a passport number (8 or 9 letters and numbers), a nationality and a passport expiry date."
+        },
+        {
+          "anchor": "L34-L36",
+          "quote": "Seat selection is free once check-in is open. The Economy seat map shows rows 30 to 41."
+        },
+        {
+          "anchor": "L40-L40",
+          "quote": "Before completing check-in, the passenger must confirm that no one in their party is carrying dangerous goods. \"Check in\" stays disabled until they do."
+        },
+        {
+          "anchor": "L46-L46",
+          "quote": "Passengers who were not checked in can be checked in later from the same booking. Passengers who are already checked in can view their boarding passes again."
+        }
+      ],
+      "criteria": [
+        {
+          "text": "Booking lookup requires a 6-character booking reference plus last name, and last-name matching is case-insensitive.",
+          "cite": {
+            "anchor": "L16-L16",
+            "quote": "The passenger finds their booking by entering a 6-character booking reference and their last name, then selecting \"Find my booking\". The last name is not case-sensitive."
+          }
+        },
+        {
+          "text": "If either booking-lookup field is empty, the page shows \"Enter your booking reference and last name.\"",
+          "cite": {
+            "anchor": "L17-L17",
+            "quote": "If either field is empty, the page shows \"Enter your booking reference and last name.\""
+          }
+        },
+        {
+          "text": "If no booking matches both lookup values, the page shows \"We can't find a booking with those details. Check your booking reference and last name and try again.\" and does not reveal which value was wrong.",
+          "cite": {
+            "anchor": "L18-L18",
+            "quote": "If no booking matches both values, the page shows \"We can't find a booking with those details. Check your booking reference and last name and try again.\" The page must not reveal which of the two values was wrong."
+          }
+        },
+        {
+          "text": "Online check-in is available only from 24 hours before departure until 60 minutes before departure.",
+          "cite": {
+            "anchor": "L22-L22",
+            "quote": "Online check-in opens 24 hours before departure and closes 60 minutes before departure."
+          }
+        },
+        {
+          "text": "Before opening, the passenger cannot start check-in and the page names the flight, date, and exact opening time.",
+          "cite": {
+            "anchor": "L23-L23",
+            "quote": "Before the window opens, the passenger cannot start check-in. The page names the flight and date and says exactly when check-in opens, for example: \"Check-in for BX138 on Tue 20 Oct 2026 isn't open yet. It opens 24 hours before departure, at 02:20 on Mon 19 Oct 2026.\""
+          }
+        },
+        {
+          "text": "After the window closes, the page shows \"Online check-in has closed for this booking. Please go to the airport check-in desk.\"",
+          "cite": {
+            "anchor": "L24-L24",
+            "quote": "After the window closes, the page says \"Online check-in has closed for this booking. Please go to the airport check-in desk.\""
+          }
+        },
+        {
+          "text": "Continue stays disabled until at least one passenger is chosen for check-in.",
+          "cite": {
+            "anchor": "L28-L28",
+            "quote": "The passenger chooses who on the booking is checking in. \"Continue\" stays disabled until at least one passenger is chosen."
+          }
+        },
+        {
+          "text": "Each chosen passenger must provide passport number, nationality, and passport expiry date; passport number accepts 8 or 9 letters and numbers.",
+          "cite": {
+            "anchor": "L29-L29",
+            "quote": "Each chosen passenger must give a passport number (8 or 9 letters and numbers), a nationality and a passport expiry date."
+          }
+        },
+        {
+          "text": "A passport must remain valid for at least 6 months after the last flight on the booking, otherwise the page shows \"Your passport must be valid for at least 6 months after your trip\".",
+          "cite": {
+            "anchor": "L30-L30",
+            "quote": "The passport must be valid for at least 6 months after the last flight on the booking. Otherwise the page shows \"Your passport must be valid for at least 6 months after your trip\"."
+          }
+        },
+        {
+          "text": "Seat selection is free after check-in opens, and the Economy seat map includes rows 30 through 41.",
+          "cite": {
+            "anchor": "L34-L34",
+            "quote": "Seat selection is free once check-in is open. The Economy seat map shows rows 30 to 41."
+          }
+        },
+        {
+          "text": "Seats already taken cannot be selected, and two passengers on the same booking cannot be assigned the same seat.",
+          "cite": {
+            "anchor": "L35-L35",
+            "quote": "Seats that are already taken cannot be selected, and two passengers on the same booking cannot have the same seat."
+          }
+        },
+        {
+          "text": "Continue stays disabled until every chosen passenger has a seat.",
+          "cite": {
+            "anchor": "L36-L36",
+            "quote": "\"Continue\" stays disabled until every chosen passenger has a seat."
+          }
+        },
+        {
+          "text": "Before check-in can complete, the passenger must confirm that no one in the party is carrying dangerous goods, and \"Check in\" stays disabled until they do.",
+          "cite": {
+            "anchor": "L40-L40",
+            "quote": "Before completing check-in, the passenger must confirm that no one in their party is carrying dangerous goods. \"Check in\" stays disabled until they do."
+          }
+        },
+        {
+          "text": "Passengers not checked in yet remain eligible to be checked in later from the same booking.",
+          "cite": {
+            "anchor": "L46-L46",
+            "quote": "Passengers who were not checked in can be checked in later from the same booking. Passengers who are already checked in can view their boarding passes again."
+          }
+        }
+      ],
+      "depends_on_hint": []
+    },
+    {
+      "temp_ref": "n2",
+      "title": "View mobile boarding passes for checked-in passengers",
+      "description": "A passenger reopens the same booking after check-in and retrieves the stored mobile boarding passes for passengers who are already checked in, with each boarding pass showing the traveller's name, flight number, departure and arrival airports, date, departure time, boarding time, gate, seat, boarding group, and sequence number, and with boarding time fixed at 45 minutes before departure.",
+      "summary": "Reopen a booking to view existing mobile boarding passes.",
+      "actors": [
+        "passenger"
+      ],
+      "value": "Lets travellers re-access essential travel documents without repeating check-in or visiting an airport desk.",
+      "risk": "med",
+      "cite": {
+        "anchor": "L10-L10",
+        "quote": "A passenger with a booking can check in online, choose a seat for free and get a mobile boarding pass, without visiting an airport desk."
+      },
+      "cites": [
+        {
+          "anchor": "L10-L10",
+          "quote": "A passenger with a booking can check in online, choose a seat for free and get a mobile boarding pass, without visiting an airport desk."
+        },
+        {
+          "anchor": "L44-L45",
+          "quote": "After check-in, each passenger gets a boarding pass showing their name, flight number, departure and arrival airports, date, departure time, boarding time, gate, seat, boarding group and sequence number."
+        },
+        {
+          "anchor": "L45-L45",
+          "quote": "Boarding time is 45 minutes before departure."
+        },
+        {
+          "anchor": "L46-L46",
+          "quote": "Passengers who were not checked in can be checked in later from the same booking. Passengers who are already checked in can view their boarding passes again."
+        }
+      ],
+      "criteria": [
+        {
+          "text": "Each boarding pass shows name, flight number, departure and arrival airports, date, departure time, boarding time, gate, seat, boarding group, and sequence number.",
+          "cite": {
+            "anchor": "L44-L44",
+            "quote": "After check-in, each passenger gets a boarding pass showing their name, flight number, departure and arrival airports, date, departure time, boarding time, gate, seat, boarding group and sequence number."
+          }
+        },
+        {
+          "text": "Boarding time is 45 minutes before departure.",
+          "cite": {
+            "anchor": "L45-L45",
+            "quote": "Boarding time is 45 minutes before departure."
+          }
+        },
+        {
+          "text": "Passengers who are already checked in can view their boarding passes again.",
+          "cite": {
+            "anchor": "L46-L46",
+            "quote": "Passengers who were not checked in can be checked in later from the same booking. Passengers who are already checked in can view their boarding passes again."
+          }
+        }
+      ],
+      "depends_on_hint": [
+        "n1"
+      ]
+    }
+  ]
+}

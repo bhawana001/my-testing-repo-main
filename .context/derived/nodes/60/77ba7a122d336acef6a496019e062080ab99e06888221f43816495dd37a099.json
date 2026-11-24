@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"The stepper identifies the currently active application step.","kind":"presence","risk":"high","derived":true,"expected_answer":{"kind":"presence","operator":"exists","operand":"current-step indication on the active step","baseline":null}}}

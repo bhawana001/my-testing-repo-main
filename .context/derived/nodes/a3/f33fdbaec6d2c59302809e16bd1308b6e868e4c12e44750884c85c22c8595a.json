@@ -1,0 +1,1 @@
+{"label":"scenario","content":{"title":"Back from Fund it","intent":"Back on Fund it returns to About you.","case_type":"edge","derived":true,"technique_notes":"state_flow backward transition on third step; strength=2 risk gate, no ceiling."}}

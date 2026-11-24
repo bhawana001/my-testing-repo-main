@@ -1,0 +1,9 @@
+anchor: ac-12
+combinatorial:
+  reason: 'Techniques: boundary value analysis and temporal for the pre-opening edge of the 24-hours-before to 60-minutes-before window; state/flow because the booking is gated from entering the check-in steps. This uses the provided not-open-yet booking data (LM2R9D / Patel), so no extra combinatorial sweep was needed.'
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: 'Techniques: boundary value analysis and temporal for the pre-opening edge of the 24-hours-before to 60-minutes-before window; state/flow because the booking is gated from entering the check-in steps. This uses the provided not-open-yet booking data (LM2R9D / Patel), so no extra combinatorial sweep was needed.'

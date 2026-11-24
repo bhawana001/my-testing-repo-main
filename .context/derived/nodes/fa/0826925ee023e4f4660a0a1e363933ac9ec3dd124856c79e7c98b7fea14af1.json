@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"The primary button reads \"Open account\" on the Review step.","kind":"absolute","risk":"high","derived":true,"expected_answer":{"kind":"absolute","operator":"equals","operand":"Open account","baseline":null}}}

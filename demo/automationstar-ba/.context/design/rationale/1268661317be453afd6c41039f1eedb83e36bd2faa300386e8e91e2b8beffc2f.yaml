@@ -1,0 +1,9 @@
+anchor: ac-28
+combinatorial:
+  reason: 'Techniques: equivalence partitioning for successful booking lookup and case-insensitive last-name matching; boundary value analysis for the accepted passport-number lengths 8 and 9; state/flow for the multi-step check-in journey. Risk gate requested interaction strength 3 because the path touches data-loss, and covering_array degraded it to effective strength 2 because only two independent outcome-preserving inputs were swept. Kept combinations: (canonical case, 8), (canonical case, 9), (mixed-case, 8), (mixed-case, 9).'
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: 'Techniques: equivalence partitioning for successful booking lookup and case-insensitive last-name matching; boundary value analysis for the accepted passport-number lengths 8 and 9; state/flow for the multi-step check-in journey. Risk gate requested interaction strength 3 because the path touches data-loss, and covering_array degraded it to effective strength 2 because only two independent outcome-preserving inputs were swept. Kept combinations: (canonical case, 8), (canonical case, 9), (mixed-case, 8), (mixed-case, 9).'

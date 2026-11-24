@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Every completed application step is marked with a check in the stepper.","kind":"presence","risk":"high","derived":true,"expected_answer":{"kind":"presence","operator":"forall","operand":"completed step has a check mark","baseline":null}}}

@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"A six-digit ZIP is not accepted as an unmodified ZIP value.","kind":"forbidden-presence","risk":"high","derived":true,"expected_answer":{"kind":"forbidden-presence","operator":"exists","operand":"six-digit ZIP accepted as the entered ZIP value","baseline":null}}}

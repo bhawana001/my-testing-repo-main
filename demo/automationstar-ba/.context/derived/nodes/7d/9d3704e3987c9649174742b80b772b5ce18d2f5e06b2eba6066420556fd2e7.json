@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Each chosen passenger must provide a passport expiry date before check-in can continue.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"forall","operand":"every chosen passenger has a passport expiry date that must be provided"}}}

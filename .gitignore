@@ -16,3 +16,21 @@ tests/**/output-*/
 .testmuai/evidence/
 tests/variables.ci.json
 .testmuai/verify-logs/
+
+# Video edit projects (16 GB) stay local
+/videos/
+# Kane CLI replay caches and evidence anywhere
+**/output-*/
+**/.testmuai/evidence/
+**/.testmuai/tests/.testmuai/
+tests/**/.testmuai/
+.testmuai/*.log
+.testmuai/variables/
+# Playwright and MCP leftovers
+/test-results/
+.playwright-mcp/
+.playwright-cli/
+# Local Claude settings and installed skills (reinstall from skills-lock.json)
+.claude/settings.local.json
+.claude/skills/
+.agents/

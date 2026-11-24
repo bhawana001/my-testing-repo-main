@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Passengers on the booking who were not checked in remain eligible to be checked in later from the same booking.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"a later check-in path remains available for passengers on the same booking who were not yet checked in"}}}

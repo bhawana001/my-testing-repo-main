@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"The Economy seat map shows rows 30 through 41.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"forall","operand":"Economy seat-map rows 30 through 41 are shown"}}}

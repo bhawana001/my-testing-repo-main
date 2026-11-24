@@ -1,0 +1,1 @@
+{"label":"scenario","content":{"title":"Back from Review","intent":"Back on Review returns to Fund it.","case_type":"edge","derived":true,"technique_notes":"state_flow backward transition on fourth step; strength=2 risk gate, no ceiling."}}

@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"If no booking matches both lookup values, the page does not reveal whether the booking reference or the last name was wrong.","kind":"forbidden-presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"any message that identifies whether the booking reference or the last name was incorrect"}}}
