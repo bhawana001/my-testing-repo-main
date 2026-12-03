@@ -2,6 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   robots: { index: false, follow: false, nocache: true },
+  verification: { google: "9smqZ0DCSUEo374D0W2bjjBTwxNAtwZzKPpro7JYyjI" },
   title: "Real Evals: a testing playground of realistic web-app clones",
   description:
     "Realistic web-app clones across 8 industries with live UI flows and REST APIs, a playground for any kind of testing: functional, end-to-end, UI/visual, browser automation, API, performance and accessibility.",
