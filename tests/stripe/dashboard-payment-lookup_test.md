@@ -5,7 +5,7 @@ max_steps: 45
 tags: [stripe, payments, dashboard]
 ---
 
-# Stripey 9.5: Dashboard payment lookup
+# Chargewell 9.5: Dashboard payment lookup
 
 Catalog objective: find the latest payment in the dashboard and open its detail.
 Key assertion: the payment detail matches the amount and the paid status.

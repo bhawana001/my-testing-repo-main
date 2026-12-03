@@ -5,7 +5,7 @@ max_steps: 45
 tags: [phonepe, fintech, mandates]
 ---
 
-# PhonePey 21.2: Autopay mandate
+# Tapay 21.2: Autopay mandate
 
 Catalog objective: create a UPI autopay mandate for a service.
 Key assertion: the mandate is active with its cap amount.

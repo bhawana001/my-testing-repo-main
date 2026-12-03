@@ -5,7 +5,7 @@ max_steps: 45
 tags: [paytm, fintech, booking]
 ---
 
-# Paytem 20.5: Movie ticket
+# Rechargo 20.5: Movie ticket
 
 Catalog objective: book a movie seat and reach payment.
 Key assertion: the seat is locked with the correct show and price.

@@ -5,7 +5,7 @@ max_steps: 40
 tags: [american-express, banking, offers]
 ---
 
-# Amrex 25.4: Offers enrollment
+# Larkspur 25.4: Offers enrollment
 
 Catalog objective: add a merchant offer to the card.
 Key assertion: the offer shows as added.
@@ -14,7 +14,7 @@ Key assertion: the offer shows as added.
 Verify the page subtitle reads "0 added to •••• •••••• 41008" and the "Harbour Grocers" offer shows an "Add to card" button.
 
 ## Add the offer
-Click "Add to card" on "Harbour Grocers" and verify a green banner reads "Harbour Grocers offer added to Amrex Platinum."
+Click "Add to card" on "Harbour Grocers" and verify a green banner reads "Harbour Grocers offer added to Larkspur Platinum."
 
 ## Verify the offer is marked as added
 Verify the "Harbour Grocers" row in the catalogue now carries an "Added to card" badge instead of the button.

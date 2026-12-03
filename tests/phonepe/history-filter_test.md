@@ -5,7 +5,7 @@ max_steps: 40
 tags: [phonepe, fintech, history]
 ---
 
-# PhonePey 21.3: History filter
+# Tapay 21.3: History filter
 
 Catalog objective: filter the history by month and category.
 Key assertion: the filtered list matches both criteria.

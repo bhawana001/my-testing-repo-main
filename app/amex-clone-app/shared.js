@@ -1,16 +1,16 @@
 "use client";
-// Amrex (American Express) clone: a points balance that really goes down when
+// Larkspur (American Express) clone: a points balance that really goes down when
 // redeemed and comes back as a pending statement credit, scheduled payments that
 // hold the amount they were set for, disputes that open a case with a number,
 // and offers that move from available to added on the card.
 import { createStore, money } from "../clones/kit/store";
 
-export const BRAND = { name: "Amrex", slug: "amex", mark: "▰", home: "/amex-clone-app",
+export const BRAND = { name: "Larkspur", slug: "amex", mark: "▰", home: "/amex-clone-app",
   accent: "#006fcf", accentText: "#fff", bg: "#f2f7fc" };
 export const BASE = "/amex-clone-app";
 export { money };
 
-export const CARD = { name: "Amrex Platinum", number: "•••• •••••• 41008", holder: "Priya Nair" };
+export const CARD = { name: "Larkspur Platinum", number: "•••• •••••• 41008", holder: "Priya Nair" };
 
 /** Membership points redeem for statement credit at this rate. */
 export const CENTS_PER_POINT = 0.6;

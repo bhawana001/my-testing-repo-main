@@ -1,9 +1,9 @@
-# VO: Spec Driven Development using CLI (Britannic Airways check-in)
+# VO: Spec Driven Development using CLI (Skylark Airways check-in)
 
 Recording: ~/Downloads/"Kane CLI using British Airways.mp4" (3:51 raw, no audio). Target edit: about 4 to 5 min.
 Read each block as one take, with a 2 second pause between blocks. The edit will be cut to your voice.
 The "Screen" line says which part of the recording each block covers (raw time), for the edit only. Don't read it.
-The airline in the recording is Britannic Airways, a demo site I built for testing, so the VO never says British Airways.
+The airline in the recording is Skylark Airways, a demo site I built for testing, so the VO never says British Airways.
 
 ---
 
@@ -22,7 +22,7 @@ In this video, I give Kane CLI the spec for an airline's online check-in, and Ka
 ## 1. The spec
 Screen: raw 0:00 to 0:10 (ba-checkin-requirements.md)
 
-This is the spec for online check-in on Britannic Airways, a demo airline site I built for testing.
+This is the spec for online check-in on Skylark Airways, a demo airline site I built for testing.
 
 The spec lists numbered requirements, such as finding a booking with a six-character reference and a last name, the check-in window, passport rules and seat selection.
 

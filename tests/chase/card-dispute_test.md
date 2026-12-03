@@ -5,7 +5,7 @@ max_steps: 50
 tags: [chase, banking, disputes]
 ---
 
-# Chaise Bank 23.5: Card dispute
+# Crestline Bank 23.5: Card dispute
 
 Catalog objective: dispute a transaction with a reason selection.
 Key assertion: the dispute is submitted with a case reference.

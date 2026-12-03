@@ -5,7 +5,7 @@ max_steps: 30
 tags: [british-airways, airline, deep-link, search]
 ---
 
-# Britannic Airways: Destination deep link pre-fills the search
+# Skylark Airways: Destination deep link pre-fills the search
 
 Objective: open the London destination page directly and search from it.
 Key assertion: the destination is pre-filled and the search lands on London results.

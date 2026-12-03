@@ -89,7 +89,7 @@ export default function SendPage() {
               <div data-testid="fx-panel">
                 <Badge tone="info" testId="fx-badge">Currency conversion applies</Badge>
                 <Row label="Mid-market rate" value={`1 USD = ${fx.mid} ${contact.currency}`} testId="fx-mid" />
-                <Row label="PayPaal rate" value={`1 USD = ${fx.rate} ${contact.currency}`} testId="fx-rate" />
+                <Row label="PayCo rate" value={`1 USD = ${fx.rate} ${contact.currency}`} testId="fx-rate" />
                 <Row label="Currency spread" value={`${fx.spreadPct.toFixed(1)}%`} testId="fx-spread" />
                 <Row label="Fee" value={money(fx.fee)} testId="fx-fee" />
                 <Row label={`${contact.name} receives`}

@@ -41,7 +41,7 @@ function FlightList({ legKey, from, to, date, trip, cabinPref, chosen, onSelect 
           <div className="bx-flight__info">
             <div className="bx-times"><span>{f.depTime}</span><i /><span>{f.arrTime}{f.plusDays > 0 && <sup style={{ fontSize: 11 }}>+{f.plusDays}</sup>}</span></div>
             <small>{from} → {to} · {f.duration} · {f.stops === 0 ? "Direct" : `${f.stops} stop (London Heathrow)`}</small>
-            <small>{f.segs.map((s) => s.flight).join(" + ")} · Operated by Britannic Airways</small>
+            <small>{f.segs.map((s) => s.flight).join(" + ")} · Operated by Skylark Airways</small>
           </div>
           {CABINS.map((c) => (
             <button key={c.id} type="button" className="bx-cab" data-on={of === f.id && oc === c.id ? "true" : "false"}
@@ -328,7 +328,7 @@ function BookInner() {
         <div className="bx-modal" role="dialog" aria-modal="true" aria-label="Verify your payment">
           <div>
             <h2 style={{ fontSize: 20, marginBottom: 6 }}>Verify your payment</h2>
-            <p className="bx-small bx-muted">Your bank has sent a one-time code to the mobile number ending 3210. Paying {fmt(total)} to Britannic Airways. (Demo code: {CARD_TEST.otp})</p>
+            <p className="bx-small bx-muted">Your bank has sent a one-time code to the mobile number ending 3210. Paying {fmt(total)} to Skylark Airways. (Demo code: {CARD_TEST.otp})</p>
             <div className="bx-f"><label htmlFor="otp">One-time code</label><input id="otp" className="bx-in" inputMode="numeric" value={otp} onChange={(e) => setOtp(e.target.value)} /></div>
             {otpErr && <div className="bx-err">{otpErr}</div>}
             <div className="bx-between" style={{ marginTop: 14 }}>

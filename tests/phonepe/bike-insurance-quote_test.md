@@ -5,7 +5,7 @@ max_steps: 45
 tags: [phonepe, fintech, insurance]
 ---
 
-# PhonePey 21.4: Bike insurance quote
+# Tapay 21.4: Bike insurance quote
 
 Catalog objective: start a bike insurance quote journey.
 Key assertion: the quote screen renders the premium options.

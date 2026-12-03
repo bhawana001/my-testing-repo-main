@@ -5,7 +5,7 @@ max_steps: 40
 tags: [razorpay, payments, links]
 ---
 
-# Razorpie 11.4: Payment link
+# Gatewise 11.4: Payment link
 
 Catalog objective: open a payment link, complete a test payment and verify the paid state.
 Key assertion: the link shows as paid and cannot be reused.

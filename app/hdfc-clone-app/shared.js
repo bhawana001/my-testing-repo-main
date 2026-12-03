@@ -1,11 +1,11 @@
 "use client";
-// Hindfirst Bank (HDFC) clone: NetBanking with a customer id and a real second
+// Lotus Bank (HDFC) clone: NetBanking with a customer id and a real second
 // factor, a beneficiary that must finish its cooling period before it can be
 // paid, fixed deposits whose maturity is actually compounded rather than
 // invented, and a card statement whose minimum due is derived from the balance.
 import { createStore, inr } from "../clones/kit/store";
 
-export const BRAND = { name: "Hindfirst Bank", slug: "hdfc", mark: "▮", home: "/hdfc-clone-app",
+export const BRAND = { name: "Lotus Bank", slug: "hdfc", mark: "▮", home: "/hdfc-clone-app",
   accent: "#004c8f", accentText: "#fff", bg: "#f2f6fb" };
 export const BASE = "/hdfc-clone-app";
 export { inr };

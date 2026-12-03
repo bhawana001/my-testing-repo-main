@@ -8,7 +8,7 @@ export default function Merchant() {
     <Shell brand={BRAND}>
       <TopBar brand={BRAND} nav={[
         { href: `${BASE}/checkout`, label: "Checkout", testId: "nav-checkout" },
-        { href: `${BASE}/app`, label: "Klarnah app", testId: "nav-app" },
+        { href: `${BASE}/app`, label: "Splitly app", testId: "nav-app" },
       ]} />
       <Page title={CART.merchant} sub="Merchant demo store">
         <Card title="Your basket" testId="basket">

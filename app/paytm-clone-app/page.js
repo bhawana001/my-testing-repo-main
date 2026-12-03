@@ -13,8 +13,8 @@ export default function Home() {
         { href: `${BASE}/wallet`, label: "Wallet", testId: "nav-wallet" },
         { href: `${BASE}/movies`, label: "Movies", testId: "nav-movies" },
       ]} />
-      <Page title="Paytem" sub="Pay, recharge and book">
-        <Card title="Paytem Wallet" testId="wallet-card">
+      <Page title="Rechargo" sub="Pay, recharge and book">
+        <Card title="Rechargo Wallet" testId="wallet-card">
           <div style={{ fontSize: 30, fontWeight: 700 }} data-testid="wallet-balance">{money(s.walletBalance)}</div>
           <Row label="Linked bank" value={s.bankAccount} />
         </Card>

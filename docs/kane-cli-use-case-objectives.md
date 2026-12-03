@@ -11,7 +11,7 @@ Every app accepts `?reset=true`, which puts it back to its seed data so reruns g
 | App | Path | Data |
 |---|---|---|
 | ShopKart (store) | `/shop-clone-app` | Product: "Wireless Gaming Headset 7.1", $79.99. Card that succeeds: `4242 4242 4242 4242`. Card that is declined: `4000 0000 0000 0002` |
-| Chaise Bank | `/chase-clone-app` | User: `priya.nair`, password: `Bank2026!`, one-time code: `483921` |
+| Crestline Bank | `/chase-clone-app` | User: `priya.nair`, password: `Bank2026!`, one-time code: `483921` |
 | StreamFlix | `/stream-clone-app` | Signup at `/signup`, playback calls `POST /api/stream/play` |
 | Jiira | `/jira-clone-app` | `/create`, `/board` |
 | Store APIs | `/api/shop/*` | `products` (GET), `cart`, `pay`, `orders`, `login` (POST) |
@@ -46,12 +46,12 @@ kane-cli run "On the StreamFlix signup form: (1) Submit with every field empty. 
 # Run 1: log in and keep the browser profile
 kane-cli run "Type 'priya.nair' into Username and 'Bank2026!' into Password, then click 'Sign in'. Verify the two-step verification banner appears. Type '483921' into 'One-time code' and click 'Verify and sign in'. Verify the dashboard greets Priya and shows 'Total Checking ••••8841' at '\$4,210.55'." \
   --url "https://my-testing-repo-main.vercel.app/chase-clone-app?reset=true" \
-  --chrome-profile ~/.kane-profiles/chaise --name chaise-login
+  --chrome-profile ~/.kane-profiles/crestline --name crestline-login
 
 # Run 2: reuse the saved session, no login steps
 kane-cli run "Verify the dashboard loads without asking for a username, password or one-time code, and shows 'Premier Savings ••••2290' at '\$18,740.12'." \
   --url "https://my-testing-repo-main.vercel.app/chase-clone-app/dashboard" \
-  --chrome-profile ~/.kane-profiles/chaise
+  --chrome-profile ~/.kane-profiles/crestline
 ```
 
 ### 1.4 Checkout journey
@@ -230,7 +230,7 @@ kane-cli run "Use a fresh session with no login. (1) Open https://my-testing-rep
   --variables '{"user":{"value":"priya.nair"},"pass":{"value":"Bank2026!","secret":true},"otp":{"value":"483921","secret":true}}'
 ```
 
-> Step (1) should fail today. The Chaise dashboard has no auth guard, so this is a real finding to show.
+> Step (1) should fail today. The Crestline dashboard has no auth guard, so this is a real finding to show.
 
 ### 6.2 Role-based access checks
 *Assertions per role.* The clone apps have no roles, so point this at an app that does. Run it once per role:

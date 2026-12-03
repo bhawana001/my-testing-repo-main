@@ -5,7 +5,7 @@ max_steps: 25
 tags: [british-airways, airline, check-in, negative]
 ---
 
-# Britannic Airways: Check-in refused before the window opens
+# Skylark Airways: Check-in refused before the window opens
 
 Objective: try to check in for a flight more than 24 hours away.
 Key assertion: check-in is refused with the time it opens.

@@ -5,7 +5,7 @@ max_steps: 55
 tags: [hdfc-bank, banking, payments]
 ---
 
-# Hindfirst Bank 24.2: IMPS transfer
+# Lotus Bank 24.2: IMPS transfer
 
 Catalog objective: add a beneficiary and send IMPS after the cooling period.
 Key assertion: the transfer succeeds with a reference id.

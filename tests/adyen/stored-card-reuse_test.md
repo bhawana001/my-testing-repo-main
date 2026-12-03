@@ -5,7 +5,7 @@ max_steps: 40
 tags: [adyen, payments, tokenisation]
 ---
 
-# Adyeen 13.3: Stored card reuse
+# Payflux 13.3: Stored card reuse
 
 Catalog objective: pay again using a previously stored card token.
 Key assertion: the one-click payment succeeds without card entry.

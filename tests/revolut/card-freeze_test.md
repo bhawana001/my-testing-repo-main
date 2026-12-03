@@ -5,7 +5,7 @@ max_steps: 45
 tags: [revolut, fintech, cards]
 ---
 
-# Revolat 19.1: Card freeze
+# Orbitly 19.1: Card freeze
 
 Catalog objective: freeze the virtual card, confirm declines, then unfreeze.
 Key assertion: the state toggles and the card is usable again.

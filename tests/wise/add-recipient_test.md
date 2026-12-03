@@ -5,7 +5,7 @@ max_steps: 45
 tags: [wise, payments, recipients]
 ---
 
-# Wize 15.2: Add recipient
+# Borderless 15.2: Add recipient
 
 Catalog objective: add a bank recipient with account details.
 Key assertion: the recipient is saved and selectable in a transfer.

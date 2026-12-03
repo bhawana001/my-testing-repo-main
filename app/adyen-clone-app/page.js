@@ -10,7 +10,7 @@ export default function Home() {
         { href: `${BASE}/checkout`, label: "Drop-in checkout", testId: "nav-checkout" },
         { href: `${BASE}/orders`, label: "Merchant orders", testId: "nav-orders" },
       ]} />
-      <Page title={ORDER.merchant} sub="Adyeen drop-in integration demo">
+      <Page title={ORDER.merchant} sub="Payflux drop-in integration demo">
         <Card title="Your order" testId="order-card">
           <Row label="Reference" value={ORDER.reference} testId="order-reference" />
           <Row label="Amount" value={`€${ORDER.amount.toFixed(2)}`} strong testId="order-amount" />

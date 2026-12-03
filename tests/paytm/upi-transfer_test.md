@@ -5,7 +5,7 @@ max_steps: 45
 tags: [paytm, fintech, upi]
 ---
 
-# Paytem 20.1: UPI transfer
+# Rechargo 20.1: UPI transfer
 
 Catalog objective: send money to a UPI id with a note.
 Key assertion: the success screen appears and the transaction is in the history.

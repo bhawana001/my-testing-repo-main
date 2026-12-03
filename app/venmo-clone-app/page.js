@@ -12,7 +12,7 @@ export default function Home() {
         { href: `${BASE}/cashout`, label: "Cash out", testId: "nav-cashout" },
         { href: `${BASE}/card`, label: "Card", testId: "nav-card" },
       ]} />
-      <Page title="Venmoo" sub="Pay and get paid">
+      <Page title="Buddypay" sub="Pay and get paid">
         <Card title="Balance">
           <div style={{ fontSize: 32, fontWeight: 700 }} data-testid="balance">{money(s.balance)}</div>
           <Row label="Linked bank" value={s.bank} />

@@ -1,11 +1,11 @@
 "use client";
-// Stripey (Stripe) clone: a hosted checkout that behaves differently per test
+// Chargewell (Stripe) clone: a hosted checkout that behaves differently per test
 // card, a customer billing portal, and a merchant dashboard fed by the same
 // payment records the checkout creates.
 import { createStore, money } from "../clones/kit/store";
 
 export const BRAND = {
-  name: "Stripey", slug: "stripe", mark: "◈",
+  name: "Chargewell", slug: "stripe", mark: "◈",
   home: "/stripe-clone-app", accent: "#635bff", accentText: "#fff", bg: "#f6f8fb",
 };
 export const BASE = "/stripe-clone-app";

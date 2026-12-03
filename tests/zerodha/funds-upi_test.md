@@ -5,7 +5,7 @@ max_steps: 40
 tags: [zerodha, fintech, funding]
 ---
 
-# Zerodhaa Kyte 17.4: Funds via UPI
+# Tradeline 17.4: Funds via UPI
 
 Catalog objective: add funds via the UPI test flow.
 Key assertion: the available margin increases correctly.

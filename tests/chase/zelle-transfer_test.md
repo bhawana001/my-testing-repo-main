@@ -5,7 +5,7 @@ max_steps: 50
 tags: [chase, banking, payments]
 ---
 
-# Chaise Bank 23.2: Zelly transfer
+# Crestline Bank 23.2: Zelly transfer
 
 Catalog objective: send a Zelly payment to a saved contact.
 Key assertion: a confirmation with a reference number is shown.

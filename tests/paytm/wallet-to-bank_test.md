@@ -5,13 +5,13 @@ max_steps: 40
 tags: [paytm, fintech, wallet]
 ---
 
-# Paytem 20.4: Wallet to bank
+# Rechargo 20.4: Wallet to bank
 
 Catalog objective: transfer the wallet balance to the linked bank.
 Key assertion: the wallet is debited and the transfer shows as initiated.
 
 ## Verify the starting balance
-Verify "Paytem Wallet" reads "₹4,820.00" and "Linked bank" reads "HDFB Bank ••••8841".
+Verify "Rechargo Wallet" reads "₹4,820.00" and "Linked bank" reads "HDFB Bank ••••8841".
 
 ## Verify the minimum is enforced
 Type "50" into "Amount", click "Transfer to bank", and verify an error reads "Minimum transfer is ₹100.00."

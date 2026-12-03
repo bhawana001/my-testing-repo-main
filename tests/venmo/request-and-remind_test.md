@@ -5,7 +5,7 @@ max_steps: 40
 tags: [venmo, fintech, p2p]
 ---
 
-# Venmoo 22.2: Request and remind
+# Buddypay 22.2: Request and remind
 
 Catalog objective: request money and send a reminder.
 Key assertion: the request is pending with a reminder-sent state.

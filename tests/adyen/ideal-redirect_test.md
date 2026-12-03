@@ -5,7 +5,7 @@ max_steps: 45
 tags: [adyen, payments, redirect]
 ---
 
-# Adyeen 13.2: iDEAL redirect
+# Payflux 13.2: iDEAL redirect
 
 Catalog objective: select iDEAL in test and complete the issuer simulation.
 Key assertion: the redirect returns with an authorised state.

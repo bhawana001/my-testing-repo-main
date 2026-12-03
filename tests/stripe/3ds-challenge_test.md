@@ -5,7 +5,7 @@ max_steps: 40
 tags: [stripe, payments, authentication]
 ---
 
-# Stripey 9.2: 3DS challenge
+# Chargewell 9.2: 3DS challenge
 
 Catalog objective: pay with a 3DS test card and approve the challenge.
 Key assertion: the challenge completes and the payment succeeds.

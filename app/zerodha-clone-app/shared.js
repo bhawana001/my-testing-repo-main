@@ -1,10 +1,10 @@
 "use client";
-// Zerodhaa Kyte (Zerodha) clone: intraday and delivery orders, GTT triggers
+// Tradeline (Zerodha) clone: intraday and delivery orders, GTT triggers
 // that sit until price is hit, holdings with real P&L arithmetic, and UPI
 // funding that credits the trading balance.
 import { createStore, inr } from "../clones/kit/store";
 
-export const BRAND = { name: "Zerodhaa Kyte", slug: "zerodha", mark: "◭",
+export const BRAND = { name: "Tradeline", slug: "zerodha", mark: "◭",
   home: "/zerodha-clone-app", accent: "#387ed1", accentText: "#fff", bg: "#f7f9fb" };
 export const BASE = "/zerodha-clone-app";
 export { inr as money };

@@ -131,7 +131,7 @@ Status legend · **Flow**: `live` (deployed) or `day N` (scheduled). **Test**: `
 | 13.3 | Stored card reuse | [/adyen/stored-card-reuse](https://my-testing-repo-main.vercel.app/adyen/stored-card-reuse) | [tests/adyen/stored-card-reuse_test.md](../tests/adyen/stored-card-reuse_test.md) | live | draft |
 | 13.4 | Payment status webhook parity | [/adyen/webhook-status-parity](https://my-testing-repo-main.vercel.app/adyen/webhook-status-parity) | [tests/adyen/webhook-status-parity_test.md](../tests/adyen/webhook-status-parity_test.md) | live | draft |
 
-## 14. Klarnah (Klarna) · Payments infra
+## 14. Splitly (Klarna) · Payments infra
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
@@ -205,7 +205,7 @@ Status legend · **Flow**: `live` (deployed) or `day N` (scheduled). **Test**: `
 | 21.3 | Transaction history filter | [/phonepe/history-filter](https://my-testing-repo-main.vercel.app/phonepe/history-filter) | [tests/phonepe/history-filter_test.md](../tests/phonepe/history-filter_test.md) | live | verified |
 | 21.4 | Insurance purchase entry | [/phonepe/bike-insurance-quote](https://my-testing-repo-main.vercel.app/phonepe/bike-insurance-quote) | [tests/phonepe/bike-insurance-quote_test.md](../tests/phonepe/bike-insurance-quote_test.md) | live | failed |
 
-## 22. Venmoo (Venmo) · Consumer fintech
+## 22. Buddypay (Venmo) · Consumer fintech
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
@@ -214,7 +214,7 @@ Status legend · **Flow**: `live` (deployed) or `day N` (scheduled). **Test**: `
 | 22.3 | Cash out to bank | [/venmo/cash-out](https://my-testing-repo-main.vercel.app/venmo/cash-out) | [tests/venmo/cash-out_test.md](../tests/venmo/cash-out_test.md) | live | verified |
 | 22.4 | Card transaction feed | [/venmo/card-transaction-feed](https://my-testing-repo-main.vercel.app/venmo/card-transaction-feed) | [tests/venmo/card-transaction-feed_test.md](../tests/venmo/card-transaction-feed_test.md) | live | verified |
 
-## 23. Chaise Bank (Chase) · Banking
+## 23. Crestline Bank (Chase) · Banking
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|

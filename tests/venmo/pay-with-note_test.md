@@ -5,7 +5,7 @@ max_steps: 45
 tags: [venmo, fintech, p2p]
 ---
 
-# Venmoo 22.1: Pay with a note
+# Buddypay 22.1: Pay with a note
 
 Catalog objective: pay a friend with a note and verify the feed entry privacy.
 Key assertion: the payment is visible only according to its privacy setting.

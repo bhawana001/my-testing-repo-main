@@ -24,7 +24,7 @@ export default function Flow({ flow }) {
       <main className="ee-main ee-main--narrow">
         {!user ? (
           <div style={{ maxWidth: 420, margin: "30px auto" }}>
-            <LoginForm auth={s.auth} setAuth={setAuth} mode="password+otp" title="Sign in to Chaise Online" subtitle="Use your username and password. We'll then verify with a one-time code." />
+            <LoginForm auth={s.auth} setAuth={setAuth} mode="password+otp" title="Sign in to Crestline Online" subtitle="Use your username and password. We'll then verify with a one-time code." />
           </div>
         ) : (
           <div data-testid="dashboard">

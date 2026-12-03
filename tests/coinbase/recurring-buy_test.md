@@ -5,7 +5,7 @@ max_steps: 45
 tags: [coinbase, fintech, crypto]
 ---
 
-# Coinbaze 18.2: Recurring buy
+# Ledgerly 18.2: Recurring buy
 
 Catalog objective: schedule a weekly buy and verify the next run date.
 Key assertion: the recurring rule is active with the correct cadence.

@@ -5,7 +5,7 @@ max_steps: 45
 tags: [stripe, payments, billing]
 ---
 
-# Stripey 9.4: Billing portal
+# Chargewell 9.4: Billing portal
 
 Catalog objective: open the customer portal, update the card and verify the new default.
 Key assertion: the new payment method is shown as the default.

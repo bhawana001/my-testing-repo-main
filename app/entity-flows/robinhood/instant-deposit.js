@@ -8,13 +8,13 @@ import { money } from "@/lib/seed";
 const INSTANT_LIMIT = 1000;
 const STEPS = [
   { id: "amount", title: "Amount", heading: "Deposit funds", description: "Instant deposits up to $1,000 are available to trade right away.", fields: [
-    { name: "from", label: "From", type: "select", required: true, options: [{ value: "chaise", label: "Chaise Checking •••• 4821" }] },
+    { name: "from", label: "From", type: "select", required: true, options: [{ value: "crestline", label: "Crestline Checking •••• 4821" }] },
     { name: "amount", label: "Amount", required: true, inputMode: "decimal", validate: (v) => (Number(v) >= 1 && Number(v) <= 50000 ? null : "Enter between $1 and $50,000.") },
     { name: "freq", label: "Frequency", type: "select", required: true, options: ["Just once", "Weekly", "Monthly"] },
   ] },
   { id: "review", title: "Review", heading: "Review deposit", summary: true, nextLabel: "Deposit" },
 ];
-const seed = () => ({ bp: 250, wiz: { ...SEED_WIZARD, values: { from: "chaise", freq: "Just once" } } });
+const seed = () => ({ bp: 250, wiz: { ...SEED_WIZARD, values: { from: "crestline", freq: "Just once" } } });
 export default function Flow({ flow }) {
   const [s, set] = useFlowState(storageKey(flow.entitySlug, flow.slug), seed);
   return (
@@ -31,7 +31,7 @@ export default function Flow({ flow }) {
               {r.pending > 0 && <KV k="Available in 3 business days" v={money(r.pending)} testId="dep-pending" />}
               <KV k="Buying power before" v={money(r.before)} testId="dep-before" />
               <KV k="Buying power now" v={money(r.after)} total testId="dep-after" />
-              <Btn variant="secondary" size="sm" style={{ marginTop: 10 }} onClick={() => set((st) => ({ ...st, wiz: { ...SEED_WIZARD, values: { from: "chaise", freq: "Just once" } } }))}>New deposit</Btn>
+              <Btn variant="secondary" size="sm" style={{ marginTop: 10 }} onClick={() => set((st) => ({ ...st, wiz: { ...SEED_WIZARD, values: { from: "crestline", freq: "Just once" } } }))}>New deposit</Btn>
             </Card>
           )} />
       </div>

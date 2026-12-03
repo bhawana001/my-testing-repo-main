@@ -28,7 +28,7 @@ Kyun yeh app: Splitwise jaisa clone, repo mein app #51 banega. Chhota hai (Claud
 ## Part 0: Taiyari (camera band)
 
 App **isi repo mein** banega (`my-testing-repo-main`), baaki 50 clone apps jaisa:
-`app/splitwise-clone-app/`, brand naam **Splitwyse** (fictional, jaise Venmoo, Slaick).
+`app/splitwise-clone-app/`, brand naam **Splitwyse** (fictional, jaise Buddypay, Slaick).
 
 ```bash
 cd ~/my-testing-repo-main

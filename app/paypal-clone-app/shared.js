@@ -1,16 +1,16 @@
 "use client";
-// PayPaal (PayPal) clone: a merchant checkout that opens the PayPaal approval
+// PayCo (PayPal) clone: a merchant checkout that opens the PayCo approval
 // window, guest card payments for people without an account, P2P sends with
 // live FX, and disputes raised from the activity feed.
 import { createStore, money } from "../clones/kit/store";
 
-export const BRAND = { name: "PayPaal", slug: "paypal", mark: "₱",
+export const BRAND = { name: "PayCo", slug: "paypal", mark: "₱",
   home: "/paypal-clone-app", accent: "#003087", accentText: "#fff", bg: "#f5f7fa" };
 export const BASE = "/paypal-clone-app";
 export { money };
 
 export const ACCOUNT = { name: "Priya Nair", email: "priya.nair@example.com", balance: 842.15,
-  card: { brand: "Visa", last4: "4242" }, bank: "Chaise Bank ••••8841" };
+  card: { brand: "Visa", last4: "4242" }, bank: "Crestline Bank ••••8841" };
 
 export const CONTACTS = [
   { id: "c_tom", name: "Tom Alvarez", email: "tom.alvarez@example.com", country: "US", currency: "USD" },
@@ -18,7 +18,7 @@ export const CONTACTS = [
   { id: "c_luc", name: "Luc Moreau", email: "luc.moreau@example.fr", country: "FR", currency: "EUR" },
 ];
 
-// Mid-market rates plus the spread PayPaal charges, so the quoted rate and the
+// Mid-market rates plus the spread PayCo charges, so the quoted rate and the
 // converted amount can both be checked.
 export const RATES = { USD: 1, INR: 83.42, EUR: 0.92 };
 export const FX_SPREAD = 0.035;

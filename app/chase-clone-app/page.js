@@ -39,7 +39,7 @@ export default function LoginPage() {
   return (
     <Shell brand={BRAND}>
       <TopBar brand={BRAND} />
-      <Page title="Sign in to Chaise Bank" sub="Your accounts, protected by two-step verification">
+      <Page title="Sign in to Crestline Bank" sub="Your accounts, protected by two-step verification">
         <Card testId="login-card">
           {stage === "credentials" ? (
             <form onSubmit={submitCredentials}>

@@ -5,7 +5,7 @@ max_steps: 45
 tags: [robinhood, fintech, trading]
 ---
 
-# Robinhud 16.2: Limit order
+# Tickr 16.2: Limit order
 
 Catalog objective: place a limit buy below market and verify the pending state.
 Key assertion: the open order is listed with its limit price.

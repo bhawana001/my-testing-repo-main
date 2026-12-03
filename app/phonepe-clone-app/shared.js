@@ -1,9 +1,9 @@
 "use client";
-// PhonePey (PhonePe) clone: scan-to-pay, UPI autopay mandates with real limits,
+// Tapay (PhonePe) clone: scan-to-pay, UPI autopay mandates with real limits,
 // history filtered by month and category, and an insurance quote journey.
 import { createStore, inr } from "../clones/kit/store";
 
-export const BRAND = { name: "PhonePey", slug: "phonepe", mark: "₹",
+export const BRAND = { name: "Tapay", slug: "phonepe", mark: "₹",
   home: "/phonepe-clone-app", accent: "#5f259f", accentText: "#fff", bg: "#f7f4fb" };
 export const BASE = "/phonepe-clone-app";
 export { inr as money };

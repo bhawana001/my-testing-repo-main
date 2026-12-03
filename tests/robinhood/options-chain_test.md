@@ -5,7 +5,7 @@ max_steps: 40
 tags: [robinhood, fintech, options]
 ---
 
-# Robinhud 16.5: Options chain
+# Tickr 16.5: Options chain
 
 Catalog objective: open an options chain and select an expiry and a strike.
 Key assertion: the premium renders for the selection.

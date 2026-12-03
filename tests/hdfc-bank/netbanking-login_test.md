@@ -5,7 +5,7 @@ max_steps: 45
 tags: [hdfc-bank, banking, auth]
 ---
 
-# Hindfirst Bank 24.1: NetBanking login
+# Lotus Bank 24.1: NetBanking login
 
 Catalog objective: log in with a customer id and an OTP in the test environment.
 Key assertion: the account summary renders the balances.

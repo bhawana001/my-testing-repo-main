@@ -35,7 +35,7 @@ export default function DashboardPage() {
   return (
     <Shell brand={BRAND}>
       <TopBar brand={BRAND} nav={[{ href: BASE, label: "Home" }, { href: `${BASE}/pos`, label: "Web POS" }]} />
-      <Page title="Payments" sub="Squair dashboard" wide>
+      <Page title="Payments" sub="Tillpoint dashboard" wide>
         {notice && <Banner tone="ok" testId="refund-notice" onClose={() => setNotice(null)}>{notice}</Banner>}
 
         <Card title="Balance">

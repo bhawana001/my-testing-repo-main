@@ -1,9 +1,9 @@
 "use client";
-// Squair (Square) clone: checkout links, emailed invoices, a web POS that takes
+// Tillpoint (Square) clone: checkout links, emailed invoices, a web POS that takes
 // tips, and a dashboard that can refund part of a payment.
 import { createStore, money } from "../clones/kit/store";
 
-export const BRAND = { name: "Squair", slug: "square", mark: "▣",
+export const BRAND = { name: "Tillpoint", slug: "square", mark: "▣",
   home: "/square-clone-app", accent: "#1b1b1b", accentText: "#fff", bg: "#f4f4f5" };
 export const BASE = "/square-clone-app";
 export { money };

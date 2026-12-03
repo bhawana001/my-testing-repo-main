@@ -1,9 +1,9 @@
 "use client";
-// Razorpie (Razorpay) clone: a merchant checkout modal with UPI, cards and EMI,
+// Gatewise (Razorpay) clone: a merchant checkout modal with UPI, cards and EMI,
 // plus shareable payment links that can only be paid once.
 import { createStore, inr } from "../clones/kit/store";
 
-export const BRAND = { name: "Razorpie", slug: "razorpay", mark: "⟐",
+export const BRAND = { name: "Gatewise", slug: "razorpay", mark: "⟐",
   home: "/razorpay-clone-app", accent: "#0c2451", accentText: "#fff", bg: "#f4f6fa" };
 export const BASE = "/razorpay-clone-app";
 export { inr as money };

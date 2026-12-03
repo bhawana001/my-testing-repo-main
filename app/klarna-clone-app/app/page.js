@@ -1,5 +1,5 @@
 "use client";
-// Order in the Klarnah app (14.3) and returns recalculating instalments (14.4).
+// Order in the Splitly app (14.3) and returns recalculating instalments (14.4).
 // Returning an item reduces the outstanding balance and rewrites the unpaid
 // instalments -- the paid first one is not refunded away, it is credited.
 import { useState } from "react";
@@ -47,7 +47,7 @@ export default function AppPage() {
     return (
       <Shell brand={BRAND}>
         <TopBar brand={BRAND} nav={[{ href: BASE, label: "Store" }, { href: `${BASE}/checkout`, label: "Checkout" }]} />
-        <Page title="Klarnah app"><Empty>No orders yet. Place one at the merchant checkout first.</Empty></Page>
+        <Page title="Splitly app"><Empty>No orders yet. Place one at the merchant checkout first.</Empty></Page>
       </Shell>
     );
   }

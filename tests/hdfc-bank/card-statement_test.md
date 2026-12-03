@@ -5,7 +5,7 @@ max_steps: 40
 tags: [hdfc-bank, banking, cards]
 ---
 
-# Hindfirst Bank 24.4: Credit card statement view
+# Lotus Bank 24.4: Credit card statement view
 
 Catalog objective: open the card statement and verify the due date and minimum due.
 Key assertion: the figures render and match the summary.

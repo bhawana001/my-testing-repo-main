@@ -1,10 +1,10 @@
 "use client";
-// Revolat (Revolut) clone: a freezable virtual card that actually declines while
+// Orbitly (Revolut) clone: a freezable virtual card that actually declines while
 // frozen, currency pockets you exchange between, bill splitting with contacts,
 // and a savings vault fed by round-ups.
 import { createStore } from "../clones/kit/store";
 
-export const BRAND = { name: "Revolat", slug: "revolut", mark: "◈",
+export const BRAND = { name: "Orbitly", slug: "revolut", mark: "◈",
   home: "/revolut-clone-app", accent: "#191c1f", accentText: "#fff", bg: "#f5f6f7" };
 export const BASE = "/revolut-clone-app";
 

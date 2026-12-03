@@ -5,7 +5,7 @@ max_steps: 45
 tags: [adyen, payments, webhooks]
 ---
 
-# Adyeen 13.4: Webhook status parity
+# Payflux 13.4: Webhook status parity
 
 Catalog objective: after a payment, verify the merchant order page shows the authorised status.
 Key assertion: the UI status equals the notification status.

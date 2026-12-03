@@ -27,7 +27,7 @@ Scope: every catalog row with Owner = Bhawana (rows 2-210) = **50 entities, 209 
 | 11 | Razorpay | Razorpaid | Payments infra | 4 | `/razorpay` |
 | 12 | Square | Squarely | Payments infra | 4 | `/square` |
 | 13 | Adyen | Adyenly | Payments infra | 4 | `/adyen` |
-| 14 | Klarna | Klarnah | Payments infra | 4 | `/klarna` |
+| 14 | Klarna | Splitly | Payments infra | 4 | `/klarna` |
 | 15 | Wise | Wyse | Payments infra | 4 | `/wise` |
 | 16 | Robinhood | Robinhoot | Consumer fintech | 5 | `/robinhood` |
 | 17 | Zerodha | Zerodhi | Consumer fintech | 4 | `/zerodha` |
@@ -35,8 +35,8 @@ Scope: every catalog row with Owner = Bhawana (rows 2-210) = **50 entities, 209 
 | 19 | Revolut | Revolute | Consumer fintech | 4 | `/revolut` |
 | 20 | Paytm | Paytum | Consumer fintech | 5 | `/paytm` |
 | 21 | PhonePe | PhonePay | Consumer fintech | 4 | `/phonepe` |
-| 22 | Venmo | Venmoo | Consumer fintech | 4 | `/venmo` |
-| 23 | Chase | Chaise Bank | Banking | 5 | `/chase` |
+| 22 | Venmo | Buddypay | Consumer fintech | 4 | `/venmo` |
+| 23 | Chase | Crestline Bank | Banking | 5 | `/chase` |
 | 24 | HDFC Bank | HDFB Bank | Banking | 4 | `/hdfc-bank` |
 | 25 | American Express | Amerix | Banking | 4 | `/american-express` |
 | 26 | Lemonade | Lemonaid | Insurance | 4 | `/lemonade` |
@@ -106,7 +106,7 @@ The 8 pattern engines (checkout, auth, form wizard, CRUD table/board, tracker ti
 |---|---|---|---|---|
 | 1.2 | Amazonia | Add to cart with variant | Checkout engine | `/amazon/add-to-cart-variant` |
 | 1.4 | Amazonia | Order tracking | Tracker timeline | `/amazon/order-tracking` |
-| 23.1 | Chaise Bank | Login with 2FA | Auth engine | `/chase/login-2fa` |
+| 23.1 | Crestline Bank | Login with 2FA | Auth engine | `/chase/login-2fa` |
 | 26.1 | Lemonaid | Instant quote flow | Form wizard | `/lemonade/instant-quote` |
 | 35.1 | Slacky | Message send with thread | Feed / messaging | `/slack/thread-reply` |
 | 39.1 | Airtably | Grid record CRUD | CRUD table / board | `/airtable/grid-crud` |
@@ -158,8 +158,8 @@ Checkout engine batch B: payment widgets (hosted checkout, 3DS, declines, UPI, E
 | 13.1 | Adyenly | Drop-in payment | Checkout engine | `/adyen/drop-in-payment` |
 | 13.2 | Adyenly | Local method iDEAL | Checkout engine | `/adyen/ideal-redirect` |
 | 13.3 | Adyenly | Stored card reuse | Checkout engine | `/adyen/stored-card-reuse` |
-| 14.1 | Klarnah | Pay in 4 selection | Checkout engine | `/klarna/pay-in-4` |
-| 14.2 | Klarnah | Credit decision decline path | Checkout engine | `/klarna/credit-decline-fallback` |
+| 14.1 | Splitly | Pay in 4 selection | Checkout engine | `/klarna/pay-in-4` |
+| 14.2 | Splitly | Credit decision decline path | Checkout engine | `/klarna/credit-decline-fallback` |
 
 ### Day 5 · 2026-09-15 · 17 flows
 
@@ -172,10 +172,10 @@ Auth + transfer wizards: bank portals (2FA/OTP login, transfers, scheduling, dis
 | 15.3 | Wyse | Transfer status tracking | Tracker timeline | `/wise/transfer-tracking` |
 | 15.4 | Wyse | Multi-currency balance conversion | Custom | `/wise/balance-conversion` |
 | 19.1 | Revolute | Card freeze unfreeze | Custom | `/revolut/card-freeze` |
-| 23.2 | Chaise Bank | Zelle transfer | Form wizard | `/chase/zelle-transfer` |
-| 23.3 | Chaise Bank | Bill pay scheduling | Form wizard | `/chase/bill-pay-scheduling` |
-| 23.4 | Chaise Bank | Statement download | Custom | `/chase/statement-download` |
-| 23.5 | Chaise Bank | Credit card dispute | Form wizard | `/chase/card-dispute` |
+| 23.2 | Crestline Bank | Zelle transfer | Form wizard | `/chase/zelle-transfer` |
+| 23.3 | Crestline Bank | Bill pay scheduling | Form wizard | `/chase/bill-pay-scheduling` |
+| 23.4 | Crestline Bank | Statement download | Custom | `/chase/statement-download` |
+| 23.5 | Crestline Bank | Credit card dispute | Form wizard | `/chase/card-dispute` |
 | 24.1 | HDFB Bank | NetBanking login | Auth engine | `/hdfc-bank/netbanking-login` |
 | 24.2 | HDFB Bank | IMPS transfer | Form wizard | `/hdfc-bank/imps-transfer` |
 | 24.3 | HDFB Bank | FD creation | Form wizard | `/hdfc-bank/fd-creation` |
@@ -191,7 +191,7 @@ Wallet + P2P skins (mobile web equivalents): UPI, recharge, bills, feeds, split 
 
 | UC | Skin | Use case | Engine | Route |
 |---|---|---|---|---|
-| 14.3 | Klarnah | Order in Klarna app | Tracker timeline | `/klarna/payment-schedule` |
+| 14.3 | Splitly | Order in Klarna app | Tracker timeline | `/klarna/payment-schedule` |
 | 19.2 | Revolute | Currency exchange | Custom | `/revolut/currency-exchange` |
 | 19.3 | Revolute | Payment split bill | Form wizard | `/revolut/split-bill` |
 | 19.4 | Revolute | Savings vault roundup | Custom | `/revolut/savings-vault` |
@@ -204,10 +204,10 @@ Wallet + P2P skins (mobile web equivalents): UPI, recharge, bills, feeds, split 
 | 21.2 | PhonePay | Autopay mandate setup | Form wizard | `/phonepe/autopay-mandate` |
 | 21.3 | PhonePay | Transaction history filter | CRUD table / board | `/phonepe/history-filter` |
 | 21.4 | PhonePay | Insurance purchase entry | Form wizard | `/phonepe/bike-insurance-quote` |
-| 22.1 | Venmoo | P2P payment with emoji note | Feed / messaging | `/venmo/pay-with-note` |
-| 22.2 | Venmoo | Request and remind | Feed / messaging | `/venmo/request-and-remind` |
-| 22.3 | Venmoo | Cash out to bank | Form wizard | `/venmo/cash-out` |
-| 22.4 | Venmoo | Card transaction feed | Feed / messaging | `/venmo/card-transaction-feed` |
+| 22.1 | Buddypay | P2P payment with emoji note | Feed / messaging | `/venmo/pay-with-note` |
+| 22.2 | Buddypay | Request and remind | Feed / messaging | `/venmo/request-and-remind` |
+| 22.3 | Buddypay | Cash out to bank | Form wizard | `/venmo/cash-out` |
+| 22.4 | Buddypay | Card transaction feed | Feed / messaging | `/venmo/card-transaction-feed` |
 
 ### Day 7 · 2026-09-17 · 17 flows
 
@@ -218,7 +218,7 @@ Trading and crypto: order tickets, portfolios, P&L tables, GTT, recurring buys, 
 | 6.1 | eBidz | Bid placement | Custom | `/ebay/bid-placement` |
 | 8.1 | Nyke | Size guide and selection | Checkout engine | `/nike/size-guide` |
 | 8.2 | Nyke | Member exclusive access | Auth engine | `/nike/member-exclusive` |
-| 14.4 | Klarnah | Return adjusts installments | Tracker timeline | `/klarna/return-adjusts-installments` |
+| 14.4 | Splitly | Return adjusts installments | Tracker timeline | `/klarna/return-adjusts-installments` |
 | 16.1 | Robinhoot | Market buy order | Custom | `/robinhood/market-buy` |
 | 16.2 | Robinhoot | Limit order placement | Custom | `/robinhood/limit-order` |
 | 16.3 | Robinhoot | Portfolio value render | CRUD table / board | `/robinhood/portfolio-value` |

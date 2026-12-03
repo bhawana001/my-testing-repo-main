@@ -1,5 +1,5 @@
 "use client";
-// The Britannic Club log in. Accepts the email or the membership number.
+// The Skylark Club log in. Accepts the email or the membership number.
 import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";

@@ -5,7 +5,7 @@ max_steps: 50
 tags: [british-airways, airline, check-in]
 ---
 
-# Britannic Airways: Online check-in with seat selection
+# Skylark Airways: Online check-in with seat selection
 
 Objective: check in for a flight inside the 24-hour window, give passport details and pick a seat.
 Key assertion: a boarding pass is issued with the chosen seat.

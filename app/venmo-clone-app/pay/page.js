@@ -24,7 +24,7 @@ export default function PayPage() {
     const amt = Number(amount);
     if (!amt || amt <= 0) { setErr("Enter an amount above zero."); return; }
     if (amt > s.balance) { setErr(`Your balance is ${money(s.balance)}.`); return; }
-    if (!note.trim()) { setErr("Add a note — Venmoo requires one."); return; }
+    if (!note.trim()) { setErr("Add a note — Buddypay requires one."); return; }
     setErr("");
     const id = "p" + (s.counter + 1);
     update((st) => {

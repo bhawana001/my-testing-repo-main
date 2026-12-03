@@ -1,5 +1,5 @@
 "use client";
-// Express checkout (10.1) and guest card payment (10.2). The PayPaal button
+// Express checkout (10.1) and guest card payment (10.2). The PayCo button
 // opens an approval window; inside it you either log in and approve, or choose
 // to pay by card without an account.
 import { useState } from "react";
@@ -29,11 +29,11 @@ export default function CheckoutPage() {
 
   function approve() {
     if (email.trim() !== ACCOUNT.email || pw.length < 4) {
-      setErr("That email and password don't match a PayPaal account.");
+      setErr("That email and password don't match a PayCo account.");
       return;
     }
     setErr("");
-    complete("PayPaal balance");
+    complete("PayCo balance");
   }
 
   function payGuest() {
@@ -61,15 +61,15 @@ export default function CheckoutPage() {
           </Card>
           <Card title="Pay with">
             <Btn block onClick={() => { setWin(true); setMode("login"); setErr(""); }} data-testid="paypal-button">
-              Pay with PayPaal
+              Pay with PayCo
             </Btn>
             <p className="ck-muted" style={{ marginTop: 8 }}>
-              Opens the PayPaal approval window. You can also pay by card without an account.
+              Opens the PayCo approval window. You can also pay by card without an account.
             </p>
           </Card>
         </div>
 
-        <Modal open={win} title="PayPaal" onClose={() => setWin(false)} testId="paypal-window">
+        <Modal open={win} title="PayCo" onClose={() => setWin(false)} testId="paypal-window">
           <Row label={CART.merchant} value={money(CART.amount)} testId="window-amount" />
           <div className="ck-card-actions" style={{ marginBottom: 10 }}>
             <Btn size="sm" variant={mode === "login" ? "primary" : "secondary"} onClick={() => { setMode("login"); setErr(""); }} data-testid="tab-login">
@@ -91,7 +91,7 @@ export default function CheckoutPage() {
             </div>
           ) : (
             <div data-testid="guest-pane">
-              <Badge tone="info" testId="guest-badge">Paying as a guest — no PayPaal account needed</Badge>
+              <Badge tone="info" testId="guest-badge">Paying as a guest — no PayCo account needed</Badge>
               <Field label="Card number" error={err}>
                 <Input value={card} onChange={(e) => setCard(e.target.value)} inputMode="numeric"
                        placeholder="4242 4242 4242 4242" aria-label="Card number" data-testid="guest-card" />

@@ -37,7 +37,7 @@ export default function InvoicePage() {
     return (
       <Shell brand={BRAND}>
         <TopBar brand={BRAND} nav={[{ href: BASE, label: "Home" }]} />
-        <Page title={`Invoice ${current.id}`} sub={`From Squair Seller · issued ${current.issued}`}>
+        <Page title={`Invoice ${current.id}`} sub={`From Tillpoint Seller · issued ${current.issued}`}>
           <Btn variant="ghost" onClick={() => { setOpen(null); setPaid(null); setErr(""); }} data-testid="back">← All invoices</Btn>
           {paid && (
             <Banner tone="ok" title="Invoice paid" testId="invoice-paid">

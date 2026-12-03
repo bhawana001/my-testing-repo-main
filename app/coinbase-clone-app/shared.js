@@ -1,10 +1,10 @@
 "use client";
-// Coinbaze (Coinbase) clone: card purchases that credit a real holding,
+// Ledgerly (Coinbase) clone: card purchases that credit a real holding,
 // recurring buys with a computed next run date, sends with address validation
 // and network warnings, and price alerts.
 import { createStore, money } from "../clones/kit/store";
 
-export const BRAND = { name: "Coinbaze", slug: "coinbase", mark: "◉",
+export const BRAND = { name: "Ledgerly", slug: "coinbase", mark: "◉",
   home: "/coinbase-clone-app", accent: "#0052ff", accentText: "#fff", bg: "#f5f8ff" };
 export const BASE = "/coinbase-clone-app";
 export { money };

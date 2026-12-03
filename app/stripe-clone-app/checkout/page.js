@@ -83,7 +83,7 @@ export default function CheckoutPage() {
   return (
     <Shell brand={BRAND}>
       <TopBar brand={BRAND} nav={[{ href: BASE, label: "Cancel and return" }]} />
-      <Page title="Checkout" sub="Stripey hosted checkout session">
+      <Page title="Checkout" sub="Chargewell hosted checkout session">
         <div className="ck-split">
           <Card title="Pay with card">
             <form onSubmit={pay}>

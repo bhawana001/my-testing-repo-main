@@ -5,7 +5,7 @@ max_steps: 25
 tags: [british-airways, airline, flight-status]
 ---
 
-# Britannic Airways: Flight status by flight number
+# Skylark Airways: Flight status by flight number
 
 Objective: look up today's status for a flight number.
 Key assertion: the flight is shown as delayed with its new departure time.

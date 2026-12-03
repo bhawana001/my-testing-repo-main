@@ -5,9 +5,9 @@ max_steps: 45
 tags: [adyen, payments, checkout]
 ---
 
-# Adyeen 13.1: Drop-in payment
+# Payflux 13.1: Drop-in payment
 
-Catalog objective: pay via the Adyeen drop-in with a test card and 3DS2.
+Catalog objective: pay via the Payflux drop-in with a test card and 3DS2.
 Key assertion: the authorised result is surfaced to the shopper.
 
 ## Choose the card method

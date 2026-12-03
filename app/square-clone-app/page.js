@@ -13,7 +13,7 @@ export default function Home() {
         { href: `${BASE}/pos`, label: "Web POS", testId: "nav-pos" },
         { href: `${BASE}/dashboard`, label: "Dashboard", testId: "nav-dashboard" },
       ]} />
-      <Page title="Squair for sellers" sub="Take payments any way your customers want">
+      <Page title="Tillpoint for sellers" sub="Take payments any way your customers want">
         <Card title="Today">
           <Row label="Net sales" value={money(gross)} testId="net-sales" />
           <Row label="Payments" value={String(s.payments.length)} testId="payment-count" />

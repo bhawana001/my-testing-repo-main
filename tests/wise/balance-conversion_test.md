@@ -5,7 +5,7 @@ max_steps: 40
 tags: [wise, payments, balances]
 ---
 
-# Wize 15.4: Balance conversion
+# Borderless 15.4: Balance conversion
 
 Catalog objective: convert between two balances at the shown rate.
 Key assertion: the balances update by exactly the converted amounts.

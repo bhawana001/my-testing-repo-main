@@ -27,9 +27,9 @@ export function KlarnaWindow({ open, onClose, amount, onDecision, declineEmail =
     if (stage === "plan") { onDecision?.("approved", sched); }
   }
   return (
-    <PopupWindow open={open} title="Klarnah" url="pay.klarnah.com/checkout/session/ks_2201" onClose={onClose} testId={testId}>
+    <PopupWindow open={open} title="Splitly" url="pay.splitly.com/checkout/session/ks_2201" onClose={onClose} testId={testId}>
       <div style={{ maxWidth: 420, margin: "0 auto" }} className="ee-stack">
-        <div className="ee-logo" style={{ color: "#17120f" }}><span className="ee-logo__mark" style={{ background: "#ffb3c7" }} />Klarnah · Pay in 4</div>
+        <div className="ee-logo" style={{ color: "#17120f" }}><span className="ee-logo__mark" style={{ background: "#ffb3c7" }} />Splitly · Pay in 4</div>
         {stage === "contact" && (<>
           <Field label="Email" htmlFor="kl-email"><Input id="kl-email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" /></Field>
           <Field label="Mobile number" htmlFor="kl-phone" error={err}><Input id="kl-phone" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+1 555 010 0123" /></Field>
@@ -49,7 +49,7 @@ export function KlarnaWindow({ open, onClose, amount, onDecision, declineEmail =
           <Btn block onClick={next} data-testid={`${testId}-confirm`}>Confirm and pay {money(sched[0].amount)} today</Btn>
         </div>)}
         {stage === "declined" && (<div data-testid={`${testId}-declined`}>
-          <Alert tone="err" title="We can't offer Pay in 4 for this purchase">Based on the information available, Klarnah could not approve this order. Please choose a different payment method with the merchant.</Alert>
+          <Alert tone="err" title="We can't offer Pay in 4 for this purchase">Based on the information available, Splitly could not approve this order. Please choose a different payment method with the merchant.</Alert>
           <Btn block variant="secondary" style={{ marginTop: 10 }} onClick={onClose} data-testid={`${testId}-back`}>Back to merchant</Btn>
         </div>)}
       </div>
@@ -62,15 +62,15 @@ export default function Flow({ flow }) {
   return (
     <PaymentLayout merchant="Studio Lamps" amount={AMOUNT} lines={[{ name: "Arc floor lamp", price: 180, qty: 1 }]} note="Sandbox. Pay in 4 splits the total into four interest-free instalments every two weeks.">
       {s.order ? (
-        <PaymentSuccess title="Order confirmed" amount={AMOUNT} id="KL-ORD-2201" method="Klarnah · Pay in 4" rows={s.order.schedule.map((p) => ({ k: `Instalment ${p.n} · ${p.date}`, v: money(p.amount), testId: `confirm-inst-${p.n}` }))}>
+        <PaymentSuccess title="Order confirmed" amount={AMOUNT} id="KL-ORD-2201" method="Splitly · Pay in 4" rows={s.order.schedule.map((p) => ({ k: `Instalment ${p.n} · ${p.date}`, v: money(p.amount), testId: `confirm-inst-${p.n}` }))}>
           <Btn variant="secondary" size="sm" style={{ marginTop: 12 }} onClick={() => set(seed())}>Start over</Btn>
         </PaymentSuccess>
       ) : (
         <div className="ee-stack" data-testid="merchant-methods">
           <h2 style={{ fontSize: 18 }}>Payment</h2>
           <RadioCard name="pm" value="card" checked={s.method === "card"} onChange={(v) => set({ ...s, method: v })} title="Credit or debit card" />
-          <RadioCard name="pm" value="klarna" checked={s.method === "klarna"} onChange={(v) => set({ ...s, method: v })} title="Klarnah · Pay in 4" desc={`4 payments of ${money(round2(AMOUNT / 4))}, interest-free`} />
-          <Btn block style={{ background: "#ffb3c7", color: "#17120f" }} disabled={s.method !== "klarna"} onClick={() => set({ ...s, open: true })} data-testid="klarna-open">Continue with Klarnah</Btn>
+          <RadioCard name="pm" value="klarna" checked={s.method === "klarna"} onChange={(v) => set({ ...s, method: v })} title="Splitly · Pay in 4" desc={`4 payments of ${money(round2(AMOUNT / 4))}, interest-free`} />
+          <Btn block style={{ background: "#ffb3c7", color: "#17120f" }} disabled={s.method !== "klarna"} onClick={() => set({ ...s, open: true })} data-testid="klarna-open">Continue with Splitly</Btn>
         </div>
       )}
       <KlarnaWindow open={s.open} amount={AMOUNT} onClose={() => set({ ...s, open: false })} onDecision={(d, sched) => { if (d === "approved") set({ ...s, open: false, order: { schedule: sched } }); }} />

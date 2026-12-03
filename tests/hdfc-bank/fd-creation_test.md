@@ -5,7 +5,7 @@ max_steps: 45
 tags: [hdfc-bank, banking, deposits]
 ---
 
-# Hindfirst Bank 24.3: FD creation
+# Lotus Bank 24.3: FD creation
 
 Catalog objective: open a fixed deposit, choosing a tenure and an amount.
 Key assertion: the receipt shows the maturity amount.

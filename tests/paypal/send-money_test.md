@@ -5,7 +5,7 @@ max_steps: 45
 tags: [paypal, payments, p2p]
 ---
 
-# PayPaal 10.3: Send money
+# PayCo 10.3: Send money
 
 Catalog objective: send money to a contact with a note.
 Key assertion: the recipient and amount are confirmed in the activity.

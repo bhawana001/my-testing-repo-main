@@ -5,9 +5,9 @@ max_steps: 40
 tags: [square, payments, checkout]
 ---
 
-# Squair 12.1: Checkout link
+# Tillpoint 12.1: Checkout link
 
-Catalog objective: complete a Squair checkout link with a test card.
+Catalog objective: complete a Tillpoint checkout link with a test card.
 Key assertion: the receipt page shows the correct amount.
 
 ## Verify the checkout link

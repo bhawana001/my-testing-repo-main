@@ -1,10 +1,10 @@
 "use client";
-// Robinhud (Robinhood) clone: market and limit orders against live-ish quotes,
+// Tickr (Robinhood) clone: market and limit orders against live-ish quotes,
 // a portfolio whose total is the sum of its positions, instant deposits that
 // credit buying power, and an options chain by expiry and strike.
 import { createStore, money } from "../clones/kit/store";
 
-export const BRAND = { name: "Robinhud", slug: "robinhood", mark: "🪶",
+export const BRAND = { name: "Tickr", slug: "robinhood", mark: "🪶",
   home: "/robinhood-clone-app", accent: "#00c805", accentText: "#06240b", bg: "#f6f8f6" };
 export const BASE = "/robinhood-clone-app";
 export { money };

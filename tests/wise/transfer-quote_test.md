@@ -5,7 +5,7 @@ max_steps: 40
 tags: [wise, payments, fx]
 ---
 
-# Wize 15.1: Transfer quote
+# Borderless 15.1: Transfer quote
 
 Catalog objective: create a USD to INR transfer quote and verify the fee breakdown.
 Key assertion: the rate, fee and arrival estimate are all displayed.

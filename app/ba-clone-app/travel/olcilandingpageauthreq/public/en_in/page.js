@@ -95,7 +95,7 @@ function CheckinInner() {
         <div style={{ display: "grid", gap: 16 }}>
           {done.map((pp, k) => (
             <div className="bx-pass" key={pp.id} data-testid={`boarding-pass-${pp.id}`}>
-              <div className="bx-pass__top"><span>BRITANNIC AIRWAYS · Boarding pass</span><span>{leg.flight}</span></div>
+              <div className="bx-pass__top"><span>SKYLARK AIRWAYS · Boarding pass</span><span>{leg.flight}</span></div>
               <div className="bx-pass__body">
                 <div style={{ gridColumn: "1 / -1" }}><small>Passenger</small><b>{pp.title} {pp.first} {pp.last}</b></div>
                 <div><small>From</small><b>{airport(leg.from).city} ({leg.from})</b></div>

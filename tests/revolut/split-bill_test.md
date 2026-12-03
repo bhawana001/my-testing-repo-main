@@ -5,7 +5,7 @@ max_steps: 40
 tags: [revolut, fintech, p2p]
 ---
 
-# Revolat 19.3: Split bill
+# Orbitly 19.3: Split bill
 
 Catalog objective: split a transaction with a contact.
 Key assertion: a request is created for half the amount.

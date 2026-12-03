@@ -5,7 +5,7 @@ max_steps: 50
 tags: [chase, banking, payments]
 ---
 
-# Chaise Bank 23.3: Bill pay scheduling
+# Crestline Bank 23.3: Bill pay scheduling
 
 Catalog objective: schedule a future dated bill payment.
 Key assertion: the payment is listed as scheduled with its date.

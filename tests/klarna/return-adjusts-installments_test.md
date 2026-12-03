@@ -5,13 +5,13 @@ max_steps: 55
 tags: [klarna, payments, returns]
 ---
 
-# Klarnah 14.4: Return adjusts instalments
+# Splitly 14.4: Return adjusts instalments
 
 Catalog objective: register a return and verify the remaining instalments are recalculated.
 Key assertion: the schedule updates to the reduced amount.
 
 ## Place the order and open the app
-Type "Priya Nair" into "Full name", type "4417" into "Last 4 of ID number", click "Continue with Klarnah", click "Confirm and pay $45.00 today", then click "Open it in the Klarnah app".
+Type "Priya Nair" into "Full name", type "4417" into "Last 4 of ID number", click "Continue with Splitly", click "Confirm and pay $45.00 today", then click "Open it in the Splitly app".
 
 ## Verify the schedule before the return
 Verify "Order total" reads "$180.00", "Outstanding" reads "$135.00" and payments 2, 3 and 4 are each "$45.00".
