@@ -5,7 +5,7 @@ max_steps: 45
 tags: [stripe, payments, errors]
 ---
 
-# Stripey 9.3: Declined card recovery
+# Chargewell 9.3: Declined card recovery
 
 Catalog objective: attempt a payment with a decline test card, then retry with a valid card.
 Key assertion: the error is surfaced inline and the retry succeeds.

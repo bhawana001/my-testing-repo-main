@@ -5,7 +5,7 @@ max_steps: 45
 tags: [zerodha, fintech, orders]
 ---
 
-# Zerodhaa Kyte 17.2: GTT trigger
+# Tradeline 17.2: GTT trigger
 
 Catalog objective: create a GTT with a trigger and a limit price.
 Key assertion: the GTT is listed as active with the correct values.

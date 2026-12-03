@@ -5,7 +5,7 @@ max_steps: 40
 tags: [venmo, fintech, transfers]
 ---
 
-# Venmoo 22.3: Cash out
+# Buddypay 22.3: Cash out
 
 Catalog objective: transfer the balance with the instant option and verify the fee display.
 Key assertion: the fee is shown and the arrival estimate is stated.

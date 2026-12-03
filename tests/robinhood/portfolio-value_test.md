@@ -5,7 +5,7 @@ max_steps: 40
 tags: [robinhood, fintech, portfolio]
 ---
 
-# Robinhud 16.3: Portfolio value
+# Tickr 16.3: Portfolio value
 
 Catalog objective: open the portfolio and verify the total equals the sum of its positions.
 Key assertion: the total matches the computed position sum.

@@ -1,9 +1,9 @@
 "use client";
-// Wize (Wise) clone: transfer quotes that break the fee down, saved recipients,
+// Borderless (Wise) clone: transfer quotes that break the fee down, saved recipients,
 // tracked transfers, and multi-currency balances that convert at the shown rate.
 import { createStore } from "../clones/kit/store";
 
-export const BRAND = { name: "Wize", slug: "wise", mark: "◇",
+export const BRAND = { name: "Borderless", slug: "wise", mark: "◇",
   home: "/wise-clone-app", accent: "#163300", accentText: "#9fe870", bg: "#f5f7f2" };
 export const BASE = "/wise-clone-app";
 

@@ -12,7 +12,7 @@ export default function Home() {
         { href: `${BASE}/history`, label: "History", testId: "nav-history" },
         { href: `${BASE}/insurance`, label: "Insurance", testId: "nav-insurance" },
       ]} />
-      <Page title="PhonePey" sub="UPI, bills and insurance">
+      <Page title="Tapay" sub="UPI, bills and insurance">
         <Card title="Balance">
           <div style={{ fontSize: 30, fontWeight: 700 }} data-testid="balance">{money(s.balance)}</div>
         </Card>

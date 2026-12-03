@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Changing only the letter case of a matching last name does not change the booking-lookup result.","kind":"absolute","risk":"high","derived":true,"expected_answer":{"operator":"equals","operand":"booking-lookup outcome is unchanged across letter-case variations of the same matching last name"}}}

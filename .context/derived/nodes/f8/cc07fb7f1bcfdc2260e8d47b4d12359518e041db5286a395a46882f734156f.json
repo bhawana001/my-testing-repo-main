@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"The stepper lists Account type, About you, Fund it, and Review in that order.","kind":"absolute","risk":"high","derived":true,"expected_answer":{"kind":"absolute","operator":"equals","operand":["Account type","About you","Fund it","Review"],"baseline":null}}}

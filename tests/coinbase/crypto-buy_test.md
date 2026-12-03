@@ -5,7 +5,7 @@ max_steps: 45
 tags: [coinbase, fintech, crypto]
 ---
 
-# Coinbaze 18.1: Crypto buy
+# Ledgerly 18.1: Crypto buy
 
 Catalog objective: buy a small amount of BTC with a test card.
 Key assertion: the purchase is confirmed and the balance is credited.

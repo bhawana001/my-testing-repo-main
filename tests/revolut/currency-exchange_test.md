@@ -5,7 +5,7 @@ max_steps: 40
 tags: [revolut, fintech, fx]
 ---
 
-# Revolat 19.2: Currency exchange
+# Orbitly 19.2: Currency exchange
 
 Catalog objective: exchange between two currency pockets.
 Key assertion: both balances update at the quoted rate.

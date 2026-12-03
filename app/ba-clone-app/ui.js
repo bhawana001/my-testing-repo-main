@@ -1,5 +1,5 @@
 "use client";
-// Shared chrome for the Britannic Airways clone: header, footer and the flight
+// Shared chrome for the Skylark Airways clone: header, footer and the flight
 // search widget used on the home page and every destination page.
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -9,7 +9,7 @@ import { BRAND, R, TODAY, airport, airportLabel, matchAirports, CABINS, PAX_TYPE
 export function Logo() {
   return (
     <Link href={R.home} className="bx-logo" aria-label={`${BRAND.name} home`}>
-      <span>BRITANNIC AIRWAYS</span>
+      <span>SKYLARK AIRWAYS</span>
       <svg width="30" height="12" viewBox="0 0 30 12" aria-hidden="true">
         <path d="M1 9 C9 2, 20 1, 29 2 C21 4, 14 7, 9 11 Z" fill="#c8102e" />
         <path d="M5 10 C12 6, 20 4, 28 4" stroke="#fff" strokeWidth="1" fill="none" />
@@ -57,7 +57,7 @@ export function Header({ over = false }) {
 
 export function Footer() {
   const cols = [
-    ["About Britannic Airways", [["About us", R.offers], ["Sustainability", R.offers], ["Environmental policy", R.help], ["Modern Slavery statement", R.help], ["Careers", R.help]]],
+    ["About Skylark Airways", [["About us", R.offers], ["Sustainability", R.offers], ["Environmental policy", R.help], ["Modern Slavery statement", R.help], ["Careers", R.help]]],
     ["Support", [["Help and contacts", R.help], ["Customer commitment", R.help], ["Accessibility and site help", R.help], ["Flight status", R.status]]],
     ["Policies", [["Privacy policy", R.help], ["Legal", R.help], ["Website security", R.help], ["Cookie policy", R.help]]],
     ["More", [["Flights", R.offers], ["Manage booking", R.manage], ["Check in", R.checkin]]],
@@ -75,7 +75,7 @@ export function Footer() {
           <div className="bx-social" aria-label="Social links"><span>f</span><span>◎</span><span>in</span><span>♪</span><span>𝕏</span><span>▶</span></div>
         </div>
         <div className="bx-foot__bar" style={{ border: 0, marginTop: 0 }}>
-          <span>© Britannic Airways - all rights reserved. A demo clone for test automation.</span>
+          <span>© Skylark Airways - all rights reserved. A demo clone for test automation.</span>
           <a href="#">India - English</a>
         </div>
       </div>

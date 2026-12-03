@@ -5,7 +5,7 @@ max_steps: 40
 tags: [zerodha, fintech, portfolio]
 ---
 
-# Zerodhaa Kyte 17.3: Holdings P&L
+# Tradeline 17.3: Holdings P&L
 
 Catalog objective: open the holdings and verify the P&L maths on one position.
 Key assertion: P&L equals quantity times the price delta.

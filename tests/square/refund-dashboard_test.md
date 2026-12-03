@@ -5,7 +5,7 @@ max_steps: 45
 tags: [square, payments, refunds]
 ---
 
-# Squair 12.4: Refund from the dashboard
+# Tillpoint 12.4: Refund from the dashboard
 
 Catalog objective: refund the latest payment partially from the dashboard.
 Key assertion: the refund is recorded and the balance updates.

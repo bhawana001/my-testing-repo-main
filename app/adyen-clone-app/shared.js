@@ -1,10 +1,10 @@
 "use client";
-// Adyeen (Adyen) clone: a drop-in component with cards, iDEAL and stored
+// Payflux (Adyen) clone: a drop-in component with cards, iDEAL and stored
 // tokens. Every payment produces both a shopper-facing result and a webhook
 // notification, so the merchant order page can be checked against it.
 import { createStore, money } from "../clones/kit/store";
 
-export const BRAND = { name: "Adyeen", slug: "adyen", mark: "◐",
+export const BRAND = { name: "Payflux", slug: "adyen", mark: "◐",
   home: "/adyen-clone-app", accent: "#0abf53", accentText: "#062e18", bg: "#f3f7f4" };
 export const BASE = "/adyen-clone-app";
 export { money };

@@ -5,7 +5,7 @@ max_steps: 40
 tags: [venmo, fintech, cards]
 ---
 
-# Venmoo 22.4: Card transaction feed
+# Buddypay 22.4: Card transaction feed
 
 Catalog objective: verify a card purchase appears with its cashback tag.
 Key assertion: the transaction is listed with the correct merchant.

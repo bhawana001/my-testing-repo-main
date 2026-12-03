@@ -1,0 +1,9 @@
+anchor: ac-23
+combinatorial:
+  reason: state_flow initial state; web-form empty-state limited to step state. 2-wise strength from user-reach risk, not money/auth/data-loss; no ceiling; no unsupported a11y, perf, i18n or responsiveness promise.
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: state_flow initial state; web-form empty-state limited to step state. 2-wise strength from user-reach risk, not money/auth/data-loss; no ceiling; no unsupported a11y, perf, i18n or responsiveness promise.

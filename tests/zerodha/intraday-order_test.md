@@ -5,7 +5,7 @@ max_steps: 45
 tags: [zerodha, fintech, trading]
 ---
 
-# Zerodhaa Kyte 17.1: Intraday order
+# Tradeline 17.1: Intraday order
 
 Catalog objective: place an intraday limit order on a stock.
 Key assertion: the order appears in the order book as open.

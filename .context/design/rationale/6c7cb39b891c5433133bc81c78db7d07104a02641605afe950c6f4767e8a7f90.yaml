@@ -1,0 +1,9 @@
+anchor: ac-36
+combinatorial:
+  reason: as no money/auth/data-loss applies, compatible product variants sampled rather than fabricated outcome variants; no ceiling.
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: eqp valid classes, BVA 10-digit phone/4-digit SSN/5-digit ZIP, state_flow; covering_array strength=2 as no money/auth/data-loss applies, compatible product variants sampled rather than fabricated outcome variants; no ceiling.

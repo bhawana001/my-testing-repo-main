@@ -5,7 +5,7 @@ max_steps: 40
 tags: [american-express, banking, rewards]
 ---
 
-# Amrex 25.1: Membership rewards redemption
+# Larkspur 25.1: Membership rewards redemption
 
 Catalog objective: redeem points for a statement credit.
 Key assertion: points are deducted and the credit shows as pending.

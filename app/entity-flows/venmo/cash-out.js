@@ -19,14 +19,14 @@ export default function Flow({ flow }) {
   }
   return (
     <MobileShell flow={flow} title="Transfer to bank" nav={["Feed", "Pay", "Wallet"]}>
-      <KV k="Venmoo balance" v={money(s.balance)} total testId="balance" />
+      <KV k="Buddypay balance" v={money(s.balance)} total testId="balance" />
       <Field label="Amount" htmlFor="co-amt" error={err}><Input id="co-amt" inputMode="decimal" value={amt} onChange={(e) => setAmt(e.target.value)} /></Field>
       <div className="ee-stack" role="radiogroup" aria-label="Transfer speed">
         <RadioCard name="speed" value="instant" checked={speed === "instant"} onChange={setSpeed} title="Instant" desc="1.75% fee (min $0.25, max $25) · arrives in minutes" right={<span data-testid="instant-fee">{money(instantFee(n))} fee</span>} />
         <RadioCard name="speed" value="standard" checked={speed === "standard"} onChange={setSpeed} title="1–3 business days" desc="No fee" right="Free" />
       </div>
       <KV k="Fee" v={money(fee)} testId="fee" /><KV k="You'll receive" v={money(net)} total testId="net" /><KV k="Arrives" v={speed === "instant" ? "In minutes" : "1–3 business days"} testId="arrival" />
-      <Btn block onClick={go} data-testid="co-transfer">Transfer {money(n)} to Chaise •••• 4821</Btn>
+      <Btn block onClick={go} data-testid="co-transfer">Transfer {money(n)} to Crestline •••• 4821</Btn>
       {last && <Alert tone="ok" data-testid="co-result">Transfer {last.id}: {money(last.amount)} sent{last.fee ? ` with a ${money(last.fee)} instant fee` : ""}. You'll receive {money(last.net)} · {last.eta}.</Alert>}
     </MobileShell>
   );

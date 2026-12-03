@@ -1,6 +1,6 @@
 # Check-in FAQ — Customer Support
 
-**Britannic Airways · Help centre**
+**Skylark Airways · Help centre**
 
 **When can I check in online?**
 From 24 hours before your flight leaves, until 1 hour before it leaves.

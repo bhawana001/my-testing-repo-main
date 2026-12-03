@@ -1,12 +1,12 @@
 "use client";
-// Britannic Airways clone (British Airways). Every page lives under the same
+// Skylark Airways clone (British Airways). Every page lives under the same
 // path the real site uses (/travel/home/public/en_in, /travel/managebooking/...,
 // /content/en/in/flights/england/london, /nx/b/account/...), prefixed with
 // /ba-clone-app. Fares, schedules and statuses are deterministic and "now" is
 // pinned, so a Kane run sees the same prices and check-in windows every time.
 import { createStore } from "../clones/kit/store";
 
-export const BRAND = { name: "Britannic Airways", slug: "ba", code: "BX", club: "The Britannic Club", points: "Avions" };
+export const BRAND = { name: "Skylark Airways", slug: "ba", code: "BX", club: "The Skylark Club", points: "Avions" };
 export const BASE = "/ba-clone-app";
 export const R = {
   home: `${BASE}/travel/home/public/en_in`,
@@ -272,7 +272,7 @@ export const HELP = [
   { q: "Can I change my flight?", a: "Plus fares can be changed for free. Standard fares can be changed for a fee plus any fare difference. Basic fares cannot be changed." },
   { q: "How do I request a special meal?", a: "Choose a special meal in Manage My Booking up to 24 hours before departure. Options include vegetarian, vegan, Hindu, Jain, halal, kosher and gluten-free." },
   { q: "My flight is cancelled. What happens now?", a: "We will rebook you onto the next available flight and email the new itinerary. You can see your new flight in Manage My Booking, or request a refund there instead." },
-  { q: "How do I collect Avions?", a: "Join The Britannic Club for free and add your membership number when you book. You collect Avions on every flight with us and our partner airlines." },
+  { q: "How do I collect Avions?", a: "Join The Skylark Club for free and add your membership number when you book. You collect Avions on every flight with us and our partner airlines." },
 ];
 
 export const MEALS = ["Standard", "Vegetarian (Asian)", "Vegan", "Jain", "Hindu", "Halal", "Gluten-free"];

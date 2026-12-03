@@ -5,7 +5,7 @@ max_steps: 45
 tags: [razorpay, payments, upi]
 ---
 
-# Razorpie 11.2: UPI intent
+# Gatewise 11.2: UPI intent
 
 Catalog objective: choose UPI and verify the intent screen with VPA entry works.
 Key assertion: VPA validation and the success state both render.

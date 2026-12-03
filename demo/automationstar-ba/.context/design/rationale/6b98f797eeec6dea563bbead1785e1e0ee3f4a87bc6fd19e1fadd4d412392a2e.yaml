@@ -1,0 +1,9 @@
+anchor: ac-1
+combinatorial:
+  reason: 'Techniques: negative/error for a blocked completion path; equivalence partitioning for acceptable versus too-soon passport-validity classes; temporal for comparison of passport expiry against the last flight date. No combinatorial sweep was needed because the invalid validity class itself changes the outcome.'
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: 'Techniques: negative/error for a blocked completion path; equivalence partitioning for acceptable versus too-soon passport-validity classes; temporal for comparison of passport expiry against the last flight date. No combinatorial sweep was needed because the invalid validity class itself changes the outcome.'

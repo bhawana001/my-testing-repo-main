@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"A dangerous-goods declaration is required before check-in can complete.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"a dangerous-goods confirmation that must be completed before check-in can finish"}}}

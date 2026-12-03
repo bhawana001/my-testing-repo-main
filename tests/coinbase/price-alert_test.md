@@ -5,7 +5,7 @@ max_steps: 40
 tags: [coinbase, fintech, alerts]
 ---
 
-# Coinbaze 18.4: Price alert
+# Ledgerly 18.4: Price alert
 
 Catalog objective: set a price alert on ETH.
 Key assertion: the alert is saved with its target price.

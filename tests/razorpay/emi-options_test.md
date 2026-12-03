@@ -5,7 +5,7 @@ max_steps: 45
 tags: [razorpay, payments, emi]
 ---
 
-# Razorpie 11.3: EMI options
+# Gatewise 11.3: EMI options
 
 Catalog objective: open payment options on a high value order and verify the EMI plans list.
 Key assertion: the EMI tenures are shown with the correct interest.
@@ -14,7 +14,7 @@ Key assertion: the EMI tenures are shown with the correct interest.
 Verify the "Nexa 12 Pro 5G (256 GB)" card at "₹48,999.00" carries an "EMI available" badge and the "Cotton kurta set" card does not.
 
 ## Open the checkout for the high value order
-Click "Pay now" on "Nexa 12 Pro 5G (256 GB)" and verify the dialog title reads "Razorpie · ₹48,999.00" and an "EMI" method is listed.
+Click "Pay now" on "Nexa 12 Pro 5G (256 GB)" and verify the dialog title reads "Gatewise · ₹48,999.00" and an "EMI" method is listed.
 
 ## Open the EMI panel
 Choose "EMI" and verify the bank is "HDFB Bank" with a plans table.

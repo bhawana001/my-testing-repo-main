@@ -32,7 +32,7 @@ export default function CardPage() {
   return (
     <Shell brand={BRAND}>
       <TopBar brand={BRAND} nav={[{ href: BASE, label: "Home" }, { href: `${BASE}/cashout`, label: "Cash out" }]} />
-      <Page title="Venmoo card">
+      <Page title="Buddypay card">
         {notice && <Banner tone="ok" testId="card-notice" onClose={() => setNotice(null)}>{notice}</Banner>}
 
         <Card title="Rewards" testId="rewards-card">

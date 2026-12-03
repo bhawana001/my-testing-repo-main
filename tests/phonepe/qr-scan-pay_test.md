@@ -5,7 +5,7 @@ max_steps: 45
 tags: [phonepe, fintech, upi]
 ---
 
-# PhonePey 21.1: QR scan to pay
+# Tapay 21.1: QR scan to pay
 
 Catalog objective: simulate the scan-to-pay flow with amount entry.
 Key assertion: the payment succeeds with the merchant name shown.

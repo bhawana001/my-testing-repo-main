@@ -5,7 +5,7 @@ max_steps: 40
 tags: [paytm, fintech, recharge]
 ---
 
-# Paytem 20.2: Mobile recharge
+# Rechargo 20.2: Mobile recharge
 
 Catalog objective: recharge a prepaid number, choosing a plan.
 Key assertion: the plan amount is charged and a receipt is shown.

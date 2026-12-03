@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Submitting a matching 6-character booking reference and last name finds the booking.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"the booking is shown after \"Find my booking\" is submitted with a matching 6-character booking reference and last name"}}}

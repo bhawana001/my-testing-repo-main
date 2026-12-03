@@ -1,10 +1,10 @@
 "use client";
-// Klarnah (Klarna) clone: pay-in-4 at a merchant checkout, a real credit
+// Splitly (Klarna) clone: pay-in-4 at a merchant checkout, a real credit
 // decision that can decline, and an app view whose schedule recalculates when
 // part of the order is returned.
 import { createStore, money } from "../clones/kit/store";
 
-export const BRAND = { name: "Klarnah", slug: "klarna", mark: "◒",
+export const BRAND = { name: "Splitly", slug: "klarna", mark: "◒",
   home: "/klarna-clone-app", accent: "#ffb3c7", accentText: "#17120f", bg: "#fdf6f8" };
 export const BASE = "/klarna-clone-app";
 export { money };

@@ -5,7 +5,7 @@ max_steps: 40
 tags: [british-airways, airline, manage-booking, ancillaries]
 ---
 
-# Britannic Airways: Add a checked bag in Manage My Booking
+# Skylark Airways: Add a checked bag in Manage My Booking
 
 Objective: retrieve a booking by reference and last name and buy an extra checked bag.
 Key assertion: the passenger now has 2 bags and the extra payment appears in the booking's payments.

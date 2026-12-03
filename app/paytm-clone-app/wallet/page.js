@@ -46,7 +46,7 @@ export default function WalletPage() {
           </Banner>
         )}
 
-        <Card title="Paytem Wallet" testId="wallet-card">
+        <Card title="Rechargo Wallet" testId="wallet-card">
           <div style={{ fontSize: 30, fontWeight: 700 }} data-testid="wallet-balance">{money(s.walletBalance)}</div>
           <Row label="Linked bank" value={s.bankAccount} testId="linked-bank" />
         </Card>

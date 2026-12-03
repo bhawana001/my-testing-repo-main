@@ -37,7 +37,7 @@ export default function StatementsPage() {
 
   function download(st) {
     const blob = buildPdf([
-      "Chaise Bank",
+      "Crestline Bank",
       `Statement period: ${st.period}`,
       `Account: ${st.account}`,
       "",
@@ -50,7 +50,7 @@ export default function StatementsPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `chaise-statement-${st.id}.pdf`;
+    a.download = `crestline-statement-${st.id}.pdf`;
     document.body.appendChild(a);
     a.click();
     a.remove();

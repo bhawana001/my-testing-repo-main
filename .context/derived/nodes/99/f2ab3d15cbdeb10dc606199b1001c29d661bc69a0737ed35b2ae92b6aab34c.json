@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"The nine-digit phone field shows an inline validation error after Continue.","kind":"presence","risk":"high","derived":true,"expected_answer":{"kind":"presence","operator":"exists","operand":"inline validation error beneath the phone field","baseline":null}}}

@@ -5,7 +5,7 @@ max_steps: 45
 tags: [paypal, payments, disputes]
 ---
 
-# PayPaal 10.4: Dispute filing
+# PayCo 10.4: Dispute filing
 
 Catalog objective: open a transaction and start a dispute with a reason.
 Key assertion: a dispute case is created with a reference id.

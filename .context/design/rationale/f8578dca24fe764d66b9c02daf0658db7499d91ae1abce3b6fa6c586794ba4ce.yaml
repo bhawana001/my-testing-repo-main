@@ -1,0 +1,9 @@
+anchor: ac-39
+combinatorial:
+  reason: risk gate, no ceiling.
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: state_flow backward transition on third step; strength=2 risk gate, no ceiling.

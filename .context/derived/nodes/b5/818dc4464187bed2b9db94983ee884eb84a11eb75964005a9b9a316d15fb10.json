@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"A five-digit SSN is not accepted as an unmodified SSN value.","kind":"forbidden-presence","risk":"high","derived":true,"expected_answer":{"kind":"forbidden-presence","operator":"exists","operand":"five-digit SSN accepted as the entered SSN value","baseline":null}}}

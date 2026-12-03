@@ -38,17 +38,17 @@ export default function CheckoutPage() {
 
   return (
     <Shell brand={BRAND}>
-      <TopBar brand={BRAND} nav={[{ href: BASE, label: "Store" }, { href: `${BASE}/app`, label: "Klarnah app" }]} />
+      <TopBar brand={BRAND} nav={[{ href: BASE, label: "Store" }, { href: `${BASE}/app`, label: "Splitly app" }]} />
       <Page title="Checkout" sub={`${CART.merchant} · ${money(total)}`}>
         {stage === "form" && (
           <div className="ck-split">
             <Card title="How do you want to pay?" testId="methods">
-              <Radio name="m" label="Pay in 4 with Klarnah" detail="4 interest-free payments, every 2 weeks"
+              <Radio name="m" label="Pay in 4 with Splitly" detail="4 interest-free payments, every 2 weeks"
                      testId="method-klarna" checked={method === "klarna"} onChange={() => setMethod("klarna")} />
               <Radio name="m" label="Card" detail="Pay the full amount now"
                      testId="method-card" checked={method === "card"} onChange={() => setMethod("card")} />
             </Card>
-            <Card title="Klarnah — quick check">
+            <Card title="Splitly — quick check">
               <Field label="Full name" error={err}>
                 <Input value={name} onChange={(e) => setName(e.target.value)} aria-label="Full name" data-testid="kl-name" />
               </Field>
@@ -59,7 +59,7 @@ export default function CheckoutPage() {
               <Field label="Date of birth">
                 <Input type="date" value={dob} onChange={(e) => setDob(e.target.value)} aria-label="Date of birth" data-testid="kl-dob" />
               </Field>
-              <Btn block disabled={method !== "klarna"} onClick={assess} data-testid="kl-continue">Continue with Klarnah</Btn>
+              <Btn block disabled={method !== "klarna"} onClick={assess} data-testid="kl-continue">Continue with Splitly</Btn>
             </Card>
           </div>
         )}
@@ -88,7 +88,7 @@ export default function CheckoutPage() {
 
         {stage === "declined" && (
           <>
-            <Banner tone="bad" title="Klarnah can't approve this purchase" testId="credit-declined">
+            <Banner tone="bad" title="Splitly can't approve this purchase" testId="credit-declined">
               This decision is based on a soft credit check and doesn't affect your credit score.
             </Banner>
             <Card title="Other ways to pay" testId="fallback-options">
@@ -107,7 +107,7 @@ export default function CheckoutPage() {
             <Banner tone="ok" title="Order placed" testId="order-placed">
               Order <strong data-testid="order-id">{s.order.id}</strong> confirmed with Pay in 4.
             </Banner>
-            <Btn as="link" href={`${BASE}/app`} data-testid="open-app">Open it in the Klarnah app</Btn>
+            <Btn as="link" href={`${BASE}/app`} data-testid="open-app">Open it in the Splitly app</Btn>
           </>
         )}
       </Page>

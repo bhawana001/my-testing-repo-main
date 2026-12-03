@@ -5,7 +5,7 @@ max_steps: 45
 tags: [robinhood, fintech, trading]
 ---
 
-# Robinhud 16.1: Market buy
+# Tickr 16.1: Market buy
 
 Catalog objective: search a ticker and place a one share market buy.
 Key assertion: the order fills and the share count updates.

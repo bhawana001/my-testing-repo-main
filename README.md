@@ -67,7 +67,7 @@ Scripts: `npm run gen:registry`, `npm run gen:tests`, `npm run gen:plan`, `npm r
 | Vercel (free tier) | Hosting, preview deploys per push | GitHub integration |
 | LambdaTest / Kane CLI | CI browser runs (`.github/workflows/kane-tests.yml`) | `LT_USERNAME` / `LT_ACCESS_KEY` secrets |
 
-Entity Evals flows are fully self-contained: in-app state, fixed seed data, no network calls and no keys. Payment widgets (Stripely hosted checkout, 3-D Secure, declines, PayPally popups, Razorpaid, Adyenly drop-in and iDEAL, Klarnah), OTP, e-sign, realtime co-editing and email round trips are all simulated in-app so every Kane run is deterministic and repeatable. Stripe test mode and Supabase realtime were deliberately not wired in: both would add keys and shared mutable state that one run could leave behind for the next.
+Entity Evals flows are fully self-contained: in-app state, fixed seed data, no network calls and no keys. Payment widgets (Stripely hosted checkout, 3-D Secure, declines, PayPally popups, Razorpaid, Adyenly drop-in and iDEAL, Splitly), OTP, e-sign, realtime co-editing and email round trips are all simulated in-app so every Kane run is deterministic and repeatable. Stripe test mode and Supabase realtime were deliberately not wired in: both would add keys and shared mutable state that one run could leave behind for the next.
 
 ## Local development
 

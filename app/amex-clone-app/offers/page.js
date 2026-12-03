@@ -27,7 +27,7 @@ export default function Offers() {
   return (
     <Shell brand={BRAND}>
       <Nav />
-      <Page title="Amrex Offers" sub={`${s.addedOffers.length} added to ${CARD.number}`}>
+      <Page title="Larkspur Offers" sub={`${s.addedOffers.length} added to ${CARD.number}`}>
         {notice && <Banner tone={notice.tone} testId="offer-notice" onClose={() => setNotice(null)}>{notice.msg}</Banner>}
 
         <Card title="Available offers" testId="offer-catalog">

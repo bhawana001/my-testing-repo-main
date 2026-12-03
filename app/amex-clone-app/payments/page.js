@@ -4,7 +4,7 @@ import { Shell, Page, Card, Btn, Input, Select, Field, Radio, Badge, Banner, Row
 import Nav from "../Nav";
 import { BRAND, useStore, money, paymentRef } from "../shared";
 
-const SOURCES = ["Chaise Bank ••••8841", "Harbour Credit Union ••••2210"];
+const SOURCES = ["Crestline Bank ••••8841", "Harbour Credit Union ••••2210"];
 
 export default function Payments() {
   const [s, update] = useStore();

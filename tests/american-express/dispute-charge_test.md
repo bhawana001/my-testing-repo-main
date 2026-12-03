@@ -5,7 +5,7 @@ max_steps: 45
 tags: [american-express, banking, disputes]
 ---
 
-# Amrex 25.3: Dispute a charge
+# Larkspur 25.3: Dispute a charge
 
 Catalog objective: start a dispute on a recent charge.
 Key assertion: a case is opened with a confirmation.

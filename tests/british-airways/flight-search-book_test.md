@@ -5,7 +5,7 @@ max_steps: 60
 tags: [british-airways, airline, booking, payments]
 ---
 
-# Britannic Airways: Search and book a return flight
+# Skylark Airways: Search and book a return flight
 
 Objective: search New Delhi to London, pick fares on both legs, enter a passenger, pay with 3-D Secure.
 Key assertion: the booking is confirmed with a booking reference and the correct total.

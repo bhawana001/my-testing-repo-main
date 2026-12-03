@@ -11,7 +11,7 @@ export default function Home() {
         { href: `${BASE}/send`, label: "Send money", testId: "nav-send" },
         { href: `${BASE}/activity`, label: "Activity", testId: "nav-activity" },
       ]} />
-      <Page title={`Hello, ${ACCOUNT.name.split(" ")[0]}`} sub="Your PayPaal balance">
+      <Page title={`Hello, ${ACCOUNT.name.split(" ")[0]}`} sub="Your PayCo balance">
         <Card testId="balance-card">
           <div style={{ fontSize: 34, fontWeight: 700 }} data-testid="balance">{money(ACCOUNT.balance)}</div>
           <Row label="Linked card" value={`${ACCOUNT.card.brand} ending in ${ACCOUNT.card.last4}`} />

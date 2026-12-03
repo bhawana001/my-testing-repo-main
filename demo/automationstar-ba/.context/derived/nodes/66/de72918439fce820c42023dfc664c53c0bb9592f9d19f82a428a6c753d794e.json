@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"\"Check in\" remains disabled until the dangerous-goods declaration is confirmed.","kind":"forbidden-presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"an enabled \"Check in\" control before the dangerous-goods declaration is confirmed"}}}

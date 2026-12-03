@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"A passport number made of 8 letters and numbers is accepted.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"an 8-character passport number made of letters and numbers is accepted"}}}

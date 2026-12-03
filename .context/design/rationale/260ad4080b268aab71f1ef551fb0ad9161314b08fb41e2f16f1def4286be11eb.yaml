@@ -1,0 +1,9 @@
+anchor: ac-27
+combinatorial:
+  reason: 'eqp and web-form required-fields: five same-outcome omissions as parameters. 2-wise strength risk gate (user-reach, no money/auth/data-loss), pairwise interaction sampled but no ungrounded combinations asserted; no ceiling.'
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: 'eqp and web-form required-fields: five same-outcome omissions as parameters. 2-wise strength risk gate (user-reach, no money/auth/data-loss), pairwise interaction sampled but no ungrounded combinations asserted; no ceiling.'

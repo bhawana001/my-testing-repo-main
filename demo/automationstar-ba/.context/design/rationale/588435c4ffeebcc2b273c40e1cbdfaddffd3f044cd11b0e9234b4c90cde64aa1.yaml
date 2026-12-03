@@ -1,0 +1,9 @@
+anchor: ac-4
+combinatorial:
+  reason: 'Techniques: negative/error for forbidden selections and blocked continuation; state/flow because the seat step gates progress in the multi-step check-in journey; equivalence partitioning across available, already-taken, and duplicate-within-booking seat states. No combinatorial sweep was used because each invalid seat state changes the outcome and is exercised directly.'
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: 'Techniques: negative/error for forbidden selections and blocked continuation; state/flow because the seat step gates progress in the multi-step check-in journey; equivalence partitioning across available, already-taken, and duplicate-within-booking seat states. No combinatorial sweep was used because each invalid seat state changes the outcome and is exercised directly.'

@@ -5,7 +5,7 @@ max_steps: 40
 tags: [paytm, fintech, bills]
 ---
 
-# Paytem 20.3: Electricity bill
+# Rechargo 20.3: Electricity bill
 
 Catalog objective: fetch an electricity bill by consumer number and pay it.
 Key assertion: the fetched amount matches the amount paid.

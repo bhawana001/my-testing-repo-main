@@ -64,7 +64,7 @@ export default function Merchant() {
   return (
     <Shell brand={BRAND}>
       <TopBar brand={BRAND} nav={[{ href: `${BASE}/link`, label: "Payment link", testId: "nav-link" }]} />
-      <Page title="Kraft Bazaar" sub="Demo merchant using Razorpie Checkout">
+      <Page title="Kraft Bazaar" sub="Demo merchant using Gatewise Checkout">
         {receipt && (
           <Banner tone="ok" title="Payment successful" testId="payment-success">
             Payment <strong data-testid="payment-id">{receipt.id}</strong> captured for <strong data-testid="paid-amount">{money(receipt.amount)}</strong>
@@ -90,7 +90,7 @@ export default function Merchant() {
         </Card>
       </Page>
 
-      <Modal open={Boolean(order)} title={`Razorpie · ${order ? money(order.amount) : ""}`}
+      <Modal open={Boolean(order)} title={`Gatewise · ${order ? money(order.amount) : ""}`}
              onClose={() => setOrder(null)} testId="checkout-modal">
         <div className="ck-muted" style={{ marginBottom: 10 }}>{order?.label}</div>
         <div data-testid="method-list">

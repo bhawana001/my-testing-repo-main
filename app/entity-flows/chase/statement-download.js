@@ -7,7 +7,7 @@ import { Card, Table, Btn, Badge, Alert } from "@/app/components/eval/ui";
 
 // Builds a small but valid PDF in the browser so the download is a real, non-empty file.
 export function buildStatementPdf(period) {
-  const lines = [`Chaise Bank - Total Checking (**** 4821)`, `Statement period: ${period}`, `Opening balance: $3,902.10`, `Deposits: $2,450.00`, `Withdrawals: $2,141.55`, `Closing balance: $4,210.55`, ...Array.from({ length: 24 }, (_, i) => `2026-08-${String(i + 1).padStart(2, "0")}  Transaction ${i + 1}  -$${(12.5 + i * 3.25).toFixed(2)}`)];
+  const lines = [`Crestline Bank - Total Checking (**** 4821)`, `Statement period: ${period}`, `Opening balance: $3,902.10`, `Deposits: $2,450.00`, `Withdrawals: $2,141.55`, `Closing balance: $4,210.55`, ...Array.from({ length: 24 }, (_, i) => `2026-08-${String(i + 1).padStart(2, "0")}  Transaction ${i + 1}  -$${(12.5 + i * 3.25).toFixed(2)}`)];
   let content = "BT /F1 11 Tf 40 780 Td 14 TL\n";
   for (const l of lines) content += `(${l.replace(/[()\\]/g, "")}) Tj T*\n`;
   content += "ET";
@@ -27,7 +27,7 @@ export default function Flow({ flow }) {
   function download(st) {
     const pdf = buildStatementPdf(st.period);
     const blob = new Blob([pdf], { type: "application/pdf" });
-    const name = `chaise-statement-${st.id}.pdf`;
+    const name = `crestline-statement-${st.id}.pdf`;
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
     const info = { id: st.id, name, bytes: blob.size, at: "just now" };
     setLast(info);

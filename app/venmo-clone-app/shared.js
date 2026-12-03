@@ -1,10 +1,10 @@
 "use client";
-// Venmoo (Venmo) clone: social payments where privacy genuinely controls who
+// Buddypay (Venmo) clone: social payments where privacy genuinely controls who
 // sees a feed entry, money requests you can remind on, instant or standard cash
 // out with different fees, and a card feed carrying cashback tags.
 import { createStore, money } from "../clones/kit/store";
 
-export const BRAND = { name: "Venmoo", slug: "venmo", mark: "◍",
+export const BRAND = { name: "Buddypay", slug: "venmo", mark: "◍",
   home: "/venmo-clone-app", accent: "#008cff", accentText: "#fff", bg: "#f4f9ff" };
 export const BASE = "/venmo-clone-app";
 export { money };
@@ -17,7 +17,7 @@ export const FRIENDS = [
 ];
 
 export const PRIVACY = [
-  { id: "public", label: "Public", detail: "Everyone on Venmoo can see this" },
+  { id: "public", label: "Public", detail: "Everyone on Buddypay can see this" },
   { id: "friends", label: "Friends", detail: "Only your friends can see this" },
   { id: "private", label: "Private", detail: "Only you and the other person" },
 ];
@@ -29,7 +29,7 @@ export const CASHOUT = {
 
 const SEED = {
   balance: 428.6,
-  bank: "Chaise Bank ••••8841",
+  bank: "Crestline Bank ••••8841",
   feed: [
     { id: "p1", from: "Priya Nair", to: "Mira Shah", amount: 32.0, note: "🎟️ Concert tix",
       privacy: "friends", at: "2026-09-11", kind: "payment" },

@@ -55,7 +55,7 @@ export default function CardPage() {
 
         <Card testId="card-panel">
           <div className="ck-tile" style={{ background: "#191c1f", color: "#fff", padding: 20, borderRadius: 12 }}>
-            <div className="ck-muted" style={{ color: "#aaa" }}>Revolat virtual</div>
+            <div className="ck-muted" style={{ color: "#aaa" }}>Orbitly virtual</div>
             <div style={{ fontSize: 20, letterSpacing: 2, margin: "10px 0" }}>5375 •••• •••• 4218</div>
             <div className="ck-muted" style={{ color: "#aaa" }}>Priya Nair · 04/29</div>
           </div>

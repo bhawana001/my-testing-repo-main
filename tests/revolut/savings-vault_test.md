@@ -5,7 +5,7 @@ max_steps: 45
 tags: [revolut, fintech, savings]
 ---
 
-# Revolat 19.4: Savings vault
+# Orbitly 19.4: Savings vault
 
 Catalog objective: enable the round-up vault and verify the rule is active.
 Key assertion: the vault shows the round-up toggle on.

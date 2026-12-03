@@ -5,9 +5,9 @@ max_steps: 25
 tags: [british-airways, airline, loyalty, auth]
 ---
 
-# Britannic Airways: Club log in shows Avions and trips
+# Skylark Airways: Club log in shows Avions and trips
 
-Objective: log in to The Britannic Club.
+Objective: log in to The Skylark Club.
 Key assertion: the account shows the Avions balance and the member's upcoming trip.
 
 ## Log in

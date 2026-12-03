@@ -5,7 +5,7 @@ max_steps: 40
 tags: [wise, payments, tracking]
 ---
 
-# Wize 15.3: Transfer tracking
+# Borderless 15.3: Transfer tracking
 
 Catalog objective: open an in-flight transfer and check its status steps.
 Key assertion: the timeline shows the current step accurately.

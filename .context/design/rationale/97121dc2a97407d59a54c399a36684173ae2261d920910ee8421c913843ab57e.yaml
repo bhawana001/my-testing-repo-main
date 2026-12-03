@@ -1,0 +1,9 @@
+anchor: ac-25
+combinatorial:
+  reason: ', product × identity × navigation pairwise combinations grouped by outcome; no ceiling.'
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: negative / required-fields / empty-state, empty representative from BVA; strength=2, product × identity × navigation pairwise combinations grouped by outcome; no ceiling.

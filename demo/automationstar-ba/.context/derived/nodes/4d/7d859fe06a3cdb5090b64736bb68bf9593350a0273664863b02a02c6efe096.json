@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Online check-in can be started from 24 hours before departure until 60 minutes before departure.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"a way to start online check-in from 24 hours before departure until 60 minutes before departure"}}}

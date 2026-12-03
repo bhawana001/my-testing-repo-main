@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"If either booking-lookup field is empty, the page shows \"Enter your booking reference and last name.\"","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"Enter your booking reference and last name."}}}

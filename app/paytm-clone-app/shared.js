@@ -1,9 +1,9 @@
 "use client";
-// Paytem (Paytm) clone: UPI transfers, prepaid recharges, electricity bill
+// Rechargo (Paytm) clone: UPI transfers, prepaid recharges, electricity bill
 // fetch-and-pay, wallet-to-bank settlement, and movie seat booking.
 import { createStore, inr } from "../clones/kit/store";
 
-export const BRAND = { name: "Paytem", slug: "paytm", mark: "◐",
+export const BRAND = { name: "Rechargo", slug: "paytm", mark: "◐",
   home: "/paytm-clone-app", accent: "#00b9f1", accentText: "#03232e", bg: "#f2fafd" };
 export const BASE = "/paytm-clone-app";
 export { inr as money };

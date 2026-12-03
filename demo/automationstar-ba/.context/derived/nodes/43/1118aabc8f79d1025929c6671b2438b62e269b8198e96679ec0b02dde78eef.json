@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Before 24 hours before departure, the passenger cannot start check-in.","kind":"forbidden-presence","risk":"high","derived":true,"expected_answer":{"operator":"exists","operand":"a way to start online check-in before 24 hours before departure"}}}

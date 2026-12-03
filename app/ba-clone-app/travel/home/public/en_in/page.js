@@ -72,10 +72,10 @@ export default function Home() {
           <div className="bx-explore__title"><small>The world is yours</small><h2>to explore</h2></div>
           <div className="bx-col">
             <Link href={R.help} className="bx-tile" style={{ height: 200, backgroundImage: `url(${img(IMG.lounge, 500)})` }}><span>Our lounges</span></Link>
-            <Link href={R.help} className="bx-tile" style={{ height: 260, backgroundImage: `url(${img(IMG.window, 500)})` }}><span>The Britannic experience</span></Link>
+            <Link href={R.help} className="bx-tile" style={{ height: 260, backgroundImage: `url(${img(IMG.window, 500)})` }}><span>The Skylark experience</span></Link>
           </div>
           <div className="bx-col" style={{ marginTop: -16 }}>
-            <Link href={R.help} className="bx-tile" style={{ height: 258, backgroundImage: `url(${img(IMG.wing, 500)})` }}><span>Britannic Better World</span></Link>
+            <Link href={R.help} className="bx-tile" style={{ height: 258, backgroundImage: `url(${img(IMG.wing, 500)})` }}><span>Skylark Better World</span></Link>
             <Link href={R.help} className="bx-tile" style={{ height: 200, backgroundImage: `url(${img(IMG.cabin, 500)})` }}><span>Our cabins</span></Link>
           </div>
           <div className="bx-col">
@@ -89,7 +89,7 @@ export default function Home() {
         <div className="bx-wrap">
           <div className="bx-journey__h"><small>With you every step</small><h2>of the journey</h2></div>
           <div className="bx-promo">
-            <div className="bx-cardart">IndusLand Bank · Britannic<b>VISA</b></div>
+            <div className="bx-cardart">IndusLand Bank · Skylark<b>VISA</b></div>
             <div>
               <h3>Collect 20,000 bonus Avions as a warm welcome</h3>
               <p>Apply for the IndusLand Bank Avions Infinite Credit Card and you'll also collect 6 Avions for every INR 200 spent. Ready for your next travel adventure? T&Cs apply.</p>
@@ -98,7 +98,7 @@ export default function Home() {
           </div>
           <div className="bx-trio">
             <div><div className="pic" style={{ backgroundImage: `url(${img(IMG.landing, 200)})` }} /><div className="body"><h3>Before you fly</h3><p>Check your baggage allowance, entry requirements and discover additional services to help your trip go smoothly.</p><Link href={R.help}>Plan your journey →</Link></div></div>
-            <div><div className="pic" style={{ background: "#3b3fa0", color: "#fff", display: "grid", placeItems: "center", fontSize: 14 }}>IndiGlo</div><div className="body"><h3>IndiGlo</h3><p>Travel to 26 destinations in India on Britannic codeshare flights operated by our partner IndiGlo.</p><Link href={R.offers}>Find out more →</Link></div></div>
+            <div><div className="pic" style={{ background: "#3b3fa0", color: "#fff", display: "grid", placeItems: "center", fontSize: 14 }}>IndiGlo</div><div className="body"><h3>IndiGlo</h3><p>Travel to 26 destinations in India on Skylark codeshare flights operated by our partner IndiGlo.</p><Link href={R.offers}>Find out more →</Link></div></div>
             <div><div className="pic" style={{ backgroundImage: `url(${img(IMG.board, 200)})` }} /><div className="body"><h3>If you need to contact us</h3><p>We're always here to help. Our friendly Customer Services team are on hand to answer all of your queries.</p><Link href={R.help}>How to contact us →</Link></div></div>
           </div>
         </div>

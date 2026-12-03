@@ -5,7 +5,7 @@ max_steps: 45
 tags: [coinbase, fintech, crypto]
 ---
 
-# Coinbaze 18.3: Send to address
+# Ledgerly 18.3: Send to address
 
 Catalog objective: initiate a send and verify address validation and warning states.
 Key assertion: an invalid address is blocked before confirming.

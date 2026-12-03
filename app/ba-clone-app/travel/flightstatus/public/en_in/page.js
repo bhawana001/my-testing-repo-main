@@ -12,7 +12,7 @@ export default function FlightStatus() {
       <div className="bx-wrap bx-page">
         <div className="bx-crumb"><Link href={R.home}>Home</Link> › Flight status</div>
         <h1 className="bx-h1">Flight status</h1>
-        <p className="bx-lead">Check live departure and arrival times for Britannic Airways flights from yesterday, today and tomorrow.</p>
+        <p className="bx-lead">Check live departure and arrival times for Skylark Airways flights from yesterday, today and tomorrow.</p>
         <StatusForm />
       </div>
       <Footer />

@@ -1,0 +1,9 @@
+anchor: ac-28
+combinatorial:
+  reason: risk gate; no ceiling.
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: eqp malformed-vs-well-formed and negative formats/error-messages; strength=2 risk gate; no ceiling.

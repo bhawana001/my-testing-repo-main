@@ -5,9 +5,9 @@ max_steps: 40
 tags: [stripe, payments, checkout]
 ---
 
-# Stripey 9.1: Hosted checkout
+# Chargewell 9.1: Hosted checkout
 
-Catalog objective: complete a Stripey Checkout payment with test card 4242.
+Catalog objective: complete a Chargewell Checkout payment with test card 4242.
 Key assertion: the success page is reached and the amount is correct.
 
 ## Verify the checkout total

@@ -1,0 +1,9 @@
+anchor: ac-31
+combinatorial:
+  reason: (user-reach risk), no ceiling.
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: expand_bva(length_min=10) returned [0,9,10,11], empty,null; 9 underflow here; 10 valid in s9, 11 same valid class; strength=2 (user-reach risk), no ceiling.

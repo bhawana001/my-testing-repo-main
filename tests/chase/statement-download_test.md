@@ -5,7 +5,7 @@ max_steps: 50
 tags: [chase, banking, documents]
 ---
 
-# Chaise Bank 23.4: Statement download
+# Crestline Bank 23.4: Statement download
 
 Catalog objective: download last month's statement PDF.
 Key assertion: the PDF downloads and is non-empty.

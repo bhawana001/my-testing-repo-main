@@ -34,71 +34,71 @@
   },
   "stripe": {
    "app": "/stripe-clone-app",
-   "brand": "Stripey"
+   "brand": "Chargewell"
   },
   "paypal": {
    "app": "/paypal-clone-app",
-   "brand": "PayPaal"
+   "brand": "PayCo"
   },
   "razorpay": {
    "app": "/razorpay-clone-app",
-   "brand": "Razorpie"
+   "brand": "Gatewise"
   },
   "square": {
    "app": "/square-clone-app",
-   "brand": "Squair"
+   "brand": "Tillpoint"
   },
   "adyen": {
    "app": "/adyen-clone-app",
-   "brand": "Adyeen"
+   "brand": "Payflux"
   },
   "klarna": {
    "app": "/klarna-clone-app",
-   "brand": "Klarnah"
+   "brand": "Splitly"
   },
   "wise": {
    "app": "/wise-clone-app",
-   "brand": "Wize"
+   "brand": "Borderless"
   },
   "robinhood": {
    "app": "/robinhood-clone-app",
-   "brand": "Robinhud"
+   "brand": "Tickr"
   },
   "zerodha": {
    "app": "/zerodha-clone-app",
-   "brand": "Zerodhaa Kyte"
+   "brand": "Tradeline"
   },
   "coinbase": {
    "app": "/coinbase-clone-app",
-   "brand": "Coinbaze"
+   "brand": "Ledgerly"
   },
   "revolut": {
    "app": "/revolut-clone-app",
-   "brand": "Revolat"
+   "brand": "Orbitly"
   },
   "paytm": {
    "app": "/paytm-clone-app",
-   "brand": "Paytem"
+   "brand": "Rechargo"
   },
   "phonepe": {
    "app": "/phonepe-clone-app",
-   "brand": "PhonePey"
+   "brand": "Tapay"
   },
   "venmo": {
    "app": "/venmo-clone-app",
-   "brand": "Venmoo"
+   "brand": "Buddypay"
   },
   "chase": {
    "app": "/chase-clone-app",
-   "brand": "Chaise Bank"
+   "brand": "Crestline Bank"
   },
   "hdfc-bank": {
    "app": "/hdfc-clone-app",
-   "brand": "Hindfirst Bank"
+   "brand": "Lotus Bank"
   },
   "american-express": {
    "app": "/amex-clone-app",
-   "brand": "Amrex"
+   "brand": "Larkspur"
   },
   "lemonade": {
    "app": "/lemonade-clone-app",

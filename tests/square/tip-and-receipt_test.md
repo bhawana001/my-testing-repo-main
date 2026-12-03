@@ -5,7 +5,7 @@ max_steps: 45
 tags: [square, payments, pos]
 ---
 
-# Squair 12.3: Tip and receipt
+# Tillpoint 12.3: Tip and receipt
 
 Catalog objective: complete a payment with a tip selection on the web POS.
 Key assertion: the total includes the tip and a receipt is offered.

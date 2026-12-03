@@ -1,0 +1,1 @@
+{"label":"scenario","content":{"title":"Back from About you","intent":"Back on About you returns to Account type.","case_type":"edge","derived":true,"technique_notes":"state_flow back navigation, source AC-B3; covering_array strength=2 (user-reach), same outcome across selected products; no ceiling."}}

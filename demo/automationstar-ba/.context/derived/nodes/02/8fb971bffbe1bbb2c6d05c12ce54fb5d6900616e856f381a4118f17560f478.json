@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Before the check-in window opens, the page names the flight, the date, and the exact opening time.","kind":"presence","risk":"high","derived":true,"expected_answer":{"operator":"forall","operand":"the pre-opening message includes the flight, the date, and the exact opening time"}}}

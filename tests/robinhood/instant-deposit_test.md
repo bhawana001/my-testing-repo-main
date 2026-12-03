@@ -5,7 +5,7 @@ max_steps: 40
 tags: [robinhood, fintech, funding]
 ---
 
-# Robinhud 16.4: Instant deposit
+# Tickr 16.4: Instant deposit
 
 Catalog objective: initiate a deposit and verify the instant buying power credit.
 Key assertion: buying power increases by the deposit amount.

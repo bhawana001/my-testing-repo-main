@@ -1,0 +1,9 @@
+anchor: ac-33
+combinatorial:
+  reason: risk gate, no ceiling.
+  strength: 2
+deferred_bindings: 0
+expected_how: 'expected_mode: authored'
+profile_family: unspecified
+surface_state: absent
+technique: 'expand_bva(length_min=4,length_max=4) returned [0,3,4,5], empty,null; 0/empty covered by s3, 4 valid in s9, 3/5 distinct boundary probes; excess-digit handling intentionally unspecified: assert length rule only. strength=2 risk gate, no ceiling.'

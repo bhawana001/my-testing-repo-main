@@ -1,0 +1,1 @@
+{"label":"ac","content":{"text":"Seat selection is free once check-in is open.","kind":"absolute","risk":"high","derived":true,"expected_answer":{"operator":"equals","operand":"seat selection costs nothing once check-in is open"}}}

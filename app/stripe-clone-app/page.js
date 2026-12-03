@@ -11,7 +11,7 @@ export default function Merchant() {
         { href: `${BASE}/dashboard`, label: "Dashboard", testId: "nav-dashboard" },
         { href: `${BASE}/portal`, label: "Billing portal", testId: "nav-portal" },
       ]} />
-      <Page title="Northwind Software" sub="Demo merchant using Stripey Checkout">
+      <Page title="Northwind Software" sub="Demo merchant using Chargewell Checkout">
         <div className="ck-split">
           <Card title={PRODUCT.name} testId="product">
             <p className="ck-muted">{PRODUCT.description}</p>
@@ -19,7 +19,7 @@ export default function Merchant() {
               {money(PRODUCT.price)}
             </div>
             <Btn as="link" href={`${BASE}/checkout`} block data-testid="start-checkout">
-              Subscribe with Stripey
+              Subscribe with Chargewell
             </Btn>
           </Card>
           <Card title="Test cards">

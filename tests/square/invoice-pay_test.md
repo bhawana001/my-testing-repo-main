@@ -5,7 +5,7 @@ max_steps: 40
 tags: [square, payments, invoicing]
 ---
 
-# Squair 12.2: Invoice pay
+# Tillpoint 12.2: Invoice pay
 
 Catalog objective: open an emailed invoice and pay it online.
 Key assertion: the invoice status flips to paid.
