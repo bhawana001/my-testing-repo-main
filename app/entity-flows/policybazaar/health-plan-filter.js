@@ -7,7 +7,7 @@ import { money } from "@/lib/seed";
 
 const PLANS = [
   { id: 1, name: "Care Supreme", insurer: "Careish Health", premium: 14200, cover: 1000000, room: "No limit" },
-  { id: 2, name: "Optima Secure", insurer: "HDFB Ergo", premium: 18900, cover: 1000000, room: "No limit" },
+  { id: 2, name: "Optima Secure", insurer: "Lotus Ergo", premium: 18900, cover: 1000000, room: "No limit" },
   { id: 3, name: "Health Companion", insurer: "Nivaish Bupa", premium: 11800, cover: 500000, room: "Single private room" },
   { id: 4, name: "Activ Fit", insurer: "Aditya Health", premium: 8900, cover: 500000, room: "1% of sum insured" },
   { id: 5, name: "Family Shield", insurer: "Star-ish Health", premium: 21500, cover: 1500000, room: "Single private room" },

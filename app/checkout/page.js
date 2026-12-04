@@ -9,7 +9,7 @@ export default async function Checkout({ searchParams }) {
   return (
     <div className="checkout">
       <div className="checkout__card">
-        <p className="checkout__brand">Stripe</p>
+        <p className="checkout__brand">Chargewell</p>
 
         <div className="checkout__row">
           <span>Plan</span>
@@ -42,7 +42,7 @@ export default async function Checkout({ searchParams }) {
         </button>
 
         <p className="checkout__note">
-          This is a mock Stripe checkout screen for the {plan} plan. No real
+          This is a mock Chargewell checkout screen for the {plan} plan. No real
           payment is processed.
         </p>
 

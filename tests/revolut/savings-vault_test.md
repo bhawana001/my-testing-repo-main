@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/revolut-clone-app/vault?reset=true
+url: https://my-testing-repo-main.vercel.app/orbitly/vault?reset=true
 max_steps: 45
 tags: [revolut, fintech, savings]
 ---
@@ -20,4 +20,4 @@ Click the toggle button and verify the badge now reads that the round-up rule is
 Choose "2× round-up" and verify "Current multiplier" reads "2×".
 
 ## Verify the rule actually collects a round-up
-Click the link through to the card page, click "Simulate purchase", then return to https://my-testing-repo-main.vercel.app/revolut-clone-app/vault and verify the vault balance reads "$0.80" with a round-up entry from "Metro Grocer".
+Click the link through to the card page, click "Simulate purchase", then return to https://my-testing-repo-main.vercel.app/orbitly/vault and verify the vault balance reads "$0.80" with a round-up entry from "Metro Grocer".

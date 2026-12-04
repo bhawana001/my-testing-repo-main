@@ -34,7 +34,7 @@ export default function CartPage() {
 
   return (
     <Shell brand={BRAND}>
-      <TopBar brand={BRAND} nav={[{ href: BASE, label: "Continue shopping" }, { href: `${BASE}/rewards`, label: "SuperCoins" }]} />
+      <TopBar brand={BRAND} nav={[{ href: BASE, label: "Continue shopping" }, { href: `${BASE}/rewards`, label: "Reward Coins" }]} />
       <Page title="My Cart">
         {s.cart.length === 0 ? (
           <Empty>Your cart is empty. <Link href={BASE}>Start shopping</Link>.</Empty>
@@ -83,7 +83,7 @@ export default function CartPage() {
               {s.exchange && <Row label="Exchange discount" value={`−${money(t.exchangeValue)}`} testId="summary-exchange" />}
               <Row label="Delivery" value={t.delivery === 0 ? "Free" : money(t.delivery)} testId="summary-delivery" />
               <Row label="Total payable" value={money(t.payable)} strong testId="summary-payable" />
-              <p className="ck-muted">You will earn {t.coinsEarned} SuperCoins on this order.</p>
+              <p className="ck-muted">You will earn {t.coinsEarned} Reward Coins on this order.</p>
               <Btn as="link" href={`${BASE}/checkout`} block data-testid="place-order">Place order</Btn>
             </Card>
           </div>

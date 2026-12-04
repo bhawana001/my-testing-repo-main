@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/hdfc-clone-app/login?reset=true
+url: https://my-testing-repo-main.vercel.app/lotus-bank/login?reset=true
 max_steps: 45
 tags: [hdfc-bank, banking, auth]
 ---

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/paytm-clone-app/recharge?reset=true
+url: https://my-testing-repo-main.vercel.app/rechargo/recharge?reset=true
 max_steps: 40
 tags: [paytm, fintech, recharge]
 ---

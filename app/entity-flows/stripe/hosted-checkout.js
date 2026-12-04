@@ -10,7 +10,7 @@ const seed = () => ({ paid: null });
 export default function Flow({ flow }) {
   const [s, set] = useFlowState(storageKey(flow.entitySlug, flow.slug), seed);
   return (
-    <PaymentLayout merchant="Acme Cloud" amount={AMOUNT} lines={LINES} note="Powered by Stripely Checkout · test mode">
+    <PaymentLayout merchant="Acme Cloud" amount={AMOUNT} lines={LINES} note="Powered by Chargewell Checkout · test mode">
       {s.paid ? (
         <PaymentSuccess amount={s.paid.amount} id={s.paid.id} method={`${s.paid.brand} •••• ${s.paid.last4}`} rows={[{ k: "Status", v: "Succeeded", testId: "success-status" }]}>
           <Btn variant="secondary" size="sm" style={{ marginTop: 12 }} onClick={() => set(seed())}>Back to merchant</Btn>

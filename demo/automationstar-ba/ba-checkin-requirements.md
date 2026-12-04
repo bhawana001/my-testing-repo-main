@@ -2,7 +2,7 @@
 
 **Product:** Skylark Airways website (demo clone of British Airways)
 **Feature:** Online check-in
-**Start page:** https://my-testing-repo-main.vercel.app/ba-clone-app/travel/olcilandingpageauthreq/public/en_in
+**Start page:** https://my-testing-repo-main.vercel.app/skylark-airways/check-in
 **Version:** 1.0 · 8 Oct 2026
 
 ## Goal

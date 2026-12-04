@@ -18,7 +18,7 @@ export default function Flow({ flow }) {
       <main className="ee-main ee-main--narrow">
         <div className="ee-mobile-note">mobile web equivalent</div>
         <div className="ee-phone">
-          <div className="ee-phone__bar"><span>Revolute</span><span className="ee-small">Cards</span></div>
+          <div className="ee-phone__bar"><span>Orbitly</span><span className="ee-small">Cards</span></div>
           <div className="ee-phone__body ee-stack">
             <div className="ee-card" style={{ background: s.frozen ? "linear-gradient(135deg,#5b6b7c,#2b3540)" : "linear-gradient(135deg,#4f55f1,#191c1f)", color: "#fff", minHeight: 150 }} data-testid="virtual-card" data-frozen={s.frozen ? "true" : "false"}>
               <div className="ee-row ee-row--between"><span className="ee-strong">Virtual card</span>{s.frozen ? <Badge tone="warn" data-testid="card-status">Frozen</Badge> : <Badge tone="ok" data-testid="card-status">Active</Badge>}</div>

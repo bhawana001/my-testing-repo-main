@@ -13,7 +13,7 @@ const STEPS = [
   { id: "message", title: "Message", heading: "Email subject and message", fields: [{ name: "subject", label: "Email subject", required: true }, { name: "message", label: "Message", type: "textarea" }] },
   { id: "review", title: "Review", heading: "Review and send", summary: true, nextLabel: "Send" },
 ];
-const seed = () => ({ wiz: { ...SEED_WIZARD, values: { role: "Needs to sign", subject: "Please DocuSign: Mutual-NDA.pdf", fields: [] } } });
+const seed = () => ({ wiz: { ...SEED_WIZARD, values: { role: "Needs to sign", subject: "Please sign: Mutual-NDA.pdf", fields: [] } } });
 export default function Flow({ flow }) {
   const [s, set] = useFlowState(storageKey(flow.entitySlug, flow.slug), seed);
   return (

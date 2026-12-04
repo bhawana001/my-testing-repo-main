@@ -1,29 +1,37 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import EvalShell from "@/app/components/eval/EvalShell";
-import { FLOWS, getFlow, PATTERN_LABELS } from "@/lib/registry";
+import { FLOWS, getEntityByRoute, getFlow as getRawFlow, PATTERN_LABELS, skinText } from "@/lib/registry";
+
+// The page and its client components get the fictional-skin view of a flow: no real
+// brand name, objective or assertion is rendered or serialized into the page source.
+function getFlow(entitySlug, flowSlug) {
+  const f = getRawFlow(entitySlug, flowSlug);
+  if (!f) return null;
+  return { ...f, entity: f.skin, useCase: skinText(f.useCase), objective: f.skinObjective, assertion: f.skinAssertion, why: skinText(f.why || "") };
+}
 import { FLOW_LOADERS } from "@/lib/flow-loaders";
 
 export function generateStaticParams() {
-  return FLOWS.map((f) => ({ entity: f.entitySlug, flow: f.slug }));
+  return FLOWS.map((f) => ({ entity: f.entityRoute, flow: f.slug }));
 }
 export const dynamicParams = false;
 
 export async function generateMetadata({ params }) {
   const { entity, flow } = await params;
-  const f = getFlow(entity, flow);
+  const f = getFlow(getEntityByRoute(entity)?.slug, flow);
   if (!f) return {};
   return {
-    title: `${f.skin}: ${f.useCase} · Entity Evals (${f.entity} ${f.uc})`,
+    title: `${f.skin}: ${f.useCase} · Entity Evals (${f.uc})`,
     description: `${f.skinObjective}. Key assertion: ${f.skinAssertion}.`,
   };
 }
 
 export default async function FlowPage({ params }) {
   const { entity, flow } = await params;
-  const f = getFlow(entity, flow);
+  const f = getFlow(getEntityByRoute(entity)?.slug, flow);
   if (!f) notFound();
-  const key = `${entity}/${flow}`;
+  const key = `${f.entitySlug}/${f.slug}`;
   const loader = FLOW_LOADERS[key];
   if (!loader) {
     return (

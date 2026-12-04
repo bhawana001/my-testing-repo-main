@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/chase-clone-app?reset=true
+url: https://my-testing-repo-main.vercel.app/crestline-bank?reset=true
 max_steps: 50
 tags: [chase, banking, disputes]
 ---
@@ -14,7 +14,7 @@ Key assertion: the dispute is submitted with a case reference.
 Type "priya.nair" into "Username", "Bank2026!" into "Password", click "Sign in", type "483921" into "One-time code", and click "Verify and sign in".
 
 ## Choose the charge
-Go to https://my-testing-repo-main.vercel.app/chase-clone-app/disputes and choose "Brightline Electronics — $349.99", then verify "Disputing" reads "Brightline Electronics · $349.99".
+Go to https://my-testing-repo-main.vercel.app/crestline-bank/disputes and choose "Brightline Electronics — $349.99", then verify "Disputing" reads "Brightline Electronics · $349.99".
 
 ## Give a reason
 Select "I don't recognise this charge" in "Reason" and type "No order was placed with this merchant." into "Extra detail".

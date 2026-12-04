@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/wise-clone-app/send?reset=true
+url: https://my-testing-repo-main.vercel.app/borderless/send?reset=true
 max_steps: 40
 tags: [wise, payments, fx]
 ---

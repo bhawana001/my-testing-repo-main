@@ -1,11 +1,11 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/policybazaar-clone-app/calculator?reset=true
+url: https://my-testing-repo-main.vercel.app/plan-compare/calculator?reset=true
 max_steps: 40
 tags: [policybazaar, insurance, calculator]
 ---
 
-# Policybaazar 27.4: Premium calculator
+# PlanCompare 27.4: Premium calculator
 
 Catalog objective: adjust the age and cover in the calculator and verify the premium updates.
 Key assertion: the premium recalculates on each change.

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/robinhood-clone-app/trade?reset=true
+url: https://my-testing-repo-main.vercel.app/tickr/trade?reset=true
 max_steps: 45
 tags: [robinhood, fintech, trading]
 ---
@@ -20,4 +20,4 @@ Click "Trade" on the NVDA row and verify an order ticket titled "Buy NVDA" shows
 Make sure "Market order" is selected, set "Shares" to "1", verify "Estimated cost" reads "$178.42", and click "Review and buy".
 
 ## Verify the fill and the position
-Verify a green banner titled "Order filled" shows a status of "Filled" at "$178.42", then go to https://my-testing-repo-main.vercel.app/robinhood-clone-app/portfolio and verify a "NVDA" position with 1 share is listed.
+Verify a green banner titled "Order filled" shows a status of "Filled" at "$178.42", then go to https://my-testing-repo-main.vercel.app/tickr/portfolio and verify a "NVDA" position with 1 share is listed.

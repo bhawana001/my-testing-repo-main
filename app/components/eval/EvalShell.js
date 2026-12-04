@@ -37,7 +37,7 @@ function StripInner({ flow }) {
 
   return (
     <div className="ee-strip" data-testid="eval-strip">
-      <Link href={`/${flow.entitySlug}`} className="ee-strip__back" title="All flows for this entity">
+      <Link href={`/${flow.entityRoute}`} className="ee-strip__back" title="All flows for this entity">
         ← {flow.skin}
       </Link>
       <span className="ee-strip__title">

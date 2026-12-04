@@ -6,7 +6,7 @@ import { Topbar } from "@/app/components/eval/SkinChrome";
 import { Card, Btn, Field, Input, Select, KV, Badge, Alert } from "@/app/components/eval/ui";
 import { money, round2 } from "@/lib/seed";
 
-// Mid-market 1 USD = 83.20 INR; PayPally applies a 2.0% conversion spread → 81.54.
+// Mid-market 1 USD = 83.20 INR; PayCo applies a 2.0% conversion spread → 81.54.
 const MID = 83.2, SPREAD = 0.02, RATE = round2(MID * (1 - SPREAD)), FEE = 4.99;
 const seed = () => ({ stage: "form", amount: "200", sent: null });
 export default function Flow({ flow }) {

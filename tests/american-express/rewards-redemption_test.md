@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/amex-clone-app/rewards?reset=true
+url: https://my-testing-repo-main.vercel.app/larkspur/rewards?reset=true
 max_steps: 40
 tags: [american-express, banking, rewards]
 ---

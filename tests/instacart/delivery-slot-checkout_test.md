@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/instacart-clone-app?reset=true
+url: https://my-testing-repo-main.vercel.app/grocery-demo?reset=true
 max_steps: 45
 tags: [instacart, grocery, checkout]
 ---

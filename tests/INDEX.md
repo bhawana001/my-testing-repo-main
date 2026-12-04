@@ -84,181 +84,181 @@ Status legend · **Flow**: `live` (deployed) or `day N` (scheduled). **Test**: `
 | 8.3 | SNKRS draw entry | [/nike/snkrs-draw](https://my-testing-repo-main.vercel.app/nike/snkrs-draw) | [tests/nike/snkrs-draw_test.md](../tests/nike/snkrs-draw_test.md) | live | draft |
 | 8.4 | Checkout with saved card | [/nike/checkout-saved-card](https://my-testing-repo-main.vercel.app/nike/checkout-saved-card) | [tests/nike/checkout-saved-card_test.md](../tests/nike/checkout-saved-card_test.md) | live | verified |
 
-## 9. Stripely (Stripe) · Payments infra
+## 9. Chargewell (Stripe) · Payments infra
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 9.1 | Hosted Checkout session | [/stripe/hosted-checkout](https://my-testing-repo-main.vercel.app/stripe/hosted-checkout) | [tests/stripe/hosted-checkout_test.md](../tests/stripe/hosted-checkout_test.md) | live | verified |
-| 9.2 | 3DS challenge | [/stripe/3ds-challenge](https://my-testing-repo-main.vercel.app/stripe/3ds-challenge) | [tests/stripe/3ds-challenge_test.md](../tests/stripe/3ds-challenge_test.md) | live | verified |
-| 9.3 | Declined card recovery | [/stripe/declined-card-recovery](https://my-testing-repo-main.vercel.app/stripe/declined-card-recovery) | [tests/stripe/declined-card-recovery_test.md](../tests/stripe/declined-card-recovery_test.md) | live | verified |
-| 9.4 | Billing portal update | [/stripe/billing-portal](https://my-testing-repo-main.vercel.app/stripe/billing-portal) | [tests/stripe/billing-portal_test.md](../tests/stripe/billing-portal_test.md) | live | draft |
-| 9.5 | Dashboard payment lookup | [/stripe/dashboard-payment-lookup](https://my-testing-repo-main.vercel.app/stripe/dashboard-payment-lookup) | [tests/stripe/dashboard-payment-lookup_test.md](../tests/stripe/dashboard-payment-lookup_test.md) | live | draft |
+| 9.1 | Hosted Checkout session | [/chargewell-flows/hosted-checkout](https://my-testing-repo-main.vercel.app/chargewell-flows/hosted-checkout) | [tests/stripe/hosted-checkout_test.md](../tests/stripe/hosted-checkout_test.md) | live | verified |
+| 9.2 | 3DS challenge | [/chargewell-flows/3ds-challenge](https://my-testing-repo-main.vercel.app/chargewell-flows/3ds-challenge) | [tests/stripe/3ds-challenge_test.md](../tests/stripe/3ds-challenge_test.md) | live | verified |
+| 9.3 | Declined card recovery | [/chargewell-flows/declined-card-recovery](https://my-testing-repo-main.vercel.app/chargewell-flows/declined-card-recovery) | [tests/stripe/declined-card-recovery_test.md](../tests/stripe/declined-card-recovery_test.md) | live | verified |
+| 9.4 | Billing portal update | [/chargewell-flows/billing-portal](https://my-testing-repo-main.vercel.app/chargewell-flows/billing-portal) | [tests/stripe/billing-portal_test.md](../tests/stripe/billing-portal_test.md) | live | draft |
+| 9.5 | Dashboard payment lookup | [/chargewell-flows/dashboard-payment-lookup](https://my-testing-repo-main.vercel.app/chargewell-flows/dashboard-payment-lookup) | [tests/stripe/dashboard-payment-lookup_test.md](../tests/stripe/dashboard-payment-lookup_test.md) | live | draft |
 
-## 10. PayPally (PayPal) · Payments infra
-
-| UC | Use case | URL | test.md | Flow | Test |
-|---|---|---|---|---|---|
-| 10.1 | Express checkout button | [/paypal/express-checkout](https://my-testing-repo-main.vercel.app/paypal/express-checkout) | [tests/paypal/express-checkout_test.md](../tests/paypal/express-checkout_test.md) | live | verified |
-| 10.2 | Guest card payment | [/paypal/guest-card-payment](https://my-testing-repo-main.vercel.app/paypal/guest-card-payment) | [tests/paypal/guest-card-payment_test.md](../tests/paypal/guest-card-payment_test.md) | live | verified |
-| 10.3 | Send money P2P | [/paypal/send-money](https://my-testing-repo-main.vercel.app/paypal/send-money) | [tests/paypal/send-money_test.md](../tests/paypal/send-money_test.md) | live | draft |
-| 10.4 | Dispute filing | [/paypal/dispute-filing](https://my-testing-repo-main.vercel.app/paypal/dispute-filing) | [tests/paypal/dispute-filing_test.md](../tests/paypal/dispute-filing_test.md) | live | draft |
-| 10.5 | Currency conversion display | [/paypal/currency-conversion](https://my-testing-repo-main.vercel.app/paypal/currency-conversion) | [tests/paypal/currency-conversion_test.md](../tests/paypal/currency-conversion_test.md) | live | draft |
-
-## 11. Razorpaid (Razorpay) · Payments infra
+## 10. PayCo (PayPal) · Payments infra
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 11.1 | Standard checkout modal | [/razorpay/checkout-modal](https://my-testing-repo-main.vercel.app/razorpay/checkout-modal) | [tests/razorpay/checkout-modal_test.md](../tests/razorpay/checkout-modal_test.md) | live | verified |
-| 11.2 | UPI intent flow | [/razorpay/upi-intent](https://my-testing-repo-main.vercel.app/razorpay/upi-intent) | [tests/razorpay/upi-intent_test.md](../tests/razorpay/upi-intent_test.md) | live | failed |
-| 11.3 | EMI option display | [/razorpay/emi-options](https://my-testing-repo-main.vercel.app/razorpay/emi-options) | [tests/razorpay/emi-options_test.md](../tests/razorpay/emi-options_test.md) | live | verified |
-| 11.4 | Payment link flow | [/razorpay/payment-link](https://my-testing-repo-main.vercel.app/razorpay/payment-link) | [tests/razorpay/payment-link_test.md](../tests/razorpay/payment-link_test.md) | live | verified |
+| 10.1 | Express checkout button | [/payco-flows/express-checkout](https://my-testing-repo-main.vercel.app/payco-flows/express-checkout) | [tests/paypal/express-checkout_test.md](../tests/paypal/express-checkout_test.md) | live | verified |
+| 10.2 | Guest card payment | [/payco-flows/guest-card-payment](https://my-testing-repo-main.vercel.app/payco-flows/guest-card-payment) | [tests/paypal/guest-card-payment_test.md](../tests/paypal/guest-card-payment_test.md) | live | verified |
+| 10.3 | Send money P2P | [/payco-flows/send-money](https://my-testing-repo-main.vercel.app/payco-flows/send-money) | [tests/paypal/send-money_test.md](../tests/paypal/send-money_test.md) | live | draft |
+| 10.4 | Dispute filing | [/payco-flows/dispute-filing](https://my-testing-repo-main.vercel.app/payco-flows/dispute-filing) | [tests/paypal/dispute-filing_test.md](../tests/paypal/dispute-filing_test.md) | live | draft |
+| 10.5 | Currency conversion display | [/payco-flows/currency-conversion](https://my-testing-repo-main.vercel.app/payco-flows/currency-conversion) | [tests/paypal/currency-conversion_test.md](../tests/paypal/currency-conversion_test.md) | live | draft |
 
-## 12. Squarely (Square) · Payments infra
-
-| UC | Use case | URL | test.md | Flow | Test |
-|---|---|---|---|---|---|
-| 12.1 | Online checkout link | [/square/checkout-link](https://my-testing-repo-main.vercel.app/square/checkout-link) | [tests/square/checkout-link_test.md](../tests/square/checkout-link_test.md) | live | failed |
-| 12.2 | Invoice pay flow | [/square/invoice-pay](https://my-testing-repo-main.vercel.app/square/invoice-pay) | [tests/square/invoice-pay_test.md](../tests/square/invoice-pay_test.md) | live | draft |
-| 12.3 | Tip and receipt screen | [/square/tip-and-receipt](https://my-testing-repo-main.vercel.app/square/tip-and-receipt) | [tests/square/tip-and-receipt_test.md](../tests/square/tip-and-receipt_test.md) | live | draft |
-| 12.4 | Refund from dashboard | [/square/refund-dashboard](https://my-testing-repo-main.vercel.app/square/refund-dashboard) | [tests/square/refund-dashboard_test.md](../tests/square/refund-dashboard_test.md) | live | draft |
-
-## 13. Adyenly (Adyen) · Payments infra
+## 11. Gatewise (Razorpay) · Payments infra
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 13.1 | Drop-in payment | [/adyen/drop-in-payment](https://my-testing-repo-main.vercel.app/adyen/drop-in-payment) | [tests/adyen/drop-in-payment_test.md](../tests/adyen/drop-in-payment_test.md) | live | draft |
-| 13.2 | Local method iDEAL | [/adyen/ideal-redirect](https://my-testing-repo-main.vercel.app/adyen/ideal-redirect) | [tests/adyen/ideal-redirect_test.md](../tests/adyen/ideal-redirect_test.md) | live | draft |
-| 13.3 | Stored card reuse | [/adyen/stored-card-reuse](https://my-testing-repo-main.vercel.app/adyen/stored-card-reuse) | [tests/adyen/stored-card-reuse_test.md](../tests/adyen/stored-card-reuse_test.md) | live | draft |
-| 13.4 | Payment status webhook parity | [/adyen/webhook-status-parity](https://my-testing-repo-main.vercel.app/adyen/webhook-status-parity) | [tests/adyen/webhook-status-parity_test.md](../tests/adyen/webhook-status-parity_test.md) | live | draft |
+| 11.1 | Standard checkout modal | [/gatewise-flows/checkout-modal](https://my-testing-repo-main.vercel.app/gatewise-flows/checkout-modal) | [tests/razorpay/checkout-modal_test.md](../tests/razorpay/checkout-modal_test.md) | live | verified |
+| 11.2 | UPI intent flow | [/gatewise-flows/upi-intent](https://my-testing-repo-main.vercel.app/gatewise-flows/upi-intent) | [tests/razorpay/upi-intent_test.md](../tests/razorpay/upi-intent_test.md) | live | failed |
+| 11.3 | EMI option display | [/gatewise-flows/emi-options](https://my-testing-repo-main.vercel.app/gatewise-flows/emi-options) | [tests/razorpay/emi-options_test.md](../tests/razorpay/emi-options_test.md) | live | verified |
+| 11.4 | Payment link flow | [/gatewise-flows/payment-link](https://my-testing-repo-main.vercel.app/gatewise-flows/payment-link) | [tests/razorpay/payment-link_test.md](../tests/razorpay/payment-link_test.md) | live | verified |
+
+## 12. Tillpoint (Square) · Payments infra
+
+| UC | Use case | URL | test.md | Flow | Test |
+|---|---|---|---|---|---|
+| 12.1 | Online checkout link | [/tillpoint-flows/checkout-link](https://my-testing-repo-main.vercel.app/tillpoint-flows/checkout-link) | [tests/square/checkout-link_test.md](../tests/square/checkout-link_test.md) | live | failed |
+| 12.2 | Invoice pay flow | [/tillpoint-flows/invoice-pay](https://my-testing-repo-main.vercel.app/tillpoint-flows/invoice-pay) | [tests/square/invoice-pay_test.md](../tests/square/invoice-pay_test.md) | live | draft |
+| 12.3 | Tip and receipt screen | [/tillpoint-flows/tip-and-receipt](https://my-testing-repo-main.vercel.app/tillpoint-flows/tip-and-receipt) | [tests/square/tip-and-receipt_test.md](../tests/square/tip-and-receipt_test.md) | live | draft |
+| 12.4 | Refund from dashboard | [/tillpoint-flows/refund-dashboard](https://my-testing-repo-main.vercel.app/tillpoint-flows/refund-dashboard) | [tests/square/refund-dashboard_test.md](../tests/square/refund-dashboard_test.md) | live | draft |
+
+## 13. Payflux (Adyen) · Payments infra
+
+| UC | Use case | URL | test.md | Flow | Test |
+|---|---|---|---|---|---|
+| 13.1 | Drop-in payment | [/payflux-flows/drop-in-payment](https://my-testing-repo-main.vercel.app/payflux-flows/drop-in-payment) | [tests/adyen/drop-in-payment_test.md](../tests/adyen/drop-in-payment_test.md) | live | draft |
+| 13.2 | Local method iDEAL | [/payflux-flows/ideal-redirect](https://my-testing-repo-main.vercel.app/payflux-flows/ideal-redirect) | [tests/adyen/ideal-redirect_test.md](../tests/adyen/ideal-redirect_test.md) | live | draft |
+| 13.3 | Stored card reuse | [/payflux-flows/stored-card-reuse](https://my-testing-repo-main.vercel.app/payflux-flows/stored-card-reuse) | [tests/adyen/stored-card-reuse_test.md](../tests/adyen/stored-card-reuse_test.md) | live | draft |
+| 13.4 | Payment status webhook parity | [/payflux-flows/webhook-status-parity](https://my-testing-repo-main.vercel.app/payflux-flows/webhook-status-parity) | [tests/adyen/webhook-status-parity_test.md](../tests/adyen/webhook-status-parity_test.md) | live | draft |
 
 ## 14. Splitly (Klarna) · Payments infra
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 14.1 | Pay in 4 selection | [/klarna/pay-in-4](https://my-testing-repo-main.vercel.app/klarna/pay-in-4) | [tests/klarna/pay-in-4_test.md](../tests/klarna/pay-in-4_test.md) | live | draft |
-| 14.2 | Credit decision decline path | [/klarna/credit-decline-fallback](https://my-testing-repo-main.vercel.app/klarna/credit-decline-fallback) | [tests/klarna/credit-decline-fallback_test.md](../tests/klarna/credit-decline-fallback_test.md) | live | draft |
-| 14.3 | Order in Klarna app | [/klarna/payment-schedule](https://my-testing-repo-main.vercel.app/klarna/payment-schedule) | [tests/klarna/payment-schedule_test.md](../tests/klarna/payment-schedule_test.md) | live | draft |
-| 14.4 | Return adjusts installments | [/klarna/return-adjusts-installments](https://my-testing-repo-main.vercel.app/klarna/return-adjusts-installments) | [tests/klarna/return-adjusts-installments_test.md](../tests/klarna/return-adjusts-installments_test.md) | live | draft |
+| 14.1 | Pay in 4 selection | [/splitly-flows/pay-in-4](https://my-testing-repo-main.vercel.app/splitly-flows/pay-in-4) | [tests/klarna/pay-in-4_test.md](../tests/klarna/pay-in-4_test.md) | live | draft |
+| 14.2 | Credit decision decline path | [/splitly-flows/credit-decline-fallback](https://my-testing-repo-main.vercel.app/splitly-flows/credit-decline-fallback) | [tests/klarna/credit-decline-fallback_test.md](../tests/klarna/credit-decline-fallback_test.md) | live | draft |
+| 14.3 | Order in Klarna app | [/splitly-flows/payment-schedule](https://my-testing-repo-main.vercel.app/splitly-flows/payment-schedule) | [tests/klarna/payment-schedule_test.md](../tests/klarna/payment-schedule_test.md) | live | draft |
+| 14.4 | Return adjusts installments | [/splitly-flows/return-adjusts-installments](https://my-testing-repo-main.vercel.app/splitly-flows/return-adjusts-installments) | [tests/klarna/return-adjusts-installments_test.md](../tests/klarna/return-adjusts-installments_test.md) | live | draft |
 
-## 15. Wyse (Wise) · Payments infra
-
-| UC | Use case | URL | test.md | Flow | Test |
-|---|---|---|---|---|---|
-| 15.1 | International transfer quote | [/wise/transfer-quote](https://my-testing-repo-main.vercel.app/wise/transfer-quote) | [tests/wise/transfer-quote_test.md](../tests/wise/transfer-quote_test.md) | live | draft |
-| 15.2 | Recipient add and verify | [/wise/add-recipient](https://my-testing-repo-main.vercel.app/wise/add-recipient) | [tests/wise/add-recipient_test.md](../tests/wise/add-recipient_test.md) | live | draft |
-| 15.3 | Transfer status tracking | [/wise/transfer-tracking](https://my-testing-repo-main.vercel.app/wise/transfer-tracking) | [tests/wise/transfer-tracking_test.md](../tests/wise/transfer-tracking_test.md) | live | draft |
-| 15.4 | Multi-currency balance conversion | [/wise/balance-conversion](https://my-testing-repo-main.vercel.app/wise/balance-conversion) | [tests/wise/balance-conversion_test.md](../tests/wise/balance-conversion_test.md) | live | draft |
-
-## 16. Robinhoot (Robinhood) · Consumer fintech
+## 15. Borderless (Wise) · Payments infra
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 16.1 | Market buy order | [/robinhood/market-buy](https://my-testing-repo-main.vercel.app/robinhood/market-buy) | [tests/robinhood/market-buy_test.md](../tests/robinhood/market-buy_test.md) | live | draft |
-| 16.2 | Limit order placement | [/robinhood/limit-order](https://my-testing-repo-main.vercel.app/robinhood/limit-order) | [tests/robinhood/limit-order_test.md](../tests/robinhood/limit-order_test.md) | live | draft |
-| 16.3 | Portfolio value render | [/robinhood/portfolio-value](https://my-testing-repo-main.vercel.app/robinhood/portfolio-value) | [tests/robinhood/portfolio-value_test.md](../tests/robinhood/portfolio-value_test.md) | live | draft |
-| 16.4 | Instant deposit flow | [/robinhood/instant-deposit](https://my-testing-repo-main.vercel.app/robinhood/instant-deposit) | [tests/robinhood/instant-deposit_test.md](../tests/robinhood/instant-deposit_test.md) | live | draft |
-| 16.5 | Options chain display | [/robinhood/options-chain](https://my-testing-repo-main.vercel.app/robinhood/options-chain) | [tests/robinhood/options-chain_test.md](../tests/robinhood/options-chain_test.md) | live | draft |
+| 15.1 | International transfer quote | [/borderless-flows/transfer-quote](https://my-testing-repo-main.vercel.app/borderless-flows/transfer-quote) | [tests/wise/transfer-quote_test.md](../tests/wise/transfer-quote_test.md) | live | draft |
+| 15.2 | Recipient add and verify | [/borderless-flows/add-recipient](https://my-testing-repo-main.vercel.app/borderless-flows/add-recipient) | [tests/wise/add-recipient_test.md](../tests/wise/add-recipient_test.md) | live | draft |
+| 15.3 | Transfer status tracking | [/borderless-flows/transfer-tracking](https://my-testing-repo-main.vercel.app/borderless-flows/transfer-tracking) | [tests/wise/transfer-tracking_test.md](../tests/wise/transfer-tracking_test.md) | live | draft |
+| 15.4 | Multi-currency balance conversion | [/borderless-flows/balance-conversion](https://my-testing-repo-main.vercel.app/borderless-flows/balance-conversion) | [tests/wise/balance-conversion_test.md](../tests/wise/balance-conversion_test.md) | live | draft |
 
-## 17. Zerodhi (Zerodha) · Consumer fintech
-
-| UC | Use case | URL | test.md | Flow | Test |
-|---|---|---|---|---|---|
-| 17.1 | Kite order placement | [/zerodha/intraday-order](https://my-testing-repo-main.vercel.app/zerodha/intraday-order) | [tests/zerodha/intraday-order_test.md](../tests/zerodha/intraday-order_test.md) | live | draft |
-| 17.2 | GTT trigger creation | [/zerodha/gtt-trigger](https://my-testing-repo-main.vercel.app/zerodha/gtt-trigger) | [tests/zerodha/gtt-trigger_test.md](../tests/zerodha/gtt-trigger_test.md) | live | draft |
-| 17.3 | Holdings P and L | [/zerodha/holdings-pnl](https://my-testing-repo-main.vercel.app/zerodha/holdings-pnl) | [tests/zerodha/holdings-pnl_test.md](../tests/zerodha/holdings-pnl_test.md) | live | draft |
-| 17.4 | Funds transfer UPI | [/zerodha/funds-upi](https://my-testing-repo-main.vercel.app/zerodha/funds-upi) | [tests/zerodha/funds-upi_test.md](../tests/zerodha/funds-upi_test.md) | live | draft |
-
-## 18. Coinbayse (Coinbase) · Consumer fintech
+## 16. Tickr (Robinhood) · Consumer fintech
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 18.1 | Crypto buy with card | [/coinbase/crypto-buy](https://my-testing-repo-main.vercel.app/coinbase/crypto-buy) | [tests/coinbase/crypto-buy_test.md](../tests/coinbase/crypto-buy_test.md) | live | draft |
-| 18.2 | Recurring buy setup | [/coinbase/recurring-buy](https://my-testing-repo-main.vercel.app/coinbase/recurring-buy) | [tests/coinbase/recurring-buy_test.md](../tests/coinbase/recurring-buy_test.md) | live | draft |
-| 18.3 | Send to address flow | [/coinbase/send-to-address](https://my-testing-repo-main.vercel.app/coinbase/send-to-address) | [tests/coinbase/send-to-address_test.md](../tests/coinbase/send-to-address_test.md) | live | draft |
-| 18.4 | Price alert creation | [/coinbase/price-alert](https://my-testing-repo-main.vercel.app/coinbase/price-alert) | [tests/coinbase/price-alert_test.md](../tests/coinbase/price-alert_test.md) | live | draft |
+| 16.1 | Market buy order | [/tickr-flows/market-buy](https://my-testing-repo-main.vercel.app/tickr-flows/market-buy) | [tests/robinhood/market-buy_test.md](../tests/robinhood/market-buy_test.md) | live | draft |
+| 16.2 | Limit order placement | [/tickr-flows/limit-order](https://my-testing-repo-main.vercel.app/tickr-flows/limit-order) | [tests/robinhood/limit-order_test.md](../tests/robinhood/limit-order_test.md) | live | draft |
+| 16.3 | Portfolio value render | [/tickr-flows/portfolio-value](https://my-testing-repo-main.vercel.app/tickr-flows/portfolio-value) | [tests/robinhood/portfolio-value_test.md](../tests/robinhood/portfolio-value_test.md) | live | draft |
+| 16.4 | Instant deposit flow | [/tickr-flows/instant-deposit](https://my-testing-repo-main.vercel.app/tickr-flows/instant-deposit) | [tests/robinhood/instant-deposit_test.md](../tests/robinhood/instant-deposit_test.md) | live | draft |
+| 16.5 | Options chain display | [/tickr-flows/options-chain](https://my-testing-repo-main.vercel.app/tickr-flows/options-chain) | [tests/robinhood/options-chain_test.md](../tests/robinhood/options-chain_test.md) | live | draft |
 
-## 19. Revolute (Revolut) · Consumer fintech
-
-| UC | Use case | URL | test.md | Flow | Test |
-|---|---|---|---|---|---|
-| 19.1 | Card freeze unfreeze | [/revolut/card-freeze](https://my-testing-repo-main.vercel.app/revolut/card-freeze) | [tests/revolut/card-freeze_test.md](../tests/revolut/card-freeze_test.md) | live | draft |
-| 19.2 | Currency exchange | [/revolut/currency-exchange](https://my-testing-repo-main.vercel.app/revolut/currency-exchange) | [tests/revolut/currency-exchange_test.md](../tests/revolut/currency-exchange_test.md) | live | draft |
-| 19.3 | Payment split bill | [/revolut/split-bill](https://my-testing-repo-main.vercel.app/revolut/split-bill) | [tests/revolut/split-bill_test.md](../tests/revolut/split-bill_test.md) | live | verified |
-| 19.4 | Savings vault roundup | [/revolut/savings-vault](https://my-testing-repo-main.vercel.app/revolut/savings-vault) | [tests/revolut/savings-vault_test.md](../tests/revolut/savings-vault_test.md) | live | verified |
-
-## 20. Paytum (Paytm) · Consumer fintech
+## 17. Tradeline (Zerodha) · Consumer fintech
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 20.1 | UPI money transfer | [/paytm/upi-transfer](https://my-testing-repo-main.vercel.app/paytm/upi-transfer) | [tests/paytm/upi-transfer_test.md](../tests/paytm/upi-transfer_test.md) | live | verified |
-| 20.2 | Mobile recharge | [/paytm/mobile-recharge](https://my-testing-repo-main.vercel.app/paytm/mobile-recharge) | [tests/paytm/mobile-recharge_test.md](../tests/paytm/mobile-recharge_test.md) | live | verified |
-| 20.3 | Bill payment electricity | [/paytm/electricity-bill](https://my-testing-repo-main.vercel.app/paytm/electricity-bill) | [tests/paytm/electricity-bill_test.md](../tests/paytm/electricity-bill_test.md) | live | verified |
-| 20.4 | Wallet to bank transfer | [/paytm/wallet-to-bank](https://my-testing-repo-main.vercel.app/paytm/wallet-to-bank) | [tests/paytm/wallet-to-bank_test.md](../tests/paytm/wallet-to-bank_test.md) | live | verified |
-| 20.5 | Movie ticket booking | [/paytm/movie-ticket](https://my-testing-repo-main.vercel.app/paytm/movie-ticket) | [tests/paytm/movie-ticket_test.md](../tests/paytm/movie-ticket_test.md) | live | verified |
+| 17.1 | Kite order placement | [/tradeline-flows/intraday-order](https://my-testing-repo-main.vercel.app/tradeline-flows/intraday-order) | [tests/zerodha/intraday-order_test.md](../tests/zerodha/intraday-order_test.md) | live | draft |
+| 17.2 | GTT trigger creation | [/tradeline-flows/gtt-trigger](https://my-testing-repo-main.vercel.app/tradeline-flows/gtt-trigger) | [tests/zerodha/gtt-trigger_test.md](../tests/zerodha/gtt-trigger_test.md) | live | draft |
+| 17.3 | Holdings P and L | [/tradeline-flows/holdings-pnl](https://my-testing-repo-main.vercel.app/tradeline-flows/holdings-pnl) | [tests/zerodha/holdings-pnl_test.md](../tests/zerodha/holdings-pnl_test.md) | live | draft |
+| 17.4 | Funds transfer UPI | [/tradeline-flows/funds-upi](https://my-testing-repo-main.vercel.app/tradeline-flows/funds-upi) | [tests/zerodha/funds-upi_test.md](../tests/zerodha/funds-upi_test.md) | live | draft |
 
-## 21. PhonePay (PhonePe) · Consumer fintech
+## 18. Ledgerly (Coinbase) · Consumer fintech
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 21.1 | UPI QR scan pay | [/phonepe/qr-scan-pay](https://my-testing-repo-main.vercel.app/phonepe/qr-scan-pay) | [tests/phonepe/qr-scan-pay_test.md](../tests/phonepe/qr-scan-pay_test.md) | live | verified |
-| 21.2 | Autopay mandate setup | [/phonepe/autopay-mandate](https://my-testing-repo-main.vercel.app/phonepe/autopay-mandate) | [tests/phonepe/autopay-mandate_test.md](../tests/phonepe/autopay-mandate_test.md) | live | verified |
-| 21.3 | Transaction history filter | [/phonepe/history-filter](https://my-testing-repo-main.vercel.app/phonepe/history-filter) | [tests/phonepe/history-filter_test.md](../tests/phonepe/history-filter_test.md) | live | verified |
-| 21.4 | Insurance purchase entry | [/phonepe/bike-insurance-quote](https://my-testing-repo-main.vercel.app/phonepe/bike-insurance-quote) | [tests/phonepe/bike-insurance-quote_test.md](../tests/phonepe/bike-insurance-quote_test.md) | live | failed |
+| 18.1 | Crypto buy with card | [/ledgerly-flows/crypto-buy](https://my-testing-repo-main.vercel.app/ledgerly-flows/crypto-buy) | [tests/coinbase/crypto-buy_test.md](../tests/coinbase/crypto-buy_test.md) | live | draft |
+| 18.2 | Recurring buy setup | [/ledgerly-flows/recurring-buy](https://my-testing-repo-main.vercel.app/ledgerly-flows/recurring-buy) | [tests/coinbase/recurring-buy_test.md](../tests/coinbase/recurring-buy_test.md) | live | draft |
+| 18.3 | Send to address flow | [/ledgerly-flows/send-to-address](https://my-testing-repo-main.vercel.app/ledgerly-flows/send-to-address) | [tests/coinbase/send-to-address_test.md](../tests/coinbase/send-to-address_test.md) | live | draft |
+| 18.4 | Price alert creation | [/ledgerly-flows/price-alert](https://my-testing-repo-main.vercel.app/ledgerly-flows/price-alert) | [tests/coinbase/price-alert_test.md](../tests/coinbase/price-alert_test.md) | live | draft |
+
+## 19. Orbitly (Revolut) · Consumer fintech
+
+| UC | Use case | URL | test.md | Flow | Test |
+|---|---|---|---|---|---|
+| 19.1 | Card freeze unfreeze | [/orbitly-flows/card-freeze](https://my-testing-repo-main.vercel.app/orbitly-flows/card-freeze) | [tests/revolut/card-freeze_test.md](../tests/revolut/card-freeze_test.md) | live | draft |
+| 19.2 | Currency exchange | [/orbitly-flows/currency-exchange](https://my-testing-repo-main.vercel.app/orbitly-flows/currency-exchange) | [tests/revolut/currency-exchange_test.md](../tests/revolut/currency-exchange_test.md) | live | draft |
+| 19.3 | Payment split bill | [/orbitly-flows/split-bill](https://my-testing-repo-main.vercel.app/orbitly-flows/split-bill) | [tests/revolut/split-bill_test.md](../tests/revolut/split-bill_test.md) | live | verified |
+| 19.4 | Savings vault roundup | [/orbitly-flows/savings-vault](https://my-testing-repo-main.vercel.app/orbitly-flows/savings-vault) | [tests/revolut/savings-vault_test.md](../tests/revolut/savings-vault_test.md) | live | verified |
+
+## 20. Rechargo (Paytm) · Consumer fintech
+
+| UC | Use case | URL | test.md | Flow | Test |
+|---|---|---|---|---|---|
+| 20.1 | UPI money transfer | [/rechargo-flows/upi-transfer](https://my-testing-repo-main.vercel.app/rechargo-flows/upi-transfer) | [tests/paytm/upi-transfer_test.md](../tests/paytm/upi-transfer_test.md) | live | verified |
+| 20.2 | Mobile recharge | [/rechargo-flows/mobile-recharge](https://my-testing-repo-main.vercel.app/rechargo-flows/mobile-recharge) | [tests/paytm/mobile-recharge_test.md](../tests/paytm/mobile-recharge_test.md) | live | verified |
+| 20.3 | Bill payment electricity | [/rechargo-flows/electricity-bill](https://my-testing-repo-main.vercel.app/rechargo-flows/electricity-bill) | [tests/paytm/electricity-bill_test.md](../tests/paytm/electricity-bill_test.md) | live | verified |
+| 20.4 | Wallet to bank transfer | [/rechargo-flows/wallet-to-bank](https://my-testing-repo-main.vercel.app/rechargo-flows/wallet-to-bank) | [tests/paytm/wallet-to-bank_test.md](../tests/paytm/wallet-to-bank_test.md) | live | verified |
+| 20.5 | Movie ticket booking | [/rechargo-flows/movie-ticket](https://my-testing-repo-main.vercel.app/rechargo-flows/movie-ticket) | [tests/paytm/movie-ticket_test.md](../tests/paytm/movie-ticket_test.md) | live | verified |
+
+## 21. Tapay (PhonePe) · Consumer fintech
+
+| UC | Use case | URL | test.md | Flow | Test |
+|---|---|---|---|---|---|
+| 21.1 | UPI QR scan pay | [/tapay-flows/qr-scan-pay](https://my-testing-repo-main.vercel.app/tapay-flows/qr-scan-pay) | [tests/phonepe/qr-scan-pay_test.md](../tests/phonepe/qr-scan-pay_test.md) | live | verified |
+| 21.2 | Autopay mandate setup | [/tapay-flows/autopay-mandate](https://my-testing-repo-main.vercel.app/tapay-flows/autopay-mandate) | [tests/phonepe/autopay-mandate_test.md](../tests/phonepe/autopay-mandate_test.md) | live | verified |
+| 21.3 | Transaction history filter | [/tapay-flows/history-filter](https://my-testing-repo-main.vercel.app/tapay-flows/history-filter) | [tests/phonepe/history-filter_test.md](../tests/phonepe/history-filter_test.md) | live | verified |
+| 21.4 | Insurance purchase entry | [/tapay-flows/bike-insurance-quote](https://my-testing-repo-main.vercel.app/tapay-flows/bike-insurance-quote) | [tests/phonepe/bike-insurance-quote_test.md](../tests/phonepe/bike-insurance-quote_test.md) | live | failed |
 
 ## 22. Buddypay (Venmo) · Consumer fintech
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 22.1 | P2P payment with emoji note | [/venmo/pay-with-note](https://my-testing-repo-main.vercel.app/venmo/pay-with-note) | [tests/venmo/pay-with-note_test.md](../tests/venmo/pay-with-note_test.md) | live | verified |
-| 22.2 | Request and remind | [/venmo/request-and-remind](https://my-testing-repo-main.vercel.app/venmo/request-and-remind) | [tests/venmo/request-and-remind_test.md](../tests/venmo/request-and-remind_test.md) | live | verified |
-| 22.3 | Cash out to bank | [/venmo/cash-out](https://my-testing-repo-main.vercel.app/venmo/cash-out) | [tests/venmo/cash-out_test.md](../tests/venmo/cash-out_test.md) | live | verified |
-| 22.4 | Card transaction feed | [/venmo/card-transaction-feed](https://my-testing-repo-main.vercel.app/venmo/card-transaction-feed) | [tests/venmo/card-transaction-feed_test.md](../tests/venmo/card-transaction-feed_test.md) | live | verified |
+| 22.1 | P2P payment with emoji note | [/buddypay-flows/pay-with-note](https://my-testing-repo-main.vercel.app/buddypay-flows/pay-with-note) | [tests/venmo/pay-with-note_test.md](../tests/venmo/pay-with-note_test.md) | live | verified |
+| 22.2 | Request and remind | [/buddypay-flows/request-and-remind](https://my-testing-repo-main.vercel.app/buddypay-flows/request-and-remind) | [tests/venmo/request-and-remind_test.md](../tests/venmo/request-and-remind_test.md) | live | verified |
+| 22.3 | Cash out to bank | [/buddypay-flows/cash-out](https://my-testing-repo-main.vercel.app/buddypay-flows/cash-out) | [tests/venmo/cash-out_test.md](../tests/venmo/cash-out_test.md) | live | verified |
+| 22.4 | Card transaction feed | [/buddypay-flows/card-transaction-feed](https://my-testing-repo-main.vercel.app/buddypay-flows/card-transaction-feed) | [tests/venmo/card-transaction-feed_test.md](../tests/venmo/card-transaction-feed_test.md) | live | verified |
 
 ## 23. Crestline Bank (Chase) · Banking
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 23.1 | Login with 2FA | [/chase/login-2fa](https://my-testing-repo-main.vercel.app/chase/login-2fa) | [tests/chase/login-2fa_test.md](../tests/chase/login-2fa_test.md) | live | verified |
-| 23.2 | Zelle transfer | [/chase/zelle-transfer](https://my-testing-repo-main.vercel.app/chase/zelle-transfer) | [tests/chase/zelle-transfer_test.md](../tests/chase/zelle-transfer_test.md) | live | failed |
-| 23.3 | Bill pay scheduling | [/chase/bill-pay-scheduling](https://my-testing-repo-main.vercel.app/chase/bill-pay-scheduling) | [tests/chase/bill-pay-scheduling_test.md](../tests/chase/bill-pay-scheduling_test.md) | live | draft |
-| 23.4 | Statement download | [/chase/statement-download](https://my-testing-repo-main.vercel.app/chase/statement-download) | [tests/chase/statement-download_test.md](../tests/chase/statement-download_test.md) | live | draft |
-| 23.5 | Credit card dispute | [/chase/card-dispute](https://my-testing-repo-main.vercel.app/chase/card-dispute) | [tests/chase/card-dispute_test.md](../tests/chase/card-dispute_test.md) | live | draft |
+| 23.1 | Login with 2FA | [/crestline-bank-flows/login-2fa](https://my-testing-repo-main.vercel.app/crestline-bank-flows/login-2fa) | [tests/chase/login-2fa_test.md](../tests/chase/login-2fa_test.md) | live | verified |
+| 23.2 | Zelle transfer | [/crestline-bank-flows/zelle-transfer](https://my-testing-repo-main.vercel.app/crestline-bank-flows/zelle-transfer) | [tests/chase/zelle-transfer_test.md](../tests/chase/zelle-transfer_test.md) | live | failed |
+| 23.3 | Bill pay scheduling | [/crestline-bank-flows/bill-pay-scheduling](https://my-testing-repo-main.vercel.app/crestline-bank-flows/bill-pay-scheduling) | [tests/chase/bill-pay-scheduling_test.md](../tests/chase/bill-pay-scheduling_test.md) | live | draft |
+| 23.4 | Statement download | [/crestline-bank-flows/statement-download](https://my-testing-repo-main.vercel.app/crestline-bank-flows/statement-download) | [tests/chase/statement-download_test.md](../tests/chase/statement-download_test.md) | live | draft |
+| 23.5 | Credit card dispute | [/crestline-bank-flows/card-dispute](https://my-testing-repo-main.vercel.app/crestline-bank-flows/card-dispute) | [tests/chase/card-dispute_test.md](../tests/chase/card-dispute_test.md) | live | draft |
 
-## 24. HDFB Bank (HDFC Bank) · Banking
-
-| UC | Use case | URL | test.md | Flow | Test |
-|---|---|---|---|---|---|
-| 24.1 | NetBanking login | [/hdfc-bank/netbanking-login](https://my-testing-repo-main.vercel.app/hdfc-bank/netbanking-login) | [tests/hdfc-bank/netbanking-login_test.md](../tests/hdfc-bank/netbanking-login_test.md) | live | draft |
-| 24.2 | IMPS transfer | [/hdfc-bank/imps-transfer](https://my-testing-repo-main.vercel.app/hdfc-bank/imps-transfer) | [tests/hdfc-bank/imps-transfer_test.md](../tests/hdfc-bank/imps-transfer_test.md) | live | draft |
-| 24.3 | FD creation | [/hdfc-bank/fd-creation](https://my-testing-repo-main.vercel.app/hdfc-bank/fd-creation) | [tests/hdfc-bank/fd-creation_test.md](../tests/hdfc-bank/fd-creation_test.md) | live | draft |
-| 24.4 | Credit card statement view | [/hdfc-bank/card-statement](https://my-testing-repo-main.vercel.app/hdfc-bank/card-statement) | [tests/hdfc-bank/card-statement_test.md](../tests/hdfc-bank/card-statement_test.md) | live | draft |
-
-## 25. Amerix (American Express) · Banking
+## 24. Lotus Bank (HDFC Bank) · Banking
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 25.1 | Membership rewards redemption | [/american-express/rewards-redemption](https://my-testing-repo-main.vercel.app/american-express/rewards-redemption) | [tests/american-express/rewards-redemption_test.md](../tests/american-express/rewards-redemption_test.md) | live | draft |
-| 25.2 | Card payment scheduling | [/american-express/payment-scheduling](https://my-testing-repo-main.vercel.app/american-express/payment-scheduling) | [tests/american-express/payment-scheduling_test.md](../tests/american-express/payment-scheduling_test.md) | live | draft |
-| 25.3 | Dispute a charge | [/american-express/dispute-charge](https://my-testing-repo-main.vercel.app/american-express/dispute-charge) | [tests/american-express/dispute-charge_test.md](../tests/american-express/dispute-charge_test.md) | live | draft |
-| 25.4 | Offers enrollment | [/american-express/offers-enrollment](https://my-testing-repo-main.vercel.app/american-express/offers-enrollment) | [tests/american-express/offers-enrollment_test.md](../tests/american-express/offers-enrollment_test.md) | live | draft |
+| 24.1 | NetBanking login | [/lotus-bank-flows/netbanking-login](https://my-testing-repo-main.vercel.app/lotus-bank-flows/netbanking-login) | [tests/hdfc-bank/netbanking-login_test.md](../tests/hdfc-bank/netbanking-login_test.md) | live | draft |
+| 24.2 | IMPS transfer | [/lotus-bank-flows/imps-transfer](https://my-testing-repo-main.vercel.app/lotus-bank-flows/imps-transfer) | [tests/hdfc-bank/imps-transfer_test.md](../tests/hdfc-bank/imps-transfer_test.md) | live | draft |
+| 24.3 | FD creation | [/lotus-bank-flows/fd-creation](https://my-testing-repo-main.vercel.app/lotus-bank-flows/fd-creation) | [tests/hdfc-bank/fd-creation_test.md](../tests/hdfc-bank/fd-creation_test.md) | live | draft |
+| 24.4 | Credit card statement view | [/lotus-bank-flows/card-statement](https://my-testing-repo-main.vercel.app/lotus-bank-flows/card-statement) | [tests/hdfc-bank/card-statement_test.md](../tests/hdfc-bank/card-statement_test.md) | live | draft |
 
-## 26. Lemonaid (Lemonade) · Insurance
-
-| UC | Use case | URL | test.md | Flow | Test |
-|---|---|---|---|---|---|
-| 26.1 | Instant quote flow | [/lemonade/instant-quote](https://my-testing-repo-main.vercel.app/lemonade/instant-quote) | [tests/lemonade/instant-quote_test.md](../tests/lemonade/instant-quote_test.md) | live | verified |
-| 26.2 | Policy purchase | [/lemonade/policy-purchase](https://my-testing-repo-main.vercel.app/lemonade/policy-purchase) | [tests/lemonade/policy-purchase_test.md](../tests/lemonade/policy-purchase_test.md) | live | draft |
-| 26.3 | Claim filing video flow | [/lemonade/claim-filing](https://my-testing-repo-main.vercel.app/lemonade/claim-filing) | [tests/lemonade/claim-filing_test.md](../tests/lemonade/claim-filing_test.md) | live | draft |
-| 26.4 | Coverage adjustment | [/lemonade/coverage-adjustment](https://my-testing-repo-main.vercel.app/lemonade/coverage-adjustment) | [tests/lemonade/coverage-adjustment_test.md](../tests/lemonade/coverage-adjustment_test.md) | live | draft |
-
-## 27. PolicyMart (Policybazaar) · Insurance
+## 25. Larkspur (American Express) · Banking
 
 | UC | Use case | URL | test.md | Flow | Test |
 |---|---|---|---|---|---|
-| 27.1 | Term insurance comparison | [/policybazaar/term-comparison](https://my-testing-repo-main.vercel.app/policybazaar/term-comparison) | [tests/policybazaar/term-comparison_test.md](../tests/policybazaar/term-comparison_test.md) | live | draft |
-| 27.2 | Lead form to callback | [/policybazaar/lead-callback](https://my-testing-repo-main.vercel.app/policybazaar/lead-callback) | [tests/policybazaar/lead-callback_test.md](../tests/policybazaar/lead-callback_test.md) | live | draft |
-| 27.3 | Health plan filter | [/policybazaar/health-plan-filter](https://my-testing-repo-main.vercel.app/policybazaar/health-plan-filter) | [tests/policybazaar/health-plan-filter_test.md](../tests/policybazaar/health-plan-filter_test.md) | live | draft |
-| 27.4 | Premium calculator | [/policybazaar/premium-calculator](https://my-testing-repo-main.vercel.app/policybazaar/premium-calculator) | [tests/policybazaar/premium-calculator_test.md](../tests/policybazaar/premium-calculator_test.md) | live | draft |
+| 25.1 | Membership rewards redemption | [/larkspur-flows/rewards-redemption](https://my-testing-repo-main.vercel.app/larkspur-flows/rewards-redemption) | [tests/american-express/rewards-redemption_test.md](../tests/american-express/rewards-redemption_test.md) | live | draft |
+| 25.2 | Card payment scheduling | [/larkspur-flows/payment-scheduling](https://my-testing-repo-main.vercel.app/larkspur-flows/payment-scheduling) | [tests/american-express/payment-scheduling_test.md](../tests/american-express/payment-scheduling_test.md) | live | draft |
+| 25.3 | Dispute a charge | [/larkspur-flows/dispute-charge](https://my-testing-repo-main.vercel.app/larkspur-flows/dispute-charge) | [tests/american-express/dispute-charge_test.md](../tests/american-express/dispute-charge_test.md) | live | draft |
+| 25.4 | Offers enrollment | [/larkspur-flows/offers-enrollment](https://my-testing-repo-main.vercel.app/larkspur-flows/offers-enrollment) | [tests/american-express/offers-enrollment_test.md](../tests/american-express/offers-enrollment_test.md) | live | draft |
+
+## 26. Citrus Cover (Lemonade) · Insurance
+
+| UC | Use case | URL | test.md | Flow | Test |
+|---|---|---|---|---|---|
+| 26.1 | Instant quote flow | [/citrus-cover-flows/instant-quote](https://my-testing-repo-main.vercel.app/citrus-cover-flows/instant-quote) | [tests/lemonade/instant-quote_test.md](../tests/lemonade/instant-quote_test.md) | live | verified |
+| 26.2 | Policy purchase | [/citrus-cover-flows/policy-purchase](https://my-testing-repo-main.vercel.app/citrus-cover-flows/policy-purchase) | [tests/lemonade/policy-purchase_test.md](../tests/lemonade/policy-purchase_test.md) | live | draft |
+| 26.3 | Claim filing video flow | [/citrus-cover-flows/claim-filing](https://my-testing-repo-main.vercel.app/citrus-cover-flows/claim-filing) | [tests/lemonade/claim-filing_test.md](../tests/lemonade/claim-filing_test.md) | live | draft |
+| 26.4 | Coverage adjustment | [/citrus-cover-flows/coverage-adjustment](https://my-testing-repo-main.vercel.app/citrus-cover-flows/coverage-adjustment) | [tests/lemonade/coverage-adjustment_test.md](../tests/lemonade/coverage-adjustment_test.md) | live | draft |
+
+## 27. PlanCompare (Policybazaar) · Insurance
+
+| UC | Use case | URL | test.md | Flow | Test |
+|---|---|---|---|---|---|
+| 27.1 | Term insurance comparison | [/plan-compare-flows/term-comparison](https://my-testing-repo-main.vercel.app/plan-compare-flows/term-comparison) | [tests/policybazaar/term-comparison_test.md](../tests/policybazaar/term-comparison_test.md) | live | draft |
+| 27.2 | Lead form to callback | [/plan-compare-flows/lead-callback](https://my-testing-repo-main.vercel.app/plan-compare-flows/lead-callback) | [tests/policybazaar/lead-callback_test.md](../tests/policybazaar/lead-callback_test.md) | live | draft |
+| 27.3 | Health plan filter | [/plan-compare-flows/health-plan-filter](https://my-testing-repo-main.vercel.app/plan-compare-flows/health-plan-filter) | [tests/policybazaar/health-plan-filter_test.md](../tests/policybazaar/health-plan-filter_test.md) | live | draft |
+| 27.4 | Premium calculator | [/plan-compare-flows/premium-calculator](https://my-testing-repo-main.vercel.app/plan-compare-flows/premium-calculator) | [tests/policybazaar/premium-calculator_test.md](../tests/policybazaar/premium-calculator_test.md) | live | draft |
 
 ## 28. Salesforze (Salesforce) · CRM
 

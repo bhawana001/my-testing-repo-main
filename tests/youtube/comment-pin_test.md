@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/youtube-clone-app/watch/v1?reset=true
+url: https://my-testing-repo-main.vercel.app/video-demo/watch/v1?reset=true
 max_steps: 45
 tags: [youtube, media, moderation]
 ---

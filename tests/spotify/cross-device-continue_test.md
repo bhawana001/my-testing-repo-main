@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/spotify-clone-app/devices?reset=true
+url: https://my-testing-repo-main.vercel.app/music-demo/devices?reset=true
 max_steps: 40
 tags: [spotify, media, playback]
 ---

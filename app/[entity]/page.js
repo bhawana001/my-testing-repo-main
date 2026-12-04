@@ -1,20 +1,20 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getEntity, getFlowsForEntity, PATTERN_LABELS } from "@/lib/registry";
+import { getEntityByRoute, getFlowsForEntity, PATTERN_LABELS, skinText } from "@/lib/registry";
 import { hasFlow } from "@/lib/flow-loaders";
 
 export async function generateMetadata({ params }) {
   const { entity } = await params;
-  const ent = getEntity(entity);
+  const ent = getEntityByRoute(entity);
   if (!ent) return {};
-  return { title: `${ent.skin} flows · Entity Evals (${ent.name})`, description: `${ent.tagline}. Kane CLI eval flows modelled on ${ent.name}.` };
+  return { title: `${ent.skin} flows · Entity Evals`, description: `${ent.tagline}. Kane CLI eval flows on a fictional ${ent.industry} test app.` };
 }
 
 export default async function EntityLanding({ params }) {
   const { entity } = await params;
-  const ent = getEntity(entity);
+  const ent = getEntityByRoute(entity);
   if (!ent) notFound();
-  const flows = getFlowsForEntity(entity);
+  const flows = getFlowsForEntity(ent.slug);
   const live = flows.filter((f) => hasFlow(`${f.entitySlug}/${f.slug}`)).length;
   return (
     <main className="ee-main">
@@ -27,7 +27,7 @@ export default async function EntityLanding({ params }) {
             {ent.icon} {ent.skin}
           </h1>
           <p className="ee-page-sub">
-            {ent.tagline} · fictional skin modelled on {ent.name} · {flows.length} flows · {live} live
+            {ent.tagline} · fictional test app · {flows.length} flows · {live} live
           </p>
         </div>
       </div>
@@ -41,7 +41,7 @@ export default async function EntityLanding({ params }) {
                 <span className="ee-muted ee-small ee-strong">Use case {f.uc}</span>
                 {isLive ? <span className="ee-badge ee-badge--ok">live</span> : <span className="ee-badge">scheduled · day {f.day}</span>}
               </div>
-              <h2 style={{ fontSize: 17, marginBottom: 6 }}>{f.useCase}</h2>
+              <h2 style={{ fontSize: 17, marginBottom: 6 }}>{skinText(f.useCase)}</h2>
               <p className="ee-small ee-muted" style={{ marginBottom: 10 }}>{f.skinObjective}</p>
               <div className="ee-row" style={{ gap: 6 }}>
                 <span className="ee-badge">{PATTERN_LABELS[f.pattern]}</span>

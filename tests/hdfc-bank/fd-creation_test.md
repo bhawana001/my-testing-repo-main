@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/hdfc-clone-app/deposits?reset=true
+url: https://my-testing-repo-main.vercel.app/lotus-bank/deposits?reset=true
 max_steps: 45
 tags: [hdfc-bank, banking, deposits]
 ---

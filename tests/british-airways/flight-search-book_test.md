@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/ba-clone-app/travel/home/public/en_in?reset=true
+url: https://my-testing-repo-main.vercel.app/skylark-airways/home?reset=true
 max_steps: 60
 tags: [british-airways, airline, booking, payments]
 ---

@@ -31,7 +31,7 @@ export default function Flow({ flow }) {
       {s.stage === "done" && s.paid && (<div className="ee-stack" data-testid="qr-success">
         <div className="ee-center"><div style={{ fontSize: 40 }}>✅</div><div className="ee-strong" style={{ fontSize: 18 }}>Payment successful</div></div>
         <KV k="Paid to" v={MERCHANT.name} testId="success-merchant" /><KV k="Amount" v={money(s.paid.amount, "INR")} testId="success-amount" /><KV k="Transaction ID" v={<span className="ee-mono">{s.paid.ref}</span>} />
-        <Badge tone="ok">Debited from HDFB Bank •••• 7712</Badge>
+        <Badge tone="ok">Debited from Lotus Bank •••• 7712</Badge>
         <Btn variant="secondary" size="sm" onClick={() => { setPin(""); set(seed()); }}>Scan another</Btn>
       </div>)}
     </MobileShell>

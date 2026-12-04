@@ -9,7 +9,7 @@ assurance:
 
 ## Step 1
 
-Open https://my-testing-repo-main.vercel.app/ba-clone-app/travel/olcilandingpageauthreq/public/en_in in the Skylark Airways online check-in site.
+Open https://my-testing-repo-main.vercel.app/skylark-airways/check-in in the Skylark Airways online check-in site.
 
 ## Step 2 @verifies ac-23, ac-12, ac-13
 

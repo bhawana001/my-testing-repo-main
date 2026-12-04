@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/amex-clone-app/payments?reset=true
+url: https://my-testing-repo-main.vercel.app/larkspur/payments?reset=true
 max_steps: 45
 tags: [american-express, banking, payments]
 ---

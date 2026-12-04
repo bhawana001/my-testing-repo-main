@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/square-clone-app/invoice?reset=true
+url: https://my-testing-repo-main.vercel.app/tillpoint/invoice?reset=true
 max_steps: 40
 tags: [square, payments, invoicing]
 ---

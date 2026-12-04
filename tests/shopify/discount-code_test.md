@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/shopify-clone-app?reset=true
+url: https://my-testing-repo-main.vercel.app/storefront-demo?reset=true
 max_steps: 45
 tags: [shopify, e-commerce, discount]
 ---

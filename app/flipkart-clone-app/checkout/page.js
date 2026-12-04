@@ -42,7 +42,7 @@ export default function CheckoutPage() {
   if (placed) {
     return (
       <Shell brand={BRAND}>
-        <TopBar brand={BRAND} nav={[{ href: BASE, label: "Home" }, { href: `${BASE}/rewards`, label: "SuperCoins" }]} />
+        <TopBar brand={BRAND} nav={[{ href: BASE, label: "Home" }, { href: `${BASE}/rewards`, label: "Reward Coins" }]} />
         <Page>
           <Banner tone="ok" title="Order confirmed" testId="order-confirmation">
             Order <strong data-testid="order-id">{placed.id}</strong> placed successfully.
@@ -54,7 +54,7 @@ export default function CheckoutPage() {
             </Badge>
             <Row label="Order status" value={placed.status} testId="order-status" />
             <Row label="Amount payable" value={money(placed.total)} strong testId="order-total" />
-            <Row label="SuperCoins earned" value={`+${placed.coins}`} testId="coins-earned" />
+            <Row label="Reward Coins earned" value={`+${placed.coins}`} testId="coins-earned" />
           </Card>
           <Card title="Delivery address"><div data-testid="order-address">{placed.address}</div></Card>
         </Page>

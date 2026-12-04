@@ -1,11 +1,11 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/policybazaar-clone-app/term?reset=true
+url: https://my-testing-repo-main.vercel.app/plan-compare/term?reset=true
 max_steps: 45
 tags: [policybazaar, insurance, comparison]
 ---
 
-# Policybaazar 27.1: Term insurance comparison
+# PlanCompare 27.1: Term insurance comparison
 
 Catalog objective: enter profile details and view the term plan comparison table.
 Key assertion: plans are listed with premiums and cover amounts.

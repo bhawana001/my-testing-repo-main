@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/paypal-clone-app/send?reset=true
+url: https://my-testing-repo-main.vercel.app/payco/send?reset=true
 max_steps: 45
 tags: [paypal, payments, p2p]
 ---
@@ -20,4 +20,4 @@ Click "Review and send" and verify the review panel shows "Sending" of "$25.00" 
 Click "Send now" and verify a green banner titled "Money sent" says you sent "$25.00" to "Tom Alvarez".
 
 ## Verify it in the activity feed
-Verify the receipt shows "Transaction" of "TX-9921" and "Note" of "Dinner on Friday", then go to https://my-testing-repo-main.vercel.app/paypal-clone-app/activity and verify the feed has a "Tom Alvarez" row reading "TX-9921 · 2026-09-15 · “Dinner on Friday”" with an amount of "−$25.00".
+Verify the receipt shows "Transaction" of "TX-9921" and "Note" of "Dinner on Friday", then go to https://my-testing-repo-main.vercel.app/payco/activity and verify the feed has a "Tom Alvarez" row reading "TX-9921 · 2026-09-15 · “Dinner on Friday”" with an amount of "−$25.00".

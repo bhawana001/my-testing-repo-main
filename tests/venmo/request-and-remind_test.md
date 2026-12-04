@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/venmo-clone-app/requests?reset=true
+url: https://my-testing-repo-main.vercel.app/buddypay/requests?reset=true
 max_steps: 40
 tags: [venmo, fintech, p2p]
 ---

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/coinbase-clone-app/buy?reset=true
+url: https://my-testing-repo-main.vercel.app/ledgerly/buy?reset=true
 max_steps: 45
 tags: [coinbase, fintech, crypto]
 ---
@@ -20,4 +20,4 @@ Verify the Quote card shows "Amount" of "$100.00", "Card fee (1.49%)" of "$1.49"
 Type "4242 4242 4242 4242" into "Card number" and click the buy button.
 
 ## Verify the purchase and the credited balance
-Verify a green banner titled "Purchase complete" says "0.00152472 BTC" was bought for $100.00, then go to https://my-testing-repo-main.vercel.app/coinbase-clone-app and verify the BTC holding has increased above its starting 0.00412 BTC.
+Verify a green banner titled "Purchase complete" says "0.00152472 BTC" was bought for $100.00, then go to https://my-testing-repo-main.vercel.app/ledgerly and verify the BTC holding has increased above its starting 0.00412 BTC.

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/ba-clone-app/travel/managebooking/public/en_in?reset=true
+url: https://my-testing-repo-main.vercel.app/skylark-airways/manage-booking?reset=true
 max_steps: 40
 tags: [british-airways, airline, manage-booking, ancillaries]
 ---
