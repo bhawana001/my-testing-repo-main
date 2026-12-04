@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/revolut-clone-app/split?reset=true
+url: https://my-testing-repo-main.vercel.app/orbitly/split?reset=true
 max_steps: 40
 tags: [revolut, fintech, p2p]
 ---

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/revolut-clone-app/exchange?reset=true
+url: https://my-testing-repo-main.vercel.app/orbitly/exchange?reset=true
 max_steps: 40
 tags: [revolut, fintech, fx]
 ---

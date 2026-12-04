@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/calendly-clone-app?reset=true
+url: https://my-testing-repo-main.vercel.app/scheduling-demo?reset=true
 max_steps: 45
 tags: [calendly, scheduling, booking]
 ---

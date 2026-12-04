@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/phonepe-clone-app/history?reset=true
+url: https://my-testing-repo-main.vercel.app/tapay/history?reset=true
 max_steps: 40
 tags: [phonepe, fintech, history]
 ---

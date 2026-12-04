@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/phonepe-clone-app/scan?reset=true
+url: https://my-testing-repo-main.vercel.app/tapay/scan?reset=true
 max_steps: 45
 tags: [phonepe, fintech, upi]
 ---

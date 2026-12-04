@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/adyen-clone-app/checkout?reset=true
+url: https://my-testing-repo-main.vercel.app/payflux/checkout?reset=true
 max_steps: 45
 tags: [adyen, payments, webhooks]
 ---

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/coinbase-clone-app/send?reset=true
+url: https://my-testing-repo-main.vercel.app/ledgerly/send?reset=true
 max_steps: 45
 tags: [coinbase, fintech, crypto]
 ---

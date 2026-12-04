@@ -1,5 +1,5 @@
 "use client";
-// SuperCoins balance (3.4): a real number backed by a ledger that every order
+// Reward Coins balance (3.4): a real number backed by a ledger that every order
 // appends to -- not a static badge.
 import { Shell, TopBar, Page, Card, Row, Badge, Btn } from "../../clones/kit/ui";
 import { BRAND, BASE, useStore } from "../shared";
@@ -12,7 +12,7 @@ export default function RewardsPage() {
   return (
     <Shell brand={BRAND}>
       <TopBar brand={BRAND} nav={[{ href: BASE, label: "Home" }, { href: `${BASE}/cart`, label: "Cart" }]} />
-      <Page title="SuperCoins" sub="Earn 1 coin per ₹500 spent. Redeem against future orders.">
+      <Page title="Reward Coins" sub="Earn 1 coin per ₹500 spent. Redeem against future orders.">
         <Card testId="coin-balance-card">
           <div className="ck-muted">Available balance</div>
           <div style={{ fontSize: 40, fontWeight: 700 }} data-testid="coin-balance">{s.superCoins}</div>

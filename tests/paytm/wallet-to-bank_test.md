@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/paytm-clone-app/wallet?reset=true
+url: https://my-testing-repo-main.vercel.app/rechargo/wallet?reset=true
 max_steps: 40
 tags: [paytm, fintech, wallet]
 ---
@@ -11,7 +11,7 @@ Catalog objective: transfer the wallet balance to the linked bank.
 Key assertion: the wallet is debited and the transfer shows as initiated.
 
 ## Verify the starting balance
-Verify "Rechargo Wallet" reads "₹4,820.00" and "Linked bank" reads "HDFB Bank ••••8841".
+Verify "Rechargo Wallet" reads "₹4,820.00" and "Linked bank" reads "Lotus Bank ••••8841".
 
 ## Verify the minimum is enforced
 Type "50" into "Amount", click "Transfer to bank", and verify an error reads "Minimum transfer is ₹100.00."

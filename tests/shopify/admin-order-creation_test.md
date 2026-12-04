@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/shopify-clone-app/admin?reset=true
+url: https://my-testing-repo-main.vercel.app/storefront-demo/admin?reset=true
 max_steps: 45
 tags: [shopify, admin, orders]
 ---

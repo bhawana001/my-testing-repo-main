@@ -25,8 +25,8 @@ A living playground of realistic web-app clones for any kind of testing, and the
 
 | Route | What |
 |---|---|
-| `/{entity-slug}` | Entity landing page listing its flows, e.g. `/amazon`, `/stripe`, `/disney-hotstar` |
-| `/{entity-slug}/{flow-slug}` | One working flow per catalog use case, e.g. `/amazon/add-to-cart-variant`, `/stripe/3ds-challenge`, `/netflix/profile-pin` |
+| `/{entity-slug}` | Entity landing page listing its flows, e.g. `/amazon`, `/chargewell-flows`, `/disney-hotstar` |
+| `/{entity-slug}/{flow-slug}` | One working flow per catalog use case, e.g. `/amazon/add-to-cart-variant`, `/chargewell-flows/3ds-challenge`, `/netflix/profile-pin` |
 | `/inbox` | Simulated inbox: every email a flow "sends" (order confirmations, e-sign requests, invites, receipts) |
 | `?reset=true` | Restores the flow's seeded state (also available via the Reset button in the eval strip) |
 | `?chaos=true` | Slower simulated network (5x delays), a session expiry on the final submit of every form wizard (answers kept, re-auth in place), plus flow-specific failures such as the SuperCoins load error and the slow tab app |
@@ -67,7 +67,7 @@ Scripts: `npm run gen:registry`, `npm run gen:tests`, `npm run gen:plan`, `npm r
 | Vercel (free tier) | Hosting, preview deploys per push | GitHub integration |
 | LambdaTest / Kane CLI | CI browser runs (`.github/workflows/kane-tests.yml`) | `LT_USERNAME` / `LT_ACCESS_KEY` secrets |
 
-Entity Evals flows are fully self-contained: in-app state, fixed seed data, no network calls and no keys. Payment widgets (Stripely hosted checkout, 3-D Secure, declines, PayPally popups, Razorpaid, Adyenly drop-in and iDEAL, Splitly), OTP, e-sign, realtime co-editing and email round trips are all simulated in-app so every Kane run is deterministic and repeatable. Stripe test mode and Supabase realtime were deliberately not wired in: both would add keys and shared mutable state that one run could leave behind for the next.
+Entity Evals flows are fully self-contained: in-app state, fixed seed data, no network calls and no keys. Payment widgets (Chargewell hosted checkout, 3-D Secure, declines, PayCo popups, Gatewise, Payflux drop-in and iDEAL, Splitly), OTP, e-sign, realtime co-editing and email round trips are all simulated in-app so every Kane run is deterministic and repeatable. Stripe test mode and Supabase realtime were deliberately not wired in: both would add keys and shared mutable state that one run could leave behind for the next.
 
 ## Local development
 

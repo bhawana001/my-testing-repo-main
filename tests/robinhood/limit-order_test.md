@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/robinhood-clone-app/trade?reset=true
+url: https://my-testing-repo-main.vercel.app/tickr/trade?reset=true
 max_steps: 45
 tags: [robinhood, fintech, trading]
 ---

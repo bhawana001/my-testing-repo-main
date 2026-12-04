@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/paypal-clone-app/send?reset=true
+url: https://my-testing-repo-main.vercel.app/payco/send?reset=true
 max_steps: 45
 tags: [paypal, payments, fx]
 ---

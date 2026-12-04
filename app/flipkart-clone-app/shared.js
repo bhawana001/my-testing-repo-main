@@ -1,6 +1,6 @@
 "use client";
 // Flipkort (Flipkart) clone. Rupee pricing, exchange offers on phones, cash on
-// delivery, and a SuperCoins rewards balance that earns on every order.
+// delivery, and a Reward Coins rewards balance that earns on every order.
 import { createStore, inr } from "../clones/kit/store";
 
 export const BRAND = {

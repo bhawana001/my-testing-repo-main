@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/youtube-clone-app/premium?reset=true
+url: https://my-testing-repo-main.vercel.app/video-demo/premium?reset=true
 max_steps: 40
 tags: [youtube, media, entitlement]
 ---

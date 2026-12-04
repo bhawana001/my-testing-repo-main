@@ -40,10 +40,10 @@ export default function Flow({ flow }) {
           </div>
         </Card>
       </div>
-      <PopupWindow open={collect} title="UPI collect request" url="upi://collect · Zerodhi Broking" onClose={() => setCollect(false)} testId="upi-collect">
+      <PopupWindow open={collect} title="UPI collect request" url="upi://collect · Tradeline Broking" onClose={() => setCollect(false)} testId="upi-collect">
         <div className="ee-stack" style={{ maxWidth: 360, margin: "0 auto" }}>
           <Badge tone="info">UPI app (simulated)</Badge>
-          <div className="ee-strong">Zerodhi Broking is requesting {money(Number(amt) || 0, "INR")}</div>
+          <div className="ee-strong">Tradeline Broking is requesting {money(Number(amt) || 0, "INR")}</div>
           <div className="ee-small ee-muted">To: {vpa}</div>
           <Btn block loading={busy} onClick={approve} data-testid="upi-approve">Approve</Btn>
           <Btn block variant="secondary" onClick={() => { setCollect(false); setErr("Collect request declined."); }} data-testid="upi-decline">Decline</Btn>

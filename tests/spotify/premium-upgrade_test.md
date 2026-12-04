@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/spotify-clone-app/premium?reset=true
+url: https://my-testing-repo-main.vercel.app/music-demo/premium?reset=true
 max_steps: 45
 tags: [spotify, media, subscription]
 ---
@@ -20,4 +20,4 @@ Choose "Premium Individual", type "4242 4242 4242 4242" into "Card number", veri
 Verify a green banner titled "Welcome to Premium" says Premium Individual is active, charged $11.99 to •••• 4242 with receipt "SPF-7300", and the badge now reads "Premium active".
 
 ## Verify ads are gone on the player
-Verify the "What changed" card shows "Ads" of "Removed", then go to https://my-testing-repo-main.vercel.app/spotify-clone-app and verify the player shows "Plan" of "Premium Individual" with an "Ad-free" badge.
+Verify the "What changed" card shows "Ads" of "Removed", then go to https://my-testing-repo-main.vercel.app/music-demo and verify the player shows "Plan" of "Premium Individual" with an "Ad-free" badge.

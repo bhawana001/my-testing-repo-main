@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/spotify-clone-app/playlists?reset=true
+url: https://my-testing-repo-main.vercel.app/music-demo/playlists?reset=true
 max_steps: 50
 tags: [spotify, media, library]
 ---
@@ -20,4 +20,4 @@ Select "Paper Lanterns — Hollow Coast" in the track picker and click "Add to t
 Verify the "Deep focus" card shows "Tracks" of 3 listing "Paper Lanterns", "Glass Corridor" and "Winter Radio" in that order.
 
 ## Verify the playlist persists
-Reload https://my-testing-repo-main.vercel.app/spotify-clone-app/playlists and verify the "Deep focus" playlist still shows "3 tracks".
+Reload https://my-testing-repo-main.vercel.app/music-demo/playlists and verify the "Deep focus" playlist still shows "3 tracks".

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/ba-clone-app/content/en/in/flights/england/london?reset=true
+url: https://my-testing-repo-main.vercel.app/skylark-airways/flights/england/london?reset=true
 max_steps: 30
 tags: [british-airways, airline, deep-link, search]
 ---

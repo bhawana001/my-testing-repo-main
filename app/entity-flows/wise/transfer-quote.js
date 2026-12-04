@@ -39,7 +39,7 @@ export default function Flow({ flow }) {
           {s.quote ? (
             <>
               <KV k="You send" v={money(amt)} testId="q-send" />
-              <KV k="Wyse fee (1.20 + 0.55%)" v={"−" + money(s.quote.fee)} testId="q-fee" />
+              <KV k="Borderless fee (1.20 + 0.55%)" v={"−" + money(s.quote.fee)} testId="q-fee" />
               <KV k="Amount we'll convert" v={money(s.quote.amountAfterFee)} testId="q-convert" />
               <KV k="Guaranteed rate (24h)" v={`1 USD = ${s.quote.rate.toFixed(2)} INR`} testId="q-rate" />
               <KV k="Recipient gets" v={money(s.quote.converted, "INR")} total testId="q-gets" />

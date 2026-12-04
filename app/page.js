@@ -6,14 +6,14 @@ import EntityEvals from "./components/EntityEvals";
 const GITHUB = "https://github.com/bhawana001/my-testing-repo-main";
 
 const CLONES = [
-  { ic: "🏦", industry: "Banking", brand: "GO Money Rates", clone: "clone of GOBankingRates", slug: "/bank-clone-app", api: "calculators · open-account" },
-  { ic: "🩺", industry: "Healthcare", brand: "CareWell", clone: "clone of Practo", slug: "/health-clone-app", api: "/api/health/* · 4 routes" },
-  { ic: "🛒", industry: "E-commerce", brand: "ShopKart", clone: "clone of Amazon", slug: "/shop-clone-app", api: "/api/shop/* · 5 routes" },
-  { ic: "🛡️", industry: "Insurance", brand: "SafeGuard", clone: "clone of GEICO", slug: "/insurance-clone-app", api: "/api/insurance/* · 4 routes" },
-  { ic: "🏝️", industry: "Travel", brand: "StayNest", clone: "clone of Airbnb", slug: "/travel-clone-app", api: "/api/travel/* · 4 routes" },
-  { ic: "📡", industry: "Telecom", brand: "AirWave", clone: "clone of Airtel", slug: "/telecom-clone-app", api: "/api/telecom/* · 4 routes" },
-  { ic: "🎬", industry: "Streaming", brand: "StreamFlix", clone: "clone of Netflix", slug: "/stream-clone-app", api: "/api/stream/* · 4 routes" },
-  { ic: "🏛️", industry: "Government", brand: "USAServices", clone: "clone of USAGov / IRS", slug: "/gov-clone-app", api: "/api/gov/* · 4 routes" },
+  { ic: "🏦", industry: "Banking", brand: "GO Money Rates", clone: "fictional test app", slug: "/bank-clone-app", api: "calculators · open-account" },
+  { ic: "🩺", industry: "Healthcare", brand: "CareWell", clone: "fictional test app", slug: "/health-clone-app", api: "/api/health/* · 4 routes" },
+  { ic: "🛒", industry: "E-commerce", brand: "ShopKart", clone: "fictional test app", slug: "/shop-clone-app", api: "/api/shop/* · 5 routes" },
+  { ic: "🛡️", industry: "Insurance", brand: "SafeGuard", clone: "fictional test app", slug: "/insurance-clone-app", api: "/api/insurance/* · 4 routes" },
+  { ic: "🏝️", industry: "Travel", brand: "StayNest", clone: "fictional test app", slug: "/travel-clone-app", api: "/api/travel/* · 4 routes" },
+  { ic: "📡", industry: "Telecom", brand: "AirWave", clone: "fictional test app", slug: "/telecom-clone-app", api: "/api/telecom/* · 4 routes" },
+  { ic: "🎬", industry: "Streaming", brand: "StreamFlix", clone: "fictional test app", slug: "/stream-clone-app", api: "/api/stream/* · 4 routes" },
+  { ic: "🏛️", industry: "Government", brand: "USAServices", clone: "fictional test app", slug: "/gov-clone-app", api: "/api/gov/* · 4 routes" },
   { ic: "🎧", industry: "Interactive site", brand: "Auralis", clone: "motion-heavy product landing page", slug: "/interactive-website", api: "UI only · scroll, canvas, parallax" },
 ];
 

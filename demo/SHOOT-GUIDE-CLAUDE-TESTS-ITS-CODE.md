@@ -47,7 +47,7 @@ npm run dev -- -p 4321                      # alag terminal, camera pe nahi
 
 claude                                      # Claude Code isi repo mein kholo
 ```
-Check: http://localhost:4321/venmo-clone-app khulna chahiye (matlab repo chal raha hai).
+Check: http://localhost:4321/buddypay khulna chahiye (matlab repo chal raha hai).
 
 > Kane runs **ek ke baad ek**, parallel nahi. Agar Claude do runs ek saath chalaye, bolo "run them one at a time".
 
@@ -79,7 +79,7 @@ Create a CLAUDE.md at the repo root with this rule:
 **Prompt 2:**
 ```
 Add a new clone app to this repo, built exactly like the existing ones (look at
-app/venmo-clone-app and app/clones/kit first):
+app/buddypay and app/clones/kit first):
 - Path app/splitwise-clone-app, brand "Splitwyse" (a Splitwise clone), layout.js imports
   ../clones/kit/kit.css, shared.js holds BRAND, seed data and the maths, state via createStore
   with ?reset=true support, stable data-testid attributes.

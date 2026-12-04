@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/square-clone-app/link?reset=true
+url: https://my-testing-repo-main.vercel.app/tillpoint/link?reset=true
 max_steps: 40
 tags: [square, payments, checkout]
 ---

@@ -27,7 +27,7 @@ export default function Home() {
           </form>
         }
         nav={[
-          { href: `${BASE}/rewards`, label: "SuperCoins", testId: "nav-rewards" },
+          { href: `${BASE}/rewards`, label: "Reward Coins", testId: "nav-rewards" },
           { href: `${BASE}/cart`, label: `Cart (${cartCount})`, testId: "nav-cart" },
         ]}
       />

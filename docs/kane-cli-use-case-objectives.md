@@ -11,7 +11,7 @@ Every app accepts `?reset=true`, which puts it back to its seed data so reruns g
 | App | Path | Data |
 |---|---|---|
 | ShopKart (store) | `/shop-clone-app` | Product: "Wireless Gaming Headset 7.1", $79.99. Card that succeeds: `4242 4242 4242 4242`. Card that is declined: `4000 0000 0000 0002` |
-| Crestline Bank | `/chase-clone-app` | User: `priya.nair`, password: `Bank2026!`, one-time code: `483921` |
+| Crestline Bank | `/crestline-bank` | User: `priya.nair`, password: `Bank2026!`, one-time code: `483921` |
 | StreamFlix | `/stream-clone-app` | Signup at `/signup`, playback calls `POST /api/stream/play` |
 | Jiira | `/jira-clone-app` | `/create`, `/board` |
 | Store APIs | `/api/shop/*` | `products` (GET), `cart`, `pay`, `orders`, `login` (POST) |
@@ -45,12 +45,12 @@ kane-cli run "On the StreamFlix signup form: (1) Submit with every field empty. 
 ```bash
 # Run 1: log in and keep the browser profile
 kane-cli run "Type 'priya.nair' into Username and 'Bank2026!' into Password, then click 'Sign in'. Verify the two-step verification banner appears. Type '483921' into 'One-time code' and click 'Verify and sign in'. Verify the dashboard greets Priya and shows 'Total Checking ••••8841' at '\$4,210.55'." \
-  --url "https://my-testing-repo-main.vercel.app/chase-clone-app?reset=true" \
+  --url "https://my-testing-repo-main.vercel.app/crestline-bank?reset=true" \
   --chrome-profile ~/.kane-profiles/crestline --name crestline-login
 
 # Run 2: reuse the saved session, no login steps
 kane-cli run "Verify the dashboard loads without asking for a username, password or one-time code, and shows 'Premier Savings ••••2290' at '\$18,740.12'." \
-  --url "https://my-testing-repo-main.vercel.app/chase-clone-app/dashboard" \
+  --url "https://my-testing-repo-main.vercel.app/crestline-bank/dashboard" \
   --chrome-profile ~/.kane-profiles/crestline
 ```
 
@@ -225,8 +225,8 @@ Check who can get in and what they can reach, in a real browser.
 *Secure, parameterized flows.*
 
 ```bash
-kane-cli run "Use a fresh session with no login. (1) Open https://my-testing-repo-main.vercel.app/chase-clone-app/dashboard directly. Verify you are sent to the sign-in page and no account balance is shown. (2) On sign-in, enter '{{user}}' with password 'wrong-pass' and verify the message 'We couldn't verify that username and password.' is shown. (3) Enter '{{user}}' and '{{pass}}' and, at the one-time code step, enter '000000'. Verify you are not signed in. (4) Enter the correct code '{{otp}}' and verify the dashboard loads." \
-  --url "https://my-testing-repo-main.vercel.app/chase-clone-app?reset=true" \
+kane-cli run "Use a fresh session with no login. (1) Open https://my-testing-repo-main.vercel.app/crestline-bank/dashboard directly. Verify you are sent to the sign-in page and no account balance is shown. (2) On sign-in, enter '{{user}}' with password 'wrong-pass' and verify the message 'We couldn't verify that username and password.' is shown. (3) Enter '{{user}}' and '{{pass}}' and, at the one-time code step, enter '000000'. Verify you are not signed in. (4) Enter the correct code '{{otp}}' and verify the dashboard loads." \
+  --url "https://my-testing-repo-main.vercel.app/crestline-bank?reset=true" \
   --variables '{"user":{"value":"priya.nair"},"pass":{"value":"Bank2026!","secret":true},"otp":{"value":"483921","secret":true}}'
 ```
 

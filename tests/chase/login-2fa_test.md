@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/chase-clone-app?reset=true
+url: https://my-testing-repo-main.vercel.app/crestline-bank?reset=true
 max_steps: 45
 tags: [chase, banking, auth]
 ---

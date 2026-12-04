@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/ba-clone-app/travel/olcilandingpageauthreq/public/en_in?reset=true
+url: https://my-testing-repo-main.vercel.app/skylark-airways/check-in?reset=true
 max_steps: 25
 tags: [british-airways, airline, check-in, negative]
 ---

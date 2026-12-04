@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/stripe-clone-app/portal?reset=true
+url: https://my-testing-repo-main.vercel.app/chargewell/portal?reset=true
 max_steps: 45
 tags: [stripe, payments, billing]
 ---

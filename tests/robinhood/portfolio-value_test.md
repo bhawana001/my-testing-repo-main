@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/robinhood-clone-app/portfolio?reset=true
+url: https://my-testing-repo-main.vercel.app/tickr/portfolio?reset=true
 max_steps: 40
 tags: [robinhood, fintech, portfolio]
 ---

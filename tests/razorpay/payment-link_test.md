@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/razorpay-clone-app/link?reset=true
+url: https://my-testing-repo-main.vercel.app/gatewise/link?reset=true
 max_steps: 40
 tags: [razorpay, payments, links]
 ---

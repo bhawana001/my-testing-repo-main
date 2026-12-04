@@ -220,7 +220,7 @@ export function PaymentForm({ amount, currency = "USD", savedCards = [], onSucce
         <div className="ee-stack" role="radiogroup" aria-label="Payment method">
           {methods.map((m) => (
             <RadioCard key={m} name="pm" value={m} checked={method === m} onChange={setMethod}
-              title={{ card: "Credit / debit card", cod: "Cash on delivery", upi: "UPI", wallet: "Wallet balance", netbanking: "Net banking", paypal: "PayPally", klarna: "Pay in 4" }[m] || m}
+              title={{ card: "Credit / debit card", cod: "Cash on delivery", upi: "UPI", wallet: "Wallet balance", netbanking: "Net banking", paypal: "PayCo", klarna: "Pay in 4" }[m] || m}
               desc={{ card: "Visa, Mastercard, Amex", cod: "Pay in cash when your order arrives", upi: "Pay with any UPI app", wallet: "Use your stored balance" }[m]} />
           ))}
         </div>
@@ -238,6 +238,7 @@ export function PaymentForm({ amount, currency = "USD", savedCards = [], onSucce
           {useSaved === null && (
             <div className="ee-grid ee-grid--2" style={{ gap: 10 }}>
               <div style={{ gridColumn: "1 / -1" }}>
+                <p data-testid="demo-form-note" style={{ fontSize: 12, color: "#6b7280", margin: "6px 0" }}>Demo only. This is a test sandbox: do not enter real login, card or bank details.</p>
                 <Field label="Card number" htmlFor="card-number">
                   <Input id="card-number" inputMode="numeric" autoComplete="cc-number" placeholder="1234 5678 9012 3456" value={card.number} onChange={(e) => setCard({ ...card, number: e.target.value })} />
                 </Field>

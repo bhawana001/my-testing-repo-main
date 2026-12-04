@@ -177,7 +177,7 @@ export default function HealthHome() {
                   <button>Send SMS</button>
                 </div>
                 <div className="h-stores">
-                  <span className="h-store">▶ Google Play</span>
+                  <span className="h-store">▶ Android app</span>
                   <span className="h-store"> App Store</span>
                 </div>
               </div>

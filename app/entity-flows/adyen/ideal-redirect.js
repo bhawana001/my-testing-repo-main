@@ -14,7 +14,7 @@ export default function Flow({ flow }) {
       <main className="ee-main ee-main--narrow">
         <Card data-testid="issuer-page">
           <div className="ee-row ee-row--between"><span className="ee-strong">🏦 {s.bank}</span><Badge>Issuer simulation</Badge></div>
-          <div className="ee-small ee-muted ee-mono" style={{ margin: "6px 0 14px" }}>ideal-test.adyenly.com/issuer?txid=IDL-7731</div>
+          <div className="ee-small ee-muted ee-mono" style={{ margin: "6px 0 14px" }}>ideal-test.payflux.com/issuer?txid=IDL-7731</div>
           <KV k="Pay to" v="Nordic Home" /><KV k="Amount" v={money(AMOUNT, "EUR")} />
           <div className="ee-row" style={{ marginTop: 14 }}>
             <Btn onClick={() => set({ ...s, stage: "return", result: s.bank.includes("Cancelled") ? "Cancelled" : "Authorised" })} data-testid="issuer-confirm">Confirm payment</Btn>
