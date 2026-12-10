@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/spotify-clone-app/family?reset=true
+url: https://my-testing-repo-main.vercel.app/music-demo/family?reset=true
 max_steps: 40
 tags: [spotify, media, subscription]
 ---

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/youtube-clone-app/memberships?reset=true
+url: https://my-testing-repo-main.vercel.app/video-demo/memberships?reset=true
 max_steps: 40
 tags: [youtube, media, subscription]
 ---

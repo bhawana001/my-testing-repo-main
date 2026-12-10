@@ -1,11 +1,11 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/policybazaar-clone-app/callback?reset=true
+url: https://my-testing-repo-main.vercel.app/plan-compare/callback?reset=true
 max_steps: 40
 tags: [policybazaar, insurance, lead]
 ---
 
-# Policybaazar 27.2: Lead form to callback
+# PlanCompare 27.2: Lead form to callback
 
 Catalog objective: submit interest and verify the callback is scheduled.
 Key assertion: a confirmation appears with an advisor callback promise.

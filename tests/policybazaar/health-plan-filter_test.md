@@ -1,11 +1,11 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/policybazaar-clone-app/health?reset=true
+url: https://my-testing-repo-main.vercel.app/plan-compare/health?reset=true
 max_steps: 40
 tags: [policybazaar, insurance, filters]
 ---
 
-# Policybaazar 27.3: Health plan filter
+# PlanCompare 27.3: Health plan filter
 
 Catalog objective: filter health plans by room rent limit and premium.
 Key assertion: the results respect both filters.

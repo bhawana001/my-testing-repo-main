@@ -75,6 +75,7 @@ export function LoginForm({ auth, setAuth, mode = "password+otp", onSuccess, tit
           We sent a 6-digit code to your phone ending in <b>0123</b>. Enter it below.
         </p>
         <form onSubmit={submitOtp} className="ee-stack">
+          <p data-testid="demo-form-note" style={{ fontSize: 12, color: "#6b7280", margin: "6px 0" }}>Demo only. This is a test sandbox: do not enter real login, card or bank details.</p>
           <Field label="Verification code" htmlFor={`${testIdPrefix}-otp-input`} error={err}>
             <Input id={`${testIdPrefix}-otp-input`} inputMode="numeric" autoComplete="one-time-code" placeholder="6-digit code" value={otp} onChange={(e) => setOtp(e.target.value)} invalid={!!err} />
           </Field>
@@ -91,6 +92,7 @@ export function LoginForm({ auth, setAuth, mode = "password+otp", onSuccess, tit
       {subtitle && <p className="ee-small ee-muted" style={{ marginBottom: 14 }}>{subtitle}</p>}
       {auth.locked && <Alert tone="err" data-testid={`${testIdPrefix}-locked`}>Account locked after 3 failed attempts.</Alert>}
       <form onSubmit={submitCreds} className="ee-stack" style={{ marginTop: 10 }}>
+        <p data-testid="demo-form-note" style={{ fontSize: 12, color: "#6b7280", margin: "6px 0" }}>Demo only. This is a test sandbox: do not enter real login, card or bank details.</p>
         <Field label={idLabel || (usesCustomerId ? "Customer ID" : "Email")} htmlFor={`${testIdPrefix}-id`}>
           <Input id={`${testIdPrefix}-id`} type={usesCustomerId ? "text" : "email"} autoComplete={usesCustomerId ? "username" : "email"} value={id} onChange={(e) => setId(e.target.value)} placeholder={usesCustomerId ? "e.g. DEMO12345" : "you@example.com"} disabled={auth.locked} />
         </Field>

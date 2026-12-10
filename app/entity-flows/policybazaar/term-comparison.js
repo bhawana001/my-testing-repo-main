@@ -6,7 +6,7 @@ import { Wizard, SEED_WIZARD } from "@/app/components/engines/Wizard";
 import { Card, Table, Badge, Btn } from "@/app/components/eval/ui";
 import { money } from "@/lib/seed";
 
-const INSURERS = [{ name: "Max Lifeline", base: 9.2, csr: "99.5%" }, { name: "HDFB Life", base: 9.8, csr: "99.4%" }, { name: "Tata AIAish", base: 8.9, csr: "99.1%" }, { name: "ICICI Prudent", base: 10.1, csr: "98.6%" }];
+const INSURERS = [{ name: "Max Lifeline", base: 9.2, csr: "99.5%" }, { name: "Lotus Life", base: 9.8, csr: "99.4%" }, { name: "Tata AIAish", base: 8.9, csr: "99.1%" }, { name: "ICICI Prudent", base: 10.1, csr: "98.6%" }];
 // Annual premium per ₹1L cover, adjusted by age, smoker, tenure. Deterministic.
 export function termPremium(ins, v) {
   const cover = Number(v.cover); const age = 2026 - Number(v.dob.slice(0, 4));

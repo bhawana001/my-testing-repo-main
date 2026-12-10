@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/youtube-clone-app/upload?reset=true
+url: https://my-testing-repo-main.vercel.app/video-demo/upload?reset=true
 max_steps: 45
 tags: [youtube, media, publishing]
 ---

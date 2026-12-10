@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/amex-clone-app/disputes?reset=true
+url: https://my-testing-repo-main.vercel.app/larkspur/disputes?reset=true
 max_steps: 45
 tags: [american-express, banking, disputes]
 ---

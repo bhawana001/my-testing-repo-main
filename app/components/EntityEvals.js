@@ -73,7 +73,7 @@ export default function EntityEvals() {
                 <div className="ee-home__ent-meta">
                   <Link href={app.app} className="ee-home__ent-name">{app.brand}</Link>
                   <span className="ee-home__ent-sub">
-                    #{e.no} · clone of {e.name} · {app.app}
+                    #{e.no} · {e.industry} · {app.app}
                   </span>
                 </div>
                 <button type="button" className="ee-home__toggle" onClick={() => setOpen((s) => ({ ...s, [e.slug]: !s[e.slug] }))} aria-expanded={isOpen ? "true" : "false"}>

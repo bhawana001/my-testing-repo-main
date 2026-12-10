@@ -16,7 +16,7 @@ export default function Flow({ flow }) {
         <Card title="Inbox · demo@evals.dev" data-testid="inbox">
           <div className="ee-stack">
             <button type="button" className="ee-card ee-card--flat ee-card--tight" style={{ textAlign: "left", cursor: "pointer" }} onClick={() => set({ ...s, view: "invoice" })} data-testid="inbox-invoice">
-              <div className="ee-row ee-row--between"><span className="ee-strong">{INV.from} via Squarely</span><Badge tone={s.paid ? "ok" : "warn"} data-testid="inbox-status">{status}</Badge></div>
+              <div className="ee-row ee-row--between"><span className="ee-strong">{INV.from} via Tillpoint</span><Badge tone={s.paid ? "ok" : "warn"} data-testid="inbox-status">{status}</Badge></div>
               <div className="ee-small">Invoice {INV.number} for {money(INV.amount)} · due {INV.due}</div>
               <div className="ee-small ee-muted">Hi Demo, your invoice is ready. Click to view and pay online.</div>
             </button>

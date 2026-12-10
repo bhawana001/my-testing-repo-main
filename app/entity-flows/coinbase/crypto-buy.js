@@ -19,7 +19,7 @@ export default function Flow({ flow }) {
           {s.stage === "amount" && (<div className="ee-stack">
             <Segment options={["Buy", "Sell", "Convert"]} value="Buy" onChange={() => {}} />
             <Field label="Amount (USD)" htmlFor="cb-amt" help={`1 BTC = ${money(BTC.price)}`}><Input id="cb-amt" inputMode="decimal" value={s.amount} onChange={(e) => set({ ...s, amount: e.target.value })} style={{ fontSize: 24 }} /></Field>
-            <KV k="Coinbayse fee" v={money(q.fee)} testId="cb-fee" /><KV k="You'll get" v={`${q.btc.toFixed(8)} BTC`} total testId="cb-get" />
+            <KV k="Ledgerly fee" v={money(q.fee)} testId="cb-fee" /><KV k="You'll get" v={`${q.btc.toFixed(8)} BTC`} total testId="cb-get" />
             <Btn block disabled={!(Number(s.amount) >= 2)} onClick={() => set({ ...s, stage: "pay" })} data-testid="cb-preview">Preview buy</Btn>
           </div>)}
           {s.stage === "pay" && (<div className="ee-stack">

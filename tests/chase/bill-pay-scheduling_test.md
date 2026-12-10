@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/chase-clone-app?reset=true
+url: https://my-testing-repo-main.vercel.app/crestline-bank?reset=true
 max_steps: 50
 tags: [chase, banking, payments]
 ---
@@ -14,7 +14,7 @@ Key assertion: the payment is listed as scheduled with its date.
 Type "priya.nair" into "Username", "Bank2026!" into "Password", click "Sign in", type "483921" into "One-time code", and click "Verify and sign in".
 
 ## Set the payment up
-Go to https://my-testing-repo-main.vercel.app/chase-clone-app/billpay, select "Lone Star Power" in "Payee", select the Total Checking account in "Pay from", and type "136.42" into "Amount".
+Go to https://my-testing-repo-main.vercel.app/crestline-bank/billpay, select "Lone Star Power" in "Payee", select the Total Checking account in "Pay from", and type "136.42" into "Amount".
 
 ## Choose a future date
 Set "Send on" to "2026-09-30" and verify the hint says future dates are scheduled rather than sent today.

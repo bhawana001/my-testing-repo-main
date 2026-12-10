@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/zerodha-clone-app/orders?reset=true
+url: https://my-testing-repo-main.vercel.app/tradeline/orders?reset=true
 max_steps: 45
 tags: [zerodha, fintech, trading]
 ---

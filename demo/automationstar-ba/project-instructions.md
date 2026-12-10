@@ -4,9 +4,9 @@ Applies to every test in this project.
 
 ## Where to test
 
-- Test only the Skylark Airways demo at https://my-testing-repo-main.vercel.app/ba-clone-app. Never open britishairways.com.
+- Test only the Skylark Airways demo at https://my-testing-repo-main.vercel.app/skylark-airways. Never open britishairways.com.
 - Always add `?reset=true` to the first URL of a test, so the test starts from the original data.
-- Online check-in starts at /ba-clone-app/travel/olcilandingpageauthreq/public/en_in.
+- Online check-in starts at /skylark-airways/check-in.
 
 ## Test data
 

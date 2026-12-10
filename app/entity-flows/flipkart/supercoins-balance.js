@@ -21,7 +21,7 @@ export default function Flow({ flow }) {
           <div className="ee-small">🪙 SuperCoin balance</div>
           {state === "loading" && <Skeleton h={36} w="40%" style={{ marginTop: 6 }} />}
           {state === "ready" && <div className="ee-price" style={{ fontSize: 40, color: "#ffe11b" }} data-testid="coin-balance" data-state="ready">{bal.toLocaleString("en-IN")}</div>}
-          {state === "error" && <div data-testid="coin-error" data-state="error"><Alert tone="err">We couldn't load your SuperCoins right now.</Alert><Btn size="sm" variant="secondary" style={{ marginTop: 8 }} onClick={() => setAttempt(attempt + 1)} data-testid="coin-retry">Retry</Btn></div>}
+          {state === "error" && <div data-testid="coin-error" data-state="error"><Alert tone="err">We couldn't load your Reward Coins right now.</Alert><Btn size="sm" variant="secondary" style={{ marginTop: 8 }} onClick={() => setAttempt(attempt + 1)} data-testid="coin-retry">Retry</Btn></div>}
           <div className="ee-tiny" style={{ opacity: 0.85, marginTop: 4 }}>1 SuperCoin = ₹1 on eligible purchases</div>
         </Card>
         {state === "ready" && <Card title="Coin history" style={{ marginTop: 14 }} data-testid="coin-history"><Table cols={[{ key: "d", label: "Date" }, { key: "t", label: "Details" }, { key: "c", label: "Coins", align: "right", render: (r) => <Badge tone={r.c > 0 ? "ok" : "err"}>{r.c > 0 ? "+" : ""}{r.c}</Badge> }]} rows={LEDGER} rowKey={(r) => r.id} /></Card>}

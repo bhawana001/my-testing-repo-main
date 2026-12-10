@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/klarna-clone-app/checkout?reset=true
+url: https://my-testing-repo-main.vercel.app/splitly/checkout?reset=true
 max_steps: 45
 tags: [klarna, payments, bnpl]
 ---

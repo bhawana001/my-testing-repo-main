@@ -9,7 +9,7 @@ const PLANS = [
   { name: "Fiber 100", speed: "100 Mbps", price: 799, perks: "Unlimited calls + 1 OTT app" },
   { name: "Fiber 200", speed: "200 Mbps", price: 1199, perks: "Unlimited calls + 6 OTT apps" },
   { name: "Fiber 300", speed: "300 Mbps", price: 1499, perks: "Unlimited calls + 12 OTT apps" },
-  { name: "Postpaid 449", speed: "Unlimited data", price: 449, perks: "Unlimited 5G + Disney+ Hotstar" },
+  { name: "Postpaid 449", speed: "Unlimited data", price: 449, perks: "Unlimited 5G + streaming add-on" },
 ];
 
 export default function Plans() {

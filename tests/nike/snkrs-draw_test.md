@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/nike-clone-app/launch?reset=true
+url: https://my-testing-repo-main.vercel.app/sneaker-demo/launch?reset=true
 max_steps: 45
 tags: [nike, launch, draw]
 ---

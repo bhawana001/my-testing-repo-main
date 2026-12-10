@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/coinbase-clone-app/alerts?reset=true
+url: https://my-testing-repo-main.vercel.app/ledgerly/alerts?reset=true
 max_steps: 40
 tags: [coinbase, fintech, alerts]
 ---

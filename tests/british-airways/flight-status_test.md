@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/ba-clone-app/travel/flightstatus/public/en_in?reset=true
+url: https://my-testing-repo-main.vercel.app/skylark-airways/flight-status?reset=true
 max_steps: 25
 tags: [british-airways, airline, flight-status]
 ---

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/venmo-clone-app/cashout?reset=true
+url: https://my-testing-repo-main.vercel.app/buddypay/cashout?reset=true
 max_steps: 40
 tags: [venmo, fintech, transfers]
 ---

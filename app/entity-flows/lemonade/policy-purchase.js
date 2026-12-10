@@ -8,7 +8,7 @@ import { money } from "@/lib/seed";
 
 const QUOTE = { id: "Q-RENT-2201", monthly: 15, property: 20000, liability: 100000, deductible: 500, start: "September 15, 2026" };
 export function buildPolicyPdf(policyNo) {
-  const text = `Lemonaid Renters Policy ${policyNo} - Personal property $20,000 - Liability $100,000 - Deductible $500 - Effective September 15, 2026`;
+  const text = `Citrus Cover Renters Policy ${policyNo} - Personal property $20,000 - Liability $100,000 - Deductible $500 - Effective September 15, 2026`;
   const content = `BT /F1 12 Tf 40 760 Td (${text}) Tj ET`;
   const objs = ["<< /Type /Catalog /Pages 2 0 R >>", "<< /Type /Pages /Kids [3 0 R] /Count 1 >>", "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>", `<< /Length ${content.length} >>\nstream\n${content}\nendstream`, "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>"];
   let pdf = "%PDF-1.4\n"; const offs = [];
@@ -22,7 +22,7 @@ export default function Flow({ flow }) {
   const [s, set] = useFlowState(storageKey(flow.entitySlug, flow.slug), seed);
   function download() {
     const blob = new Blob([buildPolicyPdf(s.policy.number)], { type: "application/pdf" });
-    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `lemonaid-policy-${s.policy.number}.pdf`; document.body.appendChild(a); a.click(); a.remove();
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `citruscover-policy-${s.policy.number}.pdf`; document.body.appendChild(a); a.click(); a.remove();
     set({ ...s, downloaded: { name: a.download, bytes: blob.size } });
   }
   return (

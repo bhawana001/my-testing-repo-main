@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/phonepe-clone-app/autopay?reset=true
+url: https://my-testing-repo-main.vercel.app/tapay/autopay?reset=true
 max_steps: 45
 tags: [phonepe, fintech, mandates]
 ---

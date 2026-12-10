@@ -45,7 +45,7 @@ L.push("| # | Entity | Skin | Industry | Flows | Landing |");
 L.push("|---|---|---|---|---|---|");
 for (const e of ENTITIES) {
   const n = FLOWS.filter((f) => f.entitySlug === e.slug).length;
-  L.push(`| ${e.no} | ${e.name} | ${e.skin} | ${e.industry} | ${n} | \`/${e.slug}\` |`);
+  L.push(`| ${e.no} | ${e.name} | ${e.skin} | ${e.industry} | ${n} | \`/${e.route}\` |`);
 }
 L.push("");
 L.push("## Pattern engines (app/components/engines)");

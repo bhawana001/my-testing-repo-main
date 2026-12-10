@@ -4,7 +4,7 @@ Scope: every catalog row with Owner = Bhawana (rows 2-210) = **50 entities, 209 
 
 ## Route namespace (confirmed free)
 
-- Flow pages: `/{entity-slug}/{flow-slug}` (e.g. `/amazon/add-to-cart-variant`, `/stripe/3ds-challenge`, `/netflix/profile-pin`).
+- Flow pages: `/{entity-slug}/{flow-slug}` (e.g. `/amazon/add-to-cart-variant`, `/chargewell-flows/3ds-challenge`, `/netflix/profile-pin`).
 - Entity landing pages: `/{entity-slug}` listing that entity's flows.
 - Implemented as `app/[entity]/[flow]/page.js` with `dynamicParams=false`, so only registry slugs resolve; every existing route (`/bank-clone-app/*`, `/shop-clone-app/*`, `/cart`, `/checkout`, `/login`, `/interactive-website`, `/api/*`) is a static file route and keeps precedence. No existing file was modified except `app/page.js` (new section appended below the clones grid).
 - Every flow honours `?reset=true` and `?chaos=true` and shows a Reset button in the eval strip.
@@ -22,25 +22,25 @@ Scope: every catalog row with Owner = Bhawana (rows 2-210) = **50 entities, 209 
 | 6 | eBay | eBidz | E-commerce | 4 | `/ebay` |
 | 7 | Instacart | Instakart | E-commerce | 4 | `/instacart` |
 | 8 | Nike | Nyke | E-commerce | 4 | `/nike` |
-| 9 | Stripe | Stripely | Payments infra | 5 | `/stripe` |
-| 10 | PayPal | PayPally | Payments infra | 5 | `/paypal` |
-| 11 | Razorpay | Razorpaid | Payments infra | 4 | `/razorpay` |
-| 12 | Square | Squarely | Payments infra | 4 | `/square` |
-| 13 | Adyen | Adyenly | Payments infra | 4 | `/adyen` |
-| 14 | Klarna | Splitly | Payments infra | 4 | `/klarna` |
-| 15 | Wise | Wyse | Payments infra | 4 | `/wise` |
-| 16 | Robinhood | Robinhoot | Consumer fintech | 5 | `/robinhood` |
-| 17 | Zerodha | Zerodhi | Consumer fintech | 4 | `/zerodha` |
-| 18 | Coinbase | Coinbayse | Consumer fintech | 4 | `/coinbase` |
-| 19 | Revolut | Revolute | Consumer fintech | 4 | `/revolut` |
-| 20 | Paytm | Paytum | Consumer fintech | 5 | `/paytm` |
-| 21 | PhonePe | PhonePay | Consumer fintech | 4 | `/phonepe` |
-| 22 | Venmo | Buddypay | Consumer fintech | 4 | `/venmo` |
-| 23 | Chase | Crestline Bank | Banking | 5 | `/chase` |
-| 24 | HDFC Bank | HDFB Bank | Banking | 4 | `/hdfc-bank` |
-| 25 | American Express | Amerix | Banking | 4 | `/american-express` |
-| 26 | Lemonade | Lemonaid | Insurance | 4 | `/lemonade` |
-| 27 | Policybazaar | PolicyMart | Insurance | 4 | `/policybazaar` |
+| 9 | Stripe | Chargewell | Payments infra | 5 | `/chargewell-flows` |
+| 10 | PayPal | PayCo | Payments infra | 5 | `/payco-flows` |
+| 11 | Razorpay | Gatewise | Payments infra | 4 | `/gatewise-flows` |
+| 12 | Square | Tillpoint | Payments infra | 4 | `/tillpoint-flows` |
+| 13 | Adyen | Payflux | Payments infra | 4 | `/payflux-flows` |
+| 14 | Klarna | Splitly | Payments infra | 4 | `/splitly-flows` |
+| 15 | Wise | Borderless | Payments infra | 4 | `/borderless-flows` |
+| 16 | Robinhood | Tickr | Consumer fintech | 5 | `/tickr-flows` |
+| 17 | Zerodha | Tradeline | Consumer fintech | 4 | `/tradeline-flows` |
+| 18 | Coinbase | Ledgerly | Consumer fintech | 4 | `/ledgerly-flows` |
+| 19 | Revolut | Orbitly | Consumer fintech | 4 | `/orbitly-flows` |
+| 20 | Paytm | Rechargo | Consumer fintech | 5 | `/rechargo-flows` |
+| 21 | PhonePe | Tapay | Consumer fintech | 4 | `/tapay-flows` |
+| 22 | Venmo | Buddypay | Consumer fintech | 4 | `/buddypay-flows` |
+| 23 | Chase | Crestline Bank | Banking | 5 | `/crestline-bank-flows` |
+| 24 | HDFC Bank | Lotus Bank | Banking | 4 | `/lotus-bank-flows` |
+| 25 | American Express | Larkspur | Banking | 4 | `/larkspur-flows` |
+| 26 | Lemonade | Citrus Cover | Insurance | 4 | `/citrus-cover-flows` |
+| 27 | Policybazaar | PlanCompare | Insurance | 4 | `/plan-compare-flows` |
 | 28 | Salesforce | Salesforze | CRM | 5 | `/salesforce` |
 | 29 | HubSpot | HubSpotty | CRM | 4 | `/hubspot` |
 | 30 | Zendesk | Zendeskly | Support SaaS | 5 | `/zendesk` |
@@ -106,8 +106,8 @@ The 8 pattern engines (checkout, auth, form wizard, CRUD table/board, tracker ti
 |---|---|---|---|---|
 | 1.2 | Amazonia | Add to cart with variant | Checkout engine | `/amazon/add-to-cart-variant` |
 | 1.4 | Amazonia | Order tracking | Tracker timeline | `/amazon/order-tracking` |
-| 23.1 | Crestline Bank | Login with 2FA | Auth engine | `/chase/login-2fa` |
-| 26.1 | Lemonaid | Instant quote flow | Form wizard | `/lemonade/instant-quote` |
+| 23.1 | Crestline Bank | Login with 2FA | Auth engine | `/crestline-bank-flows/login-2fa` |
+| 26.1 | Citrus Cover | Instant quote flow | Form wizard | `/citrus-cover-flows/instant-quote` |
 | 35.1 | Slacky | Message send with thread | Feed / messaging | `/slack/thread-reply` |
 | 39.1 | Airtably | Grid record CRUD | CRUD table / board | `/airtable/grid-crud` |
 | 46.1 | Calendlee | Event booking as invitee | Booking calendar | `/calendly/invitee-booking` |
@@ -143,23 +143,23 @@ Checkout engine batch B: payment widgets (hosted checkout, 3DS, declines, UPI, E
 
 | UC | Skin | Use case | Engine | Route |
 |---|---|---|---|---|
-| 9.1 | Stripely | Hosted Checkout session | Checkout engine | `/stripe/hosted-checkout` |
-| 9.2 | Stripely | 3DS challenge | Checkout engine | `/stripe/3ds-challenge` |
-| 9.3 | Stripely | Declined card recovery | Checkout engine | `/stripe/declined-card-recovery` |
-| 10.1 | PayPally | Express checkout button | Checkout engine | `/paypal/express-checkout` |
-| 10.2 | PayPally | Guest card payment | Checkout engine | `/paypal/guest-card-payment` |
-| 11.1 | Razorpaid | Standard checkout modal | Checkout engine | `/razorpay/checkout-modal` |
-| 11.2 | Razorpaid | UPI intent flow | Checkout engine | `/razorpay/upi-intent` |
-| 11.3 | Razorpaid | EMI option display | Checkout engine | `/razorpay/emi-options` |
-| 11.4 | Razorpaid | Payment link flow | Checkout engine | `/razorpay/payment-link` |
-| 12.1 | Squarely | Online checkout link | Checkout engine | `/square/checkout-link` |
-| 12.2 | Squarely | Invoice pay flow | Checkout engine | `/square/invoice-pay` |
-| 12.3 | Squarely | Tip and receipt screen | Checkout engine | `/square/tip-and-receipt` |
-| 13.1 | Adyenly | Drop-in payment | Checkout engine | `/adyen/drop-in-payment` |
-| 13.2 | Adyenly | Local method iDEAL | Checkout engine | `/adyen/ideal-redirect` |
-| 13.3 | Adyenly | Stored card reuse | Checkout engine | `/adyen/stored-card-reuse` |
-| 14.1 | Splitly | Pay in 4 selection | Checkout engine | `/klarna/pay-in-4` |
-| 14.2 | Splitly | Credit decision decline path | Checkout engine | `/klarna/credit-decline-fallback` |
+| 9.1 | Chargewell | Hosted Checkout session | Checkout engine | `/chargewell-flows/hosted-checkout` |
+| 9.2 | Chargewell | 3DS challenge | Checkout engine | `/chargewell-flows/3ds-challenge` |
+| 9.3 | Chargewell | Declined card recovery | Checkout engine | `/chargewell-flows/declined-card-recovery` |
+| 10.1 | PayCo | Express checkout button | Checkout engine | `/payco-flows/express-checkout` |
+| 10.2 | PayCo | Guest card payment | Checkout engine | `/payco-flows/guest-card-payment` |
+| 11.1 | Gatewise | Standard checkout modal | Checkout engine | `/gatewise-flows/checkout-modal` |
+| 11.2 | Gatewise | UPI intent flow | Checkout engine | `/gatewise-flows/upi-intent` |
+| 11.3 | Gatewise | EMI option display | Checkout engine | `/gatewise-flows/emi-options` |
+| 11.4 | Gatewise | Payment link flow | Checkout engine | `/gatewise-flows/payment-link` |
+| 12.1 | Tillpoint | Online checkout link | Checkout engine | `/tillpoint-flows/checkout-link` |
+| 12.2 | Tillpoint | Invoice pay flow | Checkout engine | `/tillpoint-flows/invoice-pay` |
+| 12.3 | Tillpoint | Tip and receipt screen | Checkout engine | `/tillpoint-flows/tip-and-receipt` |
+| 13.1 | Payflux | Drop-in payment | Checkout engine | `/payflux-flows/drop-in-payment` |
+| 13.2 | Payflux | Local method iDEAL | Checkout engine | `/payflux-flows/ideal-redirect` |
+| 13.3 | Payflux | Stored card reuse | Checkout engine | `/payflux-flows/stored-card-reuse` |
+| 14.1 | Splitly | Pay in 4 selection | Checkout engine | `/splitly-flows/pay-in-4` |
+| 14.2 | Splitly | Credit decision decline path | Checkout engine | `/splitly-flows/credit-decline-fallback` |
 
 ### Day 5 · 2026-09-15 · 17 flows
 
@@ -167,23 +167,23 @@ Auth + transfer wizards: bank portals (2FA/OTP login, transfers, scheduling, dis
 
 | UC | Skin | Use case | Engine | Route |
 |---|---|---|---|---|
-| 15.1 | Wyse | International transfer quote | Form wizard | `/wise/transfer-quote` |
-| 15.2 | Wyse | Recipient add and verify | Form wizard | `/wise/add-recipient` |
-| 15.3 | Wyse | Transfer status tracking | Tracker timeline | `/wise/transfer-tracking` |
-| 15.4 | Wyse | Multi-currency balance conversion | Custom | `/wise/balance-conversion` |
-| 19.1 | Revolute | Card freeze unfreeze | Custom | `/revolut/card-freeze` |
-| 23.2 | Crestline Bank | Zelle transfer | Form wizard | `/chase/zelle-transfer` |
-| 23.3 | Crestline Bank | Bill pay scheduling | Form wizard | `/chase/bill-pay-scheduling` |
-| 23.4 | Crestline Bank | Statement download | Custom | `/chase/statement-download` |
-| 23.5 | Crestline Bank | Credit card dispute | Form wizard | `/chase/card-dispute` |
-| 24.1 | HDFB Bank | NetBanking login | Auth engine | `/hdfc-bank/netbanking-login` |
-| 24.2 | HDFB Bank | IMPS transfer | Form wizard | `/hdfc-bank/imps-transfer` |
-| 24.3 | HDFB Bank | FD creation | Form wizard | `/hdfc-bank/fd-creation` |
-| 24.4 | HDFB Bank | Credit card statement view | CRUD table / board | `/hdfc-bank/card-statement` |
-| 25.1 | Amerix | Membership rewards redemption | Form wizard | `/american-express/rewards-redemption` |
-| 25.2 | Amerix | Card payment scheduling | Form wizard | `/american-express/payment-scheduling` |
-| 25.3 | Amerix | Dispute a charge | Form wizard | `/american-express/dispute-charge` |
-| 25.4 | Amerix | Offers enrollment | CRUD table / board | `/american-express/offers-enrollment` |
+| 15.1 | Borderless | International transfer quote | Form wizard | `/borderless-flows/transfer-quote` |
+| 15.2 | Borderless | Recipient add and verify | Form wizard | `/borderless-flows/add-recipient` |
+| 15.3 | Borderless | Transfer status tracking | Tracker timeline | `/borderless-flows/transfer-tracking` |
+| 15.4 | Borderless | Multi-currency balance conversion | Custom | `/borderless-flows/balance-conversion` |
+| 19.1 | Orbitly | Card freeze unfreeze | Custom | `/orbitly-flows/card-freeze` |
+| 23.2 | Crestline Bank | Zelle transfer | Form wizard | `/crestline-bank-flows/zelle-transfer` |
+| 23.3 | Crestline Bank | Bill pay scheduling | Form wizard | `/crestline-bank-flows/bill-pay-scheduling` |
+| 23.4 | Crestline Bank | Statement download | Custom | `/crestline-bank-flows/statement-download` |
+| 23.5 | Crestline Bank | Credit card dispute | Form wizard | `/crestline-bank-flows/card-dispute` |
+| 24.1 | Lotus Bank | NetBanking login | Auth engine | `/lotus-bank-flows/netbanking-login` |
+| 24.2 | Lotus Bank | IMPS transfer | Form wizard | `/lotus-bank-flows/imps-transfer` |
+| 24.3 | Lotus Bank | FD creation | Form wizard | `/lotus-bank-flows/fd-creation` |
+| 24.4 | Lotus Bank | Credit card statement view | CRUD table / board | `/lotus-bank-flows/card-statement` |
+| 25.1 | Larkspur | Membership rewards redemption | Form wizard | `/larkspur-flows/rewards-redemption` |
+| 25.2 | Larkspur | Card payment scheduling | Form wizard | `/larkspur-flows/payment-scheduling` |
+| 25.3 | Larkspur | Dispute a charge | Form wizard | `/larkspur-flows/dispute-charge` |
+| 25.4 | Larkspur | Offers enrollment | CRUD table / board | `/larkspur-flows/offers-enrollment` |
 
 ### Day 6 · 2026-09-16 · 17 flows
 
@@ -191,23 +191,23 @@ Wallet + P2P skins (mobile web equivalents): UPI, recharge, bills, feeds, split 
 
 | UC | Skin | Use case | Engine | Route |
 |---|---|---|---|---|
-| 14.3 | Splitly | Order in Klarna app | Tracker timeline | `/klarna/payment-schedule` |
-| 19.2 | Revolute | Currency exchange | Custom | `/revolut/currency-exchange` |
-| 19.3 | Revolute | Payment split bill | Form wizard | `/revolut/split-bill` |
-| 19.4 | Revolute | Savings vault roundup | Custom | `/revolut/savings-vault` |
-| 20.1 | Paytum | UPI money transfer | Form wizard | `/paytm/upi-transfer` |
-| 20.2 | Paytum | Mobile recharge | Checkout engine | `/paytm/mobile-recharge` |
-| 20.3 | Paytum | Bill payment electricity | Checkout engine | `/paytm/electricity-bill` |
-| 20.4 | Paytum | Wallet to bank transfer | Form wizard | `/paytm/wallet-to-bank` |
-| 20.5 | Paytum | Movie ticket booking | Booking calendar | `/paytm/movie-ticket` |
-| 21.1 | PhonePay | UPI QR scan pay | Form wizard | `/phonepe/qr-scan-pay` |
-| 21.2 | PhonePay | Autopay mandate setup | Form wizard | `/phonepe/autopay-mandate` |
-| 21.3 | PhonePay | Transaction history filter | CRUD table / board | `/phonepe/history-filter` |
-| 21.4 | PhonePay | Insurance purchase entry | Form wizard | `/phonepe/bike-insurance-quote` |
-| 22.1 | Buddypay | P2P payment with emoji note | Feed / messaging | `/venmo/pay-with-note` |
-| 22.2 | Buddypay | Request and remind | Feed / messaging | `/venmo/request-and-remind` |
-| 22.3 | Buddypay | Cash out to bank | Form wizard | `/venmo/cash-out` |
-| 22.4 | Buddypay | Card transaction feed | Feed / messaging | `/venmo/card-transaction-feed` |
+| 14.3 | Splitly | Order in Klarna app | Tracker timeline | `/splitly-flows/payment-schedule` |
+| 19.2 | Orbitly | Currency exchange | Custom | `/orbitly-flows/currency-exchange` |
+| 19.3 | Orbitly | Payment split bill | Form wizard | `/orbitly-flows/split-bill` |
+| 19.4 | Orbitly | Savings vault roundup | Custom | `/orbitly-flows/savings-vault` |
+| 20.1 | Rechargo | UPI money transfer | Form wizard | `/rechargo-flows/upi-transfer` |
+| 20.2 | Rechargo | Mobile recharge | Checkout engine | `/rechargo-flows/mobile-recharge` |
+| 20.3 | Rechargo | Bill payment electricity | Checkout engine | `/rechargo-flows/electricity-bill` |
+| 20.4 | Rechargo | Wallet to bank transfer | Form wizard | `/rechargo-flows/wallet-to-bank` |
+| 20.5 | Rechargo | Movie ticket booking | Booking calendar | `/rechargo-flows/movie-ticket` |
+| 21.1 | Tapay | UPI QR scan pay | Form wizard | `/tapay-flows/qr-scan-pay` |
+| 21.2 | Tapay | Autopay mandate setup | Form wizard | `/tapay-flows/autopay-mandate` |
+| 21.3 | Tapay | Transaction history filter | CRUD table / board | `/tapay-flows/history-filter` |
+| 21.4 | Tapay | Insurance purchase entry | Form wizard | `/tapay-flows/bike-insurance-quote` |
+| 22.1 | Buddypay | P2P payment with emoji note | Feed / messaging | `/buddypay-flows/pay-with-note` |
+| 22.2 | Buddypay | Request and remind | Feed / messaging | `/buddypay-flows/request-and-remind` |
+| 22.3 | Buddypay | Cash out to bank | Form wizard | `/buddypay-flows/cash-out` |
+| 22.4 | Buddypay | Card transaction feed | Feed / messaging | `/buddypay-flows/card-transaction-feed` |
 
 ### Day 7 · 2026-09-17 · 17 flows
 
@@ -218,20 +218,20 @@ Trading and crypto: order tickets, portfolios, P&L tables, GTT, recurring buys, 
 | 6.1 | eBidz | Bid placement | Custom | `/ebay/bid-placement` |
 | 8.1 | Nyke | Size guide and selection | Checkout engine | `/nike/size-guide` |
 | 8.2 | Nyke | Member exclusive access | Auth engine | `/nike/member-exclusive` |
-| 14.4 | Splitly | Return adjusts installments | Tracker timeline | `/klarna/return-adjusts-installments` |
-| 16.1 | Robinhoot | Market buy order | Custom | `/robinhood/market-buy` |
-| 16.2 | Robinhoot | Limit order placement | Custom | `/robinhood/limit-order` |
-| 16.3 | Robinhoot | Portfolio value render | CRUD table / board | `/robinhood/portfolio-value` |
-| 16.4 | Robinhoot | Instant deposit flow | Form wizard | `/robinhood/instant-deposit` |
-| 16.5 | Robinhoot | Options chain display | CRUD table / board | `/robinhood/options-chain` |
-| 17.1 | Zerodhi | Kite order placement | Custom | `/zerodha/intraday-order` |
-| 17.2 | Zerodhi | GTT trigger creation | Custom | `/zerodha/gtt-trigger` |
-| 17.3 | Zerodhi | Holdings P and L | CRUD table / board | `/zerodha/holdings-pnl` |
-| 17.4 | Zerodhi | Funds transfer UPI | Form wizard | `/zerodha/funds-upi` |
-| 18.1 | Coinbayse | Crypto buy with card | Checkout engine | `/coinbase/crypto-buy` |
-| 18.2 | Coinbayse | Recurring buy setup | Form wizard | `/coinbase/recurring-buy` |
-| 18.3 | Coinbayse | Send to address flow | Form wizard | `/coinbase/send-to-address` |
-| 18.4 | Coinbayse | Price alert creation | CRUD table / board | `/coinbase/price-alert` |
+| 14.4 | Splitly | Return adjusts installments | Tracker timeline | `/splitly-flows/return-adjusts-installments` |
+| 16.1 | Tickr | Market buy order | Custom | `/tickr-flows/market-buy` |
+| 16.2 | Tickr | Limit order placement | Custom | `/tickr-flows/limit-order` |
+| 16.3 | Tickr | Portfolio value render | CRUD table / board | `/tickr-flows/portfolio-value` |
+| 16.4 | Tickr | Instant deposit flow | Form wizard | `/tickr-flows/instant-deposit` |
+| 16.5 | Tickr | Options chain display | CRUD table / board | `/tickr-flows/options-chain` |
+| 17.1 | Tradeline | Kite order placement | Custom | `/tradeline-flows/intraday-order` |
+| 17.2 | Tradeline | GTT trigger creation | Custom | `/tradeline-flows/gtt-trigger` |
+| 17.3 | Tradeline | Holdings P and L | CRUD table / board | `/tradeline-flows/holdings-pnl` |
+| 17.4 | Tradeline | Funds transfer UPI | Form wizard | `/tradeline-flows/funds-upi` |
+| 18.1 | Ledgerly | Crypto buy with card | Checkout engine | `/ledgerly-flows/crypto-buy` |
+| 18.2 | Ledgerly | Recurring buy setup | Form wizard | `/ledgerly-flows/recurring-buy` |
+| 18.3 | Ledgerly | Send to address flow | Form wizard | `/ledgerly-flows/send-to-address` |
+| 18.4 | Ledgerly | Price alert creation | CRUD table / board | `/ledgerly-flows/price-alert` |
 
 ### Day 8 · 2026-09-18 · 17 flows
 
@@ -240,13 +240,13 @@ Form wizards + CRM: insurance quotes and claims, comparison tables, leads, kanba
 | UC | Skin | Use case | Engine | Route |
 |---|---|---|---|---|
 | 6.3 | eBidz | Best Offer flow | Form wizard | `/ebay/best-offer` |
-| 26.2 | Lemonaid | Policy purchase | Checkout engine | `/lemonade/policy-purchase` |
-| 26.3 | Lemonaid | Claim filing video flow | Form wizard | `/lemonade/claim-filing` |
-| 26.4 | Lemonaid | Coverage adjustment | Form wizard | `/lemonade/coverage-adjustment` |
-| 27.1 | PolicyMart | Term insurance comparison | CRUD table / board | `/policybazaar/term-comparison` |
-| 27.2 | PolicyMart | Lead form to callback | Form wizard | `/policybazaar/lead-callback` |
-| 27.3 | PolicyMart | Health plan filter | CRUD table / board | `/policybazaar/health-plan-filter` |
-| 27.4 | PolicyMart | Premium calculator | Custom | `/policybazaar/premium-calculator` |
+| 26.2 | Citrus Cover | Policy purchase | Checkout engine | `/citrus-cover-flows/policy-purchase` |
+| 26.3 | Citrus Cover | Claim filing video flow | Form wizard | `/citrus-cover-flows/claim-filing` |
+| 26.4 | Citrus Cover | Coverage adjustment | Form wizard | `/citrus-cover-flows/coverage-adjustment` |
+| 27.1 | PlanCompare | Term insurance comparison | CRUD table / board | `/plan-compare-flows/term-comparison` |
+| 27.2 | PlanCompare | Lead form to callback | Form wizard | `/plan-compare-flows/lead-callback` |
+| 27.3 | PlanCompare | Health plan filter | CRUD table / board | `/plan-compare-flows/health-plan-filter` |
+| 27.4 | PlanCompare | Premium calculator | Custom | `/plan-compare-flows/premium-calculator` |
 | 28.1 | Salesforze | Lead creation via LWC form | CRUD table / board | `/salesforce/lead-creation` |
 | 28.2 | Salesforze | Opportunity stage move | CRUD table / board | `/salesforce/opportunity-kanban` |
 | 28.3 | Salesforze | Report run and filter | CRUD table / board | `/salesforce/report-filter` |
@@ -390,13 +390,13 @@ Remaining dashboards/admin flows, full verification pass of all 209 test.md agai
 | 3.4 | Flipmart | SuperCoins balance | Custom | `/flipkart/supercoins-balance` |
 | 5.2 | Etsily | Shop search and favorite | CRUD table / board | `/etsy/shop-search-favorite` |
 | 5.4 | Etsily | Review submission | Feed / messaging | `/etsy/review-submission` |
-| 9.4 | Stripely | Billing portal update | CRUD table / board | `/stripe/billing-portal` |
-| 9.5 | Stripely | Dashboard payment lookup | CRUD table / board | `/stripe/dashboard-payment-lookup` |
-| 10.3 | PayPally | Send money P2P | Form wizard | `/paypal/send-money` |
-| 10.4 | PayPally | Dispute filing | Form wizard | `/paypal/dispute-filing` |
-| 10.5 | PayPally | Currency conversion display | Form wizard | `/paypal/currency-conversion` |
-| 12.4 | Squarely | Refund from dashboard | CRUD table / board | `/square/refund-dashboard` |
-| 13.4 | Adyenly | Payment status webhook parity | Tracker timeline | `/adyen/webhook-status-parity` |
+| 9.4 | Chargewell | Billing portal update | CRUD table / board | `/chargewell-flows/billing-portal` |
+| 9.5 | Chargewell | Dashboard payment lookup | CRUD table / board | `/chargewell-flows/dashboard-payment-lookup` |
+| 10.3 | PayCo | Send money P2P | Form wizard | `/payco-flows/send-money` |
+| 10.4 | PayCo | Dispute filing | Form wizard | `/payco-flows/dispute-filing` |
+| 10.5 | PayCo | Currency conversion display | Form wizard | `/payco-flows/currency-conversion` |
+| 12.4 | Tillpoint | Refund from dashboard | CRUD table / board | `/tillpoint-flows/refund-dashboard` |
+| 13.4 | Payflux | Payment status webhook parity | Tracker timeline | `/payflux-flows/webhook-status-parity` |
 
 ## Industries
 

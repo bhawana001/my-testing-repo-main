@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/chase-clone-app?reset=true
+url: https://my-testing-repo-main.vercel.app/crestline-bank?reset=true
 max_steps: 50
 tags: [chase, banking, documents]
 ---
@@ -14,7 +14,7 @@ Key assertion: the PDF downloads and is non-empty.
 Type "priya.nair" into "Username", "Bank2026!" into "Password", click "Sign in", type "483921" into "One-time code", and click "Verify and sign in".
 
 ## Open the statements page
-Go to https://my-testing-repo-main.vercel.app/chase-clone-app/statements and verify the available statements list includes "August 2026" for "Total Checking".
+Go to https://my-testing-repo-main.vercel.app/crestline-bank/statements and verify the available statements list includes "August 2026" for "Total Checking".
 
 ## Download it
 Click "Download PDF" on the August 2026 Total Checking statement and verify a notice says the statement for August 2026 was downloaded with a byte count.

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/wise-clone-app/balances?reset=true
+url: https://my-testing-repo-main.vercel.app/borderless/balances?reset=true
 max_steps: 40
 tags: [wise, payments, balances]
 ---

@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/stripe-clone-app/checkout?reset=true
+url: https://my-testing-repo-main.vercel.app/chargewell/checkout?reset=true
 max_steps: 40
 tags: [stripe, payments, authentication]
 ---

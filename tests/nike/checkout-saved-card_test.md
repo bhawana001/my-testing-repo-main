@@ -1,6 +1,6 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/nike-clone-app?reset=true
+url: https://my-testing-repo-main.vercel.app/sneaker-demo?reset=true
 max_steps: 50
 tags: [nike, checkout, saved-card]
 ---

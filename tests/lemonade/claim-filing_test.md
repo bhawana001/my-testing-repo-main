@@ -1,11 +1,11 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/lemonade-clone-app/quote?reset=true
+url: https://my-testing-repo-main.vercel.app/citrus-cover/quote?reset=true
 max_steps: 60
 tags: [lemonade, insurance, claims]
 ---
 
-# Limonade 26.3: Claim filing video flow
+# Citrus Cover 26.3: Claim filing video flow
 
 Catalog objective: file a claim describing an incident.
 Key assertion: the claim is submitted with a claim id.
@@ -14,7 +14,7 @@ Key assertion: the claim is submitted with a claim id.
 Type "Priya" into "Your name", click "Next", click "Next", click "See my price", click "Buy this policy", type "4242 4242 4242 4242" into "Card number", click "Activate my policy", and verify the policy shows an "Active" badge.
 
 ## Describe the incident
-Go to https://my-testing-repo-main.vercel.app/lemonade-clone-app/claims, select "Theft" in "Type of claim", leave "Roughly what is it worth" as "850", type "My bike was taken from the building's bike store overnight." into "Tell us in your own words", and click "Next".
+Go to https://my-testing-repo-main.vercel.app/citrus-cover/claims, select "Theft" in "Type of claim", leave "Roughly what is it worth" as "850", type "My bike was taken from the building's bike store overnight." into "Tell us in your own words", and click "Next".
 
 ## Record the statement
 Verify the recorder reads "Ready to record", click "Record statement", and verify it now reads "Statement recorded".

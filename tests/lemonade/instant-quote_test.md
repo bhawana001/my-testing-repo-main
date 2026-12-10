@@ -1,11 +1,11 @@
 ---
 mode: testing
-url: https://my-testing-repo-main.vercel.app/lemonade-clone-app/quote?reset=true
+url: https://my-testing-repo-main.vercel.app/citrus-cover/quote?reset=true
 max_steps: 50
 tags: [lemonade, insurance, quote]
 ---
 
-# Limonade 26.1: Instant quote flow
+# Citrus Cover 26.1: Instant quote flow
 
 Catalog objective: complete a renters insurance quote conversation through to a price.
 Key assertion: a premium is quoted with a coverage summary.

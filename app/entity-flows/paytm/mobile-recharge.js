@@ -26,7 +26,7 @@ export default function Flow({ flow }) {
       </>)}
       {s.stage === "pay" && plan && (<>
         <KV k="Number" v={s.number} /><KV k="Plan" v={plan.desc} /><KV k="Amount" v={money(plan.price, "INR")} total testId="pay-amount" />
-        <div className="ee-small ee-muted">Paying from Paytum Wallet · balance ₹5,000.00</div>
+        <div className="ee-small ee-muted">Paying from Rechargo Wallet · balance ₹5,000.00</div>
         <Btn block onClick={() => set({ ...s, stage: "done", receipt: { id: "RC" + plan.price + "0914", charged: plan.price } })} data-testid="rc-pay">Pay {money(plan.price, "INR")}</Btn>
       </>)}
       {s.stage === "done" && s.receipt && (<div className="ee-stack" data-testid="rc-receipt">

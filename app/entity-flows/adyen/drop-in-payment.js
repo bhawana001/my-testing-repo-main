@@ -6,13 +6,13 @@ import { PaymentLayout, PaymentSuccess } from "@/app/components/engines/PaymentP
 import { Btn, Badge } from "@/app/components/eval/ui";
 
 const AMOUNT = 210.0;
-const METHODS = [{ id: "card", label: "Credit or debit card", icon: "💳" }, { id: "ideal", label: "iDEAL", icon: "🏦" }, { id: "paypally", label: "PayPally", icon: "🅿️" }];
+const METHODS = [{ id: "card", label: "Credit or debit card", icon: "💳" }, { id: "ideal", label: "iDEAL", icon: "🏦" }, { id: "payco", label: "PayCo", icon: "🅿️" }];
 const seed = () => ({ result: null });
 export default function Flow({ flow }) {
   const [s, set] = useFlowState(storageKey(flow.entitySlug, flow.slug), seed);
   const [open, setOpen] = useState("card");
   return (
-    <PaymentLayout merchant="Nordic Home" amount={AMOUNT} currency="EUR" lines={[{ name: "Oak side table", price: 210, qty: 1 }]} note="Adyenly Drop-in. Card 4000 0000 0000 3220 triggers a 3DS2 challenge (code 123456).">
+    <PaymentLayout merchant="Nordic Home" amount={AMOUNT} currency="EUR" lines={[{ name: "Oak side table", price: 210, qty: 1 }]} note="Payflux Drop-in. Card 4000 0000 0000 3220 triggers a 3DS2 challenge (code 123456).">
       {s.result ? (
         <PaymentSuccess title={`Result: ${s.result.resultCode}`} amount={AMOUNT} currency="EUR" id={s.result.pspReference} method={s.result.method} rows={[{ k: "3DS2", v: s.result.threeDS ? "Challenge completed" : "Frictionless", testId: "success-3ds" }]} testIdPrefix="result">
           <Btn variant="secondary" size="sm" style={{ marginTop: 12 }} onClick={() => set(seed())}>Pay again</Btn>
