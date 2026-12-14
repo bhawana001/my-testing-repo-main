@@ -1,0 +1,27 @@
+{
+  "commit_id": "02f498e1-8468-48c3-807d-371033543715",
+  "test_id": "e33163d2-bbdc-44fd-a6da-3a2f5cd2eabf",
+  "testcase_id": "01M9TCTJTYX86YJFC3VP2G0T4J",
+  "project_id": "01M9TCNHKR038MA4AT09N2F7ST",
+  "org_id": "3034585",
+  "session_name": "annual-income-of-85000-shows-gross-income-of-85-000",
+  "tc_id": "TC-1719",
+  "executions": [
+    {
+      "execution_id": "4e3f77b0-ff35-4d55-a50e-c0fd21eee924",
+      "run_kind": "author",
+      "status": "passed",
+      "valid": true,
+      "uploaded": true,
+      "at": "2026-12-14T16:35:30.835Z"
+    },
+    {
+      "execution_id": "81b00d15-2c51-420a-9cfb-83acc24275e4",
+      "run_kind": "replay",
+      "status": "passed",
+      "valid": true,
+      "uploaded": false,
+      "at": "2026-12-14T16:36:01.242Z"
+    }
+  ]
+}

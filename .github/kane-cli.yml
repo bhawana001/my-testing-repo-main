@@ -1,0 +1,27 @@
+version: 1
+access:
+  ask: [OWNER, MEMBER, COLLABORATOR]
+  run: [OWNER, MEMBER, COLLABORATOR]
+# Named policies a request can pick ("go ahead with the bank policy").
+policies:
+  bank: .github/kane/bank-policy.yaml
+# The policy every run is judged against (read from the default branch). Applied only when the
+# installed kane-cli has `testrun run --policy`; otherwise the comment says "policy: not available yet".
+policy: .github/kane/bank-policy.yaml
+# true: a check runs the impacted tests straight after impact. false: kane lists them and asks.
+auto_continue: true
+# false: --no-adaptive-heal, so a PR gate reports what it saw instead of re-authoring.
+heal: false
+# How many tests run at once on the runner (one Chrome each).
+parallel: 2
+impact:
+  # true lets the model judge the word-match candidates (spends credits).
+  judge: true
+# The PR's own build, served from the PR checkout while its tests run; tests get --override-start-url.
+app:
+  # The PR's Next.js app is installed and built first, so give it time to come up.
+  start: npm ci --no-audit --no-fund && npm run build && npm run start -- -p 4321
+  url: http://127.0.0.1:4321
+  # The savings products page: the app is up once it answers.
+  ready_path: /bank-clone-app/open-account
+  timeout_seconds: 480
