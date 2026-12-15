@@ -1,0 +1,33 @@
+{
+  "test_id": "8da8e7ce-7efa-4dad-8d2a-2736d753c725",
+  "project_id": "01M9TCNHKR038MA4AT09N2F7ST",
+  "org_id": "3034585",
+  "session_name": "high-yield-savings-listing-shows-4-34-apy",
+  "commit_id": "17fed356-5e99-4b4b-b878-309f39e1e6b7",
+  "testcase_id": "01M9TCX8GYS44ADT8G6X91RKPT",
+  "tc_id": "TC-1720",
+  "executions": [
+    {
+      "execution_id": "3b4d43bf-df9c-4067-bc1a-827f8c1f0693",
+      "run_kind": "author",
+      "status": "passed",
+      "valid": true,
+      "at": "2026-12-15T10:17:47.509Z"
+    },
+    {
+      "execution_id": "e69e3d9b-6f29-4fc2-8cdc-b1d9f71cdee4",
+      "run_kind": "author",
+      "status": "passed",
+      "at": "2026-12-15T10:18:07.799Z",
+      "uploaded": true
+    },
+    {
+      "execution_id": "c0fdbdac-99f7-49e8-a438-9d75b4e0def4",
+      "run_kind": "replay",
+      "status": "passed",
+      "valid": true,
+      "uploaded": true,
+      "at": "2026-12-15T10:18:38.527Z"
+    }
+  ]
+}
