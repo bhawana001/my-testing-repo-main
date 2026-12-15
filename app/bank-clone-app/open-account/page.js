@@ -17,21 +17,21 @@ const ACCOUNT_TYPES = [
     id: "hysa",
     name: "High-Yield Savings",
     apy: "4.34%",
-    blurb: "No monthly fees, no minimums. Our most popular account.",
+    blurb: "No monthly fees and no minimum balance. Our most popular account.",
     min: 0,
   },
   {
     id: "savings",
     name: "Everyday Savings",
     apy: "3.10%",
-    blurb: "Simple savings with easy transfers and automatic goals.",
+    blurb: "Simple savings with quick transfers and automatic goals.",
     min: 0,
   },
   {
     id: "mma",
     name: "Money Market",
     apy: "4.00%",
-    blurb: "Higher tiers for larger balances, with check-writing access.",
+    blurb: "Better rates for larger balances, with check-writing access.",
     min: 100,
   },
 ];
@@ -157,10 +157,10 @@ export default function OpenAccountPage() {
           <div className="b-container">
             <span className="b-eyebrow">Open an account</span>
             <h1 style={{ fontSize: 36, marginTop: 6, letterSpacing: "-0.02em" }}>
-              Open your savings account
+              Open a savings account in minutes
             </h1>
             <p style={{ color: "var(--b-muted)", maxWidth: 560, marginTop: 8 }}>
-              It takes about 5 minutes. Your money is FDIC-insured up to $250,000
+              It only takes about 5 minutes. Your money is FDIC-insured up to $250,000
               (demo).
             </p>
           </div>
