@@ -1,0 +1,7 @@
+{
+  "start_url": {
+    "value": "http://127.0.0.1:4321",
+    "secret": false,
+    "description": "Base URL of the bank app without a trailing slash. On a PR, kane-cli replaces it with the PR build."
+  }
+}

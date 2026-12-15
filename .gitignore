@@ -25,7 +25,14 @@ tests/variables.ci.json
 **/.testmuai/tests/.testmuai/
 tests/**/.testmuai/
 .testmuai/*.log
-.testmuai/variables/
+.testmuai/variables/*
+# The shared-project PR checks (@kane-cli on PR comments): CI replays these two recordings, and
+# start_url is a non-secret address that kane-cli replaces with the PR build.
+!.testmuai/variables/pr-checks.json
+!/.testmuai/tests/output-annual-income-of-85000-shows-gross-income-of-85-000/
+!/.testmuai/tests/output-high-yield-savings-listing-shows-4-34-apy/
+# The repo root is linked to a Test Manager project (.testmuai/assurance.json); a local store here would block it.
+/.context/
 # Playwright and MCP leftovers
 /test-results/
 .playwright-mcp/
