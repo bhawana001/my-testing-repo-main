@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import BankHeader from "../BankHeader";
 import BankFooter from "../BankFooter";
@@ -16,21 +16,18 @@ const ACCOUNT_TYPES = [
   {
     id: "hysa",
     name: "High-Yield Savings",
-    apy: "4.34%",
     blurb: "No monthly fees and no minimum balance. Our most popular account.",
     min: 0,
   },
   {
     id: "savings",
     name: "Everyday Savings",
-    apy: "3.10%",
     blurb: "Simple savings with quick transfers and automatic goals.",
     min: 0,
   },
   {
     id: "mma",
     name: "Money Market",
-    apy: "4.00%",
     blurb: "Better rates for larger balances, with check-writing access.",
     min: 100,
   },
@@ -72,9 +69,30 @@ export default function OpenAccountPage() {
     agree: false,
   });
 
+  // Today's rates come from the rates API; until they arrive each product shows "Loading…".
+  const [rates, setRates] = useState(null);
+  useEffect(() => {
+    let live = true;
+    fetch("/api/bank/rates")
+      .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
+      .then((data) => live && setRates(data.rates ?? {}))
+      .catch(() => live && setRates({}));
+    return () => {
+      live = false;
+    };
+  }, []);
+  const accounts = useMemo(
+    () =>
+      ACCOUNT_TYPES.map((a) => ({
+        ...a,
+        apy: rates ? rates[a.id] ?? "Rate unavailable" : "Loading…",
+      })),
+    [rates]
+  );
+
   const selected = useMemo(
-    () => ACCOUNT_TYPES.find((a) => a.id === accountType),
-    [accountType]
+    () => accounts.find((a) => a.id === accountType),
+    [accounts, accountType]
   );
 
   const set = (key) => (e) => {
@@ -235,7 +253,7 @@ export default function OpenAccountPage() {
                         percentage yields (demo).
                       </p>
                       <div className="b-options">
-                        {ACCOUNT_TYPES.map((a) => (
+                        {accounts.map((a) => (
                           <div
                             key={a.id}
                             className={
@@ -336,7 +354,7 @@ export default function OpenAccountPage() {
                         <b style={{ color: "var(--b-accent-strong)" }}>
                           {usd(
                             (Number(form.deposit) || 0) *
-                              (parseFloat(selected.apy) / 100)
+                              ((parseFloat(selected.apy) || 0) / 100)
                           )}
                         </b>{" "}
                         at {selected.apy} APY.
