@@ -53,6 +53,8 @@ const usd = (n) =>
 export default function OpenAccountPage() {
   const [step, setStep] = useState(0);
   const [done, setDone] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
   const [errors, setErrors] = useState({});
 
   const [accountType, setAccountType] = useState("hysa");
@@ -120,8 +122,23 @@ export default function OpenAccountPage() {
     setErrors({});
     setStep((s) => Math.max(s - 1, 0));
   }
-  function submit() {
-    if (validateStep(3)) setDone(true);
+  async function submit() {
+    if (!validateStep(3) || submitting) return;
+    setSubmitting(true);
+    setSubmitError("");
+    try {
+      const res = await fetch("/api/bank/applications", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ accountType, ...form }),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      setDone(true);
+    } catch {
+      setSubmitError("We couldn't submit your application. Please try again.");
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   const field = (key, label, opts = {}) => (
@@ -420,13 +437,22 @@ export default function OpenAccountPage() {
                       </Link>
                     )}
 
+                    {submitError && (
+                      <p className="b-error" role="alert">
+                        {submitError}
+                      </p>
+                    )}
                     {step < STEPS.length - 1 ? (
                       <button className="b-btn b-btn--primary" onClick={next}>
                         {CONTINUE_LABEL}
                       </button>
                     ) : (
-                      <button className="b-btn b-btn--primary" onClick={submit}>
-                        {SUBMIT_LABEL}
+                      <button
+                        className="b-btn b-btn--primary"
+                        onClick={submit}
+                        disabled={submitting}
+                      >
+                        {submitting ? "Submitting…" : SUBMIT_LABEL}
                       </button>
                     )}
                   </div>
