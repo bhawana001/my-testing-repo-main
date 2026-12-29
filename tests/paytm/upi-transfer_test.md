@@ -19,5 +19,8 @@ Type "500" into "Amount" and "Dinner share" into "Note", and verify "Wallet bala
 ## Send
 Click "Send" and verify a green banner titled "Payment successful" says "₹500.00" was sent to "Tom Alvarez".
 
-## Verify the receipt and the history
-Verify the receipt shows "Transaction ID" of "PTM9095900", "To" of "Tom Alvarez · tom@okhdfb", "Amount" of "₹500.00" and "Note" of "Dinner share", then go to https://my-testing-repo-main.vercel.app/rechargo and verify the wallet reads "₹4,320.00" with a transaction listed.
+## Verify the receipt
+Verify the receipt shows "Transaction ID" of "PTM9096037", "To" of "Tom Alvarez · tom@okhdfb", "Amount" of "₹500.00" and "Note" of "Dinner share".
+
+## Verify the wallet and the history
+Go to https://my-testing-repo-main.vercel.app/rechargo and verify the wallet reads "₹4,320.00" with a transaction listed.

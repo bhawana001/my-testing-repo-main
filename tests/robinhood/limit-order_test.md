@@ -20,4 +20,4 @@ Choose "Limit order" and verify a "Limit price" field appears with a hint that a
 Set "Shares" to "1", type "200" into "Limit price", and click "Review and buy".
 
 ## Verify the order stays pending
-Verify an amber banner titled "Order pending" shows a status of "Pending" at "$200.00", and the Orders list has an "ORD-501" row with a "Pending" badge noting it is waiting for TSLA to reach "$200.00".
+Verify a blue banner titled "Order pending" shows a status of "Pending" at "$200.00", and the "Orders (1)" list has a "Buy 1 TSLA" row with a "Pending" badge noting it is waiting for TSLA to reach "$200.00".
