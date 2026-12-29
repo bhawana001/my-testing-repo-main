@@ -20,4 +20,4 @@ Verify the bill details show "Consumer name" of "Priya Nair", "Billing period" o
 Click "Pay ₹1,842.50" and verify a green banner titled "Bill paid" appears.
 
 ## Verify the amount paid matches the amount fetched
-Verify the banner says "₹1,842.50" was paid to Tata Power for consumer "100200300", with transaction "PTM9095900".
+Verify the banner says "₹1,842.50" was paid to Tata Power for consumer "100200300", with transaction "PTM9096037".

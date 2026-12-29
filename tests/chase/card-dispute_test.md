@@ -20,4 +20,4 @@ Go to https://my-testing-repo-main.vercel.app/crestline-bank/disputes and choose
 Select "I don't recognise this charge" in "Reason" and type "No order was placed with this merchant." into "Extra detail".
 
 ## Verify the case reference
-Click "Submit dispute" and verify a green banner titled "Dispute submitted" names case "CASE-154800" opened for Brightline Electronics at "$349.99", and the disputes list shows that case with the reason "I don't recognise this charge".
+Click "Submit dispute" and verify a green banner titled "Dispute submitted" names case "CASE-154937" opened for Brightline Electronics at "$349.99", and the disputes list shows that case with the reason "I don't recognise this charge".

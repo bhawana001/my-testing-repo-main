@@ -20,4 +20,4 @@ Go to https://my-testing-repo-main.vercel.app/crestline-bank/zelle and choose "T
 Select the Total Checking account in "From account", type "120" into "Amount", type "Half of the tickets" into "Memo", and click "Send money".
 
 ## Verify the confirmation and reference number
-Verify a green banner titled "Money sent" says "$120.00" was sent to "Tom Alvarez", with "Reference number" of "ZL-154800", "Amount" of "$120.00" and "Memo" of "Half of the tickets".
+Verify a green banner titled "Money sent" says "$120.00" was sent to "Tom Alvarez", with "Reference number" of "ZL-154937", "Amount" of "$120.00" and "Memo" of "Half of the tickets".

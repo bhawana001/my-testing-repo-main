@@ -17,7 +17,7 @@ Type "9876543210" into "Mobile number" and select "Jiofy" in "Operator".
 Choose the "₹299.00 · 2 GB/day" plan and verify "Selected plan" reads "₹299.00 · 28 days".
 
 ## Recharge
-Click the recharge button and verify a green banner titled "Recharge successful" says "9876543210" was recharged with the "₹299.00" plan.
+Click "Proceed to pay ₹299.00" and verify a green banner titled "Recharge successful" says "9876543210" was recharged with the "₹299.00" plan.
 
 ## Verify the receipt
-Verify the receipt shows "Transaction ID" of "PTM9095900", "Operator" of "Jiofy", "Plan" of "₹299.00 · 2 GB/day · 28 days" and "Benefits" of "Unlimited calls + 100 SMS/day".
+Verify the receipt shows "Transaction ID" of "PTM9096037", "Operator" of "Jiofy", "Plan" of "₹299.00 · 2 GB/day · 28 days" and "Benefits" of "Unlimited calls + 100 SMS/day".
