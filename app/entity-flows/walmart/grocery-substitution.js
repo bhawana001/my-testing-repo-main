@@ -3,7 +3,7 @@ import StoreCheckout from "@/app/components/engines/Store";
 import { Toggle, Badge } from "@/app/components/eval/ui";
 import { findProduct } from "@/lib/seed/products";
 
-const items = ["p-milk-1", "p-banana-1", "p-bread-1"].map((id) => { const p = findProduct(id); return { id, name: p.name, price: p.price, qty: 1, emoji: id.includes("milk") ? "🥛" : id.includes("banana") ? "🍌" : "🍞", substitutions: false }; });
+const items = ["p-milk-1", "p-banana-1", "p-bread-1"].map((id) => { const p = findProduct(id); return { id, name: p.name, price: p.price, qty: 1, img: id.includes("milk") ? "milk" : id.includes("banana") ? "bananas" : "bread", substitutions: false }; });
 const CONFIG = {
   nav: ["Departments", "Grocery", "Pickup & delivery"], active: "Grocery",
   title: "Grocery checkout",

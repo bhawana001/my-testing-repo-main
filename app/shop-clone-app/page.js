@@ -6,11 +6,12 @@ import Header from "./Header";
 import { PRODUCTS, byCategory, GRID_CARDS, SLIDERS, findProduct } from "./data";
 import { BASE, usd } from "./lib";
 import { readCart, writeCart } from "./cart";
+import Pic from "@/app/components/Pic";
 
 const HERO = [
-  { emoji: "🎮", bg: "#2b2f45", label: "Gaming Store" },
-  { emoji: "🎒", bg: "#3a4a63", label: "Back to School" },
-  { emoji: "👗", bg: "#5a3a52", label: "Fashion Trends" },
+  { img: "keyboard", bg: "#2b2f45", label: "Gaming Store" },
+  { img: "classroom", bg: "#3a4a63", label: "Back to School" },
+  { img: "red-dress", bg: "#5a3a52", label: "Fashion Trends" },
 ];
 
 const DEPARTMENTS = [
@@ -75,7 +76,7 @@ export default function ShopApp() {
         id: i.product.id,
         title: i.product.title,
         price: i.product.price,
-        emoji: i.product.emoji,
+        img: i.product.img,
         qty: i.qty,
       }))
     );
@@ -131,7 +132,7 @@ export default function ShopApp() {
 
   const ProductCard = ({ p }) => (
     <div className="product-slider-card" onClick={() => setModalProduct(p)}>
-      <div className="product-slider-img-wrapper">{p.emoji}</div>
+      <div className="product-slider-img-wrapper"><Pic name={p.img} /></div>
       <div className="product-slider-title">{p.title}</div>
       <div className="rating-stars">
         <Stars n={p.rating} />
@@ -181,7 +182,7 @@ export default function ShopApp() {
           {HERO.map((s) => (
             <div className="hero-slide" key={s.label}>
               <div className="hero-slide-fallback" style={{ background: s.bg }}>
-                {s.emoji}
+                <Pic name={s.img} />
               </div>
               <div className="hero-slide-overlay" />
             </div>
@@ -201,13 +202,13 @@ export default function ShopApp() {
                   className="card-single-img-wrapper"
                   onClick={() => items[0] && setModalProduct(items[0])}
                 >
-                  {items[0]?.emoji}
+                  <Pic name={items[0]?.img} />
                 </div>
               ) : (
                 <div className="grid-4">
                   {items.map((p) => (
                     <div className="grid-item" key={p.id} onClick={() => setModalProduct(p)}>
-                      <div className="grid-item-img">{p.emoji}</div>
+                      <div className="grid-item-img"><Pic name={p.img} /></div>
                       <div className="grid-item-label">{p.title}</div>
                     </div>
                   ))}
@@ -322,7 +323,7 @@ export default function ShopApp() {
           ) : (
             cart.map((i) => (
               <div className="cart-drawer-item" key={i.product.id}>
-                <div className="cart-drawer-item-img">{i.product.emoji}</div>
+                <div className="cart-drawer-item-img"><Pic name={i.product.img} small /></div>
                 <div className="cart-drawer-item-details">
                   <div className="cart-drawer-item-title">{i.product.title}</div>
                   <div className="cart-drawer-item-price">{usd(i.product.price)}</div>
@@ -382,7 +383,7 @@ export default function ShopApp() {
               ×
             </span>
             <div className="modal-body">
-              <div className="modal-img-container">{modalProduct.emoji}</div>
+              <div className="modal-img-container"><Pic name={modalProduct.img} /></div>
               <div className="modal-info-container">
                 <h2 className="modal-product-title">{modalProduct.title}</h2>
                 <div className="modal-rating">

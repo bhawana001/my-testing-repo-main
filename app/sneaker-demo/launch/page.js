@@ -4,6 +4,7 @@
 import { useState } from "react";
 import { Shell, TopBar, Page, Card, Btn, Badge, Row, Banner, Field, Input, Modal } from "../../clones/kit/ui";
 import { BRAND, BASE, LAUNCH, MEMBER, useStore, money } from "../shared";
+import Pic from "@/app/components/Pic";
 
 export default function LaunchPage() {
   const [s, update] = useStore();
@@ -48,7 +49,7 @@ export default function LaunchPage() {
       <Page title="Launch" sub={`Releases ${LAUNCH.releaseDate}`}>
         <div className="ck-split">
           <Card testId="launch-product">
-            <div className="ck-thumb" style={{ fontSize: 110 }} aria-hidden="true">{LAUNCH.emoji}</div>
+            <div className="ck-thumb ck-thumb--lg" aria-hidden="true"><Pic name={LAUNCH.img} /></div>
             <h2 data-testid="launch-title">{LAUNCH.title}</h2>
             <div style={{ fontSize: 22, fontWeight: 700, margin: "8px 0" }} data-testid="launch-price">{money(LAUNCH.price)}</div>
             <Badge tone="info" testId="draw-window">Draw closes {LAUNCH.drawCloses}</Badge>

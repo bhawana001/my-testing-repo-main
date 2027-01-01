@@ -324,3 +324,5 @@
   .ee-strip { padding: 8px 12px; }
   .ee-strip__title { max-width: 100%; }
 }
+
+.ee-product__img { overflow: hidden; }

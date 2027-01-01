@@ -1,10 +1,10 @@
 "use client";
 
-import { Suspense, useEffect, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useParams, useSearchParams } from "next/navigation";
 import { BASE } from "../../lib";
-import { getTitle } from "../../data";
+import { getTitle, videoFor } from "../../data";
 import { useStore, fmtTime } from "../../account-store";
 
 function Player() {
@@ -23,6 +23,19 @@ function Player() {
   const [playing, setPlaying] = useState(false);
   const [resumed, setResumed] = useState(false);
   const runtime = saved?.runtime || 1320;
+  const videoRef = useRef(null);
+
+  // Browsers refuse to start sound on a page opened directly, so fall back to
+  // muted playback there. The viewer can unmute from the video controls.
+  function startVideo() {
+    const v = videoRef.current;
+    if (!v) return;
+    v.play().catch((err) => {
+      if (err.name !== "NotAllowedError") return;
+      v.muted = true;
+      v.play().catch(() => {});
+    });
+  }
 
   useEffect(() => {
     if (!playing) return;
@@ -30,18 +43,32 @@ function Player() {
     return () => clearInterval(t);
   }, [playing, runtime]);
 
+  // Opening a title plays it straight away. With a saved point we wait for the
+  // viewer to pick Resume or Start over. The short delay lets the account store
+  // load, so a point saved on an earlier visit is known by then.
+  const savedRef = useRef(saved);
+  savedRef.current = saved;
+  useEffect(() => {
+    const timer = setTimeout(() => { if (!savedRef.current) startVideo(); }, 300);
+    return () => clearTimeout(timer);
+  }, [id]);
+
   function resume() {
     setPos(saved.seconds);
     setResumed(true);
     setPlaying(true);
+    startVideo();
   }
   function startOver() {
     setPos(0);
     setResumed(true);
     setPlaying(true);
+    if (videoRef.current) videoRef.current.currentTime = 0;
+    startVideo();
   }
   function stopAndSave() {
     setPlaying(false);
+    videoRef.current?.pause();
     updateAcct((st) => {
       st.progress[id] = { seconds: pos, runtime, updatedAt: "2026-09-15" };
       return st;
@@ -63,7 +90,7 @@ function Player() {
     };
   }, [id, videoUrl]);
 
-  const streamUrl = session?.streamUrl || videoUrl;
+  const streamUrl = session?.streamUrl || videoUrl || videoFor(id);
 
   return (
     <div className="flx-player">
@@ -73,15 +100,16 @@ function Player() {
         </Link>
       </div>
       <div className="flx-player__stage">
-        {streamUrl ? (
-          <video controls autoPlay src={streamUrl} data-testid="stream-video" />
-        ) : (
-          <div className="flx-player__placeholder">
-            <div className="big">▶</div>
-            <h2 style={{ color: "#fff", marginTop: 10 }}>{t ? t.title : "Now Playing"}</h2>
-            <div className="flx-hint">{t ? t.genre : "StreamFlix Original"}</div>
-          </div>
-        )}
+        <video
+          ref={videoRef}
+          controls
+          loop
+          playsInline
+          src={streamUrl}
+          onPlay={() => { setResumed(true); setPlaying(true); }}
+          onPause={() => setPlaying(false)}
+          data-testid="stream-video"
+        />
       </div>
       <div className="flx-player__bar">
         <span className="flx-player__meta">
@@ -113,7 +141,7 @@ function Player() {
           {playing ? (
             <button className="flx-resume__btn" onClick={stopAndSave} data-testid="stop-save">Stop and save</button>
           ) : (
-            <button className="flx-resume__btn" onClick={() => { setResumed(true); setPlaying(true); }} data-testid="play">Play</button>
+            <button className="flx-resume__btn" onClick={() => { setResumed(true); setPlaying(true); startVideo(); }} data-testid="play">Play</button>
           )}
         </div>
         <div className="flx-resume__hint" data-testid="saved-progress">

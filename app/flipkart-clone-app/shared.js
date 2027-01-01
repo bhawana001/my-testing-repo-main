@@ -11,17 +11,17 @@ export const BASE = "/flipkart-clone-app";
 export { inr as money };
 
 export const PRODUCTS = [
-  { id: "f_shoe1", title: "Trailburst Running Shoes", brand: "Sprynt", price: 2499, emoji: "👟",
+  { id: "f_shoe1", title: "Trailburst Running Shoes", brand: "Sprynt", price: 2499, img: "sneaker-street",
     category: "footwear", rating: 4.3, ratings: 12483, sizes: ["6", "7", "8", "9", "10"], stockBySize: { 6: 4, 7: 9, 8: 12, 9: 0, 10: 3 } },
-  { id: "f_shoe2", title: "Cloudstep Road Runner", brand: "Vireo", price: 3799, emoji: "👟",
+  { id: "f_shoe2", title: "Cloudstep Road Runner", brand: "Vireo", price: 3799, img: "sneaker-grey",
     category: "footwear", rating: 4.5, ratings: 8210, sizes: ["7", "8", "9", "10"], stockBySize: { 7: 6, 8: 2, 9: 7, 10: 5 } },
-  { id: "f_shoe3", title: "Marathon Pro Trainer", brand: "Sprynt", price: 5299, emoji: "🏃",
+  { id: "f_shoe3", title: "Marathon Pro Trainer", brand: "Sprynt", price: 5299, img: "sneaker-red",
     category: "footwear", rating: 4.6, ratings: 3390, sizes: ["8", "9", "10", "11"], stockBySize: { 8: 3, 9: 4, 10: 1, 11: 6 } },
-  { id: "f_shoe4", title: "Daily Walk Sneaker", brand: "Pacer", price: 1299, emoji: "👞",
+  { id: "f_shoe4", title: "Daily Walk Sneaker", brand: "Pacer", price: 1299, img: "sneaker-white",
     category: "footwear", rating: 4.0, ratings: 22110, sizes: ["6", "7", "8", "9"], stockBySize: { 6: 11, 7: 14, 8: 9, 9: 8 } },
-  { id: "f_phone1", title: "Nexa 12 Pro 5G (256 GB)", brand: "Nexa", price: 48999, emoji: "📱",
+  { id: "f_phone1", title: "Nexa 12 Pro 5G (256 GB)", brand: "Nexa", price: 48999, img: "smartphone-dark",
     category: "mobile", rating: 4.4, ratings: 51204, exchange: true },
-  { id: "f_phone2", title: "Nexa 12 Lite 5G (128 GB)", brand: "Nexa", price: 27499, emoji: "📱",
+  { id: "f_phone2", title: "Nexa 12 Lite 5G (128 GB)", brand: "Nexa", price: 27499, img: "smartphone",
     category: "mobile", rating: 4.2, ratings: 30110, exchange: true },
 ];
 export const findProduct = (id) => PRODUCTS.find((p) => p.id === id) || null;

@@ -19,13 +19,13 @@ export const MEMBER = {
 };
 
 export const PRODUCTS = [
-  { id: "n_pegasus", title: "Nyke Aeroglide 41", price: 139.99, emoji: "👟", memberOnly: false,
+  { id: "n_pegasus", title: "Nyke Aeroglide 41", price: 139.99, img: "sneaker-black", memberOnly: false,
     colorway: "Black / Volt", category: "Running",
     sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "11"], lowStock: ["7", "11"], soldOut: ["9.5"] },
-  { id: "n_court", title: "Nyke Court Classic Low", price: 94.99, emoji: "👟", memberOnly: false,
+  { id: "n_court", title: "Nyke Court Classic Low", price: 94.99, img: "sneaker-white", memberOnly: false,
     colorway: "White / Gum", category: "Lifestyle",
     sizes: ["7", "8", "9", "10", "11"], lowStock: ["8"], soldOut: [] },
-  { id: "n_flyknit", title: "Nyke Flyknit Elite — Member Exclusive", price: 179.99, emoji: "🏃", memberOnly: true,
+  { id: "n_flyknit", title: "Nyke Flyknit Elite — Member Exclusive", price: 179.99, img: "sneaker-grey", memberOnly: true,
     colorway: "Midnight Navy", category: "Running",
     sizes: ["8", "9", "10", "11"], lowStock: ["11"], soldOut: [] },
 ];
@@ -47,7 +47,7 @@ export const LAUNCH = {
   id: "lnch_air",
   title: "Nyke Air Meridian 'First Light'",
   price: 210.0,
-  emoji: "🌅",
+  img: "sneaker-beige",
   releaseDate: "September 22, 2026",
   drawCloses: "September 20, 2026 at 9:00 AM",
   sizes: ["8", "9", "10", "11", "12"],

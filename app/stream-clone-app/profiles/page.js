@@ -7,6 +7,7 @@ import { useStore } from "../account-store";
 import { BASE } from "../lib";
 import StreamFooter from "../StreamFooter";
 import { TITLES } from "../data";
+import Pic from "@/app/components/Pic";
 
 const BRAND = { name: "STREAMFLIX", slug: "netflix", footer: false, mark: "▶", home: BASE, accent: "#e50914", accentText: "#fff", bg: "#f5f5f5" };
 
@@ -41,7 +42,7 @@ export default function ProfilesPage() {
           <div className="ck-grid ck-grid--3">
             {s.profiles.map((p) => (
               <div key={p.id} className="ck-tile" data-testid={`profile-${p.id}`}>
-                <div className="ck-thumb" aria-hidden="true">{p.avatar}</div>
+                <div className="ck-thumb" aria-hidden="true"><Pic name={p.img} /></div>
                 <div className="ck-strong">{p.name}</div>
                 {p.pin && <Badge tone="warn" testId={`locked-${p.id}`}>🔒 PIN protected</Badge>}
                 {p.kids && <Badge tone="info">Kids</Badge>}
@@ -72,7 +73,7 @@ export default function ProfilesPage() {
             <div className="ck-grid ck-grid--3" style={{ marginTop: 10 }}>
               {TITLES.slice(0, 6).map((t) => (
                 <div key={t.id} className="ck-tile" data-testid={`tile-${t.id}`}>
-                  <div style={{ background: t.c, height: 62, borderRadius: 6 }} aria-hidden="true" />
+                  <div style={{ background: t.c, height: 110, borderRadius: 6, overflow: "hidden" }} aria-hidden="true"><Pic name={t.img} /></div>
                   <div className="ck-strong" style={{ marginTop: 6 }}>{t.title}</div>
                   <div className="ck-muted">{t.genre}</div>
                 </div>

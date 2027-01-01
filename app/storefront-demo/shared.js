@@ -17,14 +17,14 @@ export const BASE = "/storefront-demo";
 export { money };
 
 export const PRODUCTS = [
-  { id: "p_tee", title: "Heavyweight Cotton Tee", price: 32.0, emoji: "👕", sku: "SHP-TEE-01", stock: 40,
+  { id: "p_tee", title: "Heavyweight Cotton Tee", price: 32.0, img: "white-tee", sku: "SHP-TEE-01", stock: 40,
     options: { Size: ["S", "M", "L", "XL"], Color: ["Bone", "Slate"] },
     blurb: "260gsm combed cotton, boxy fit, pre-shrunk." },
-  { id: "p_mug", title: "Enamel Camp Mug", price: 18.5, emoji: "☕", sku: "SHP-MUG-01", stock: 120,
+  { id: "p_mug", title: "Enamel Camp Mug", price: 18.5, img: "mug-of-tea", sku: "SHP-MUG-01", stock: 120,
     options: { Size: ["10 oz", "14 oz"] }, blurb: "Speckled enamel over steel, campfire safe." },
-  { id: "p_tote", title: "Canvas Market Tote", price: 26.0, emoji: "👜", sku: "SHP-TOT-01", stock: 18,
+  { id: "p_tote", title: "Canvas Market Tote", price: 26.0, img: "tote-bag", sku: "SHP-TOT-01", stock: 18,
     options: { Color: ["Natural", "Olive"] }, blurb: "16oz canvas, reinforced base, interior pocket." },
-  { id: "p_candle", title: "Cedar & Salt Candle", price: 24.0, emoji: "🕯️", sku: "SHP-CND-01", stock: 0,
+  { id: "p_candle", title: "Cedar & Salt Candle", price: 24.0, img: "candle", sku: "SHP-CND-01", stock: 0,
     options: {}, blurb: "Soy wax, 50 hour burn, hand poured." },
 ];
 export const findProduct = (id) => PRODUCTS.find((p) => p.id === id) || null;

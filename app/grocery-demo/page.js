@@ -3,6 +3,7 @@
 // replacement preference (7.2) on the cart line.
 import { Shell, TopBar, Page, Card, Btn, Badge, Row, Select, Field, Empty, useToast } from "../clones/kit/ui";
 import { BRAND, BASE, STORES, ITEMS, REPLACEMENTS, BACKUPS, useStore, money, findItem } from "./shared";
+import Pic from "@/app/components/Pic";
 
 export default function Shop() {
   const [s, update] = useStore();
@@ -33,12 +34,12 @@ export default function Shop() {
       ]} />
       <Page title="Shop local stores" wide>
         {STORES.map((store) => (
-          <Card key={store.id} title={`${store.emoji} ${store.name}`} testId={`store-${store.id}`}>
+          <Card key={store.id} title={<><Pic name={store.img} inline /> {store.name}</>} testId={`store-${store.id}`}>
             <div className="ck-muted">Delivery {store.eta} · service fee {money(store.serviceFee)}</div>
             <div className="ck-grid ck-grid--3" style={{ marginTop: 10 }}>
               {ITEMS.filter((i) => i.storeId === store.id).map((i) => (
                 <div key={i.id} className="ck-tile" data-testid={`item-${i.id}`}>
-                  <div className="ck-thumb" aria-hidden="true">{i.emoji}</div>
+                  <div className="ck-thumb" aria-hidden="true"><Pic name={i.img} /></div>
                   <div className="ck-strong">{i.title}</div>
                   <div style={{ fontWeight: 700 }}>{money(i.price)}</div>
                   {i.flaky && <Badge tone="warn">Often out of stock</Badge>}
@@ -55,7 +56,7 @@ export default function Shop() {
             return (
               <div key={sid} style={{ borderTop: "1px solid #eef1ed", paddingTop: 10, marginTop: 10 }}
                    data-testid={`cart-${sid}`}>
-                <div className="ck-strong">{store.emoji} {store.name}</div>
+                <div className="ck-strong"><Pic name={store.img} inline /> {store.name}</div>
                 {s.carts[sid].map((l) => {
                   const item = findItem(l.itemId);
                   const rep = s.replacements[l.itemId] || { choice: "best", backup: "" };

@@ -4,11 +4,12 @@ import TrvFooter from "./TrvFooter";
 import { BASE, inr } from "./lib";
 import { ROWS, byCity } from "./data";
 import { DEMO_FLAGS } from "@/lib/demo-flags";
+import Pic from "@/app/components/Pic";
 
 const CATS = [
-  { ic: "🎭", l: "Cultural tours" }, { ic: "🏛️", l: "Landmarks" }, { ic: "🍜", l: "Food tours" },
-  { ic: "🎨", l: "Art workshops" }, { ic: "🍳", l: "Cooking" }, { ic: "🏞️", l: "Outdoors" },
-  { ic: "🛍️", l: "Shopping" }, { ic: "🧖", l: "Wellness" }, { ic: "🖼️", l: "Museums" },
+  { img: "theatre", l: "Cultural tours" }, { img: "taj-mahal", l: "Landmarks" }, { img: "food-plate", l: "Food tours" },
+  { img: "paint", l: "Art workshops" }, { img: "cooking", l: "Cooking" }, { img: "hiking", l: "Outdoors" },
+  { img: "shopping", l: "Shopping" }, { img: "candle", l: "Wellness" }, { img: "museum", l: "Museums" },
 ];
 
 // listingMoved: the "Home in Noida" card (ns1) goes last in its row with new text and locators.
@@ -27,7 +28,7 @@ function Card({ l }) {
         <div className="trv-stay__img">
           {l.fav && <span className="trv-badge">Guest favourite</span>}
           <span className="trv-heart">♡</span>
-          {l.emoji}
+          <Pic name={l.img} />
         </div>
         <div className="trv-stay__title">Noida Home Stay</div>
         <div className="trv-stay__price">
@@ -41,7 +42,7 @@ function Card({ l }) {
       <div className="trv-card__img">
         {l.fav && <span className="trv-badge">Guest favourite</span>}
         <span className="trv-heart">♡</span>
-        {l.emoji}
+        <Pic name={l.img} />
       </div>
       <div className="trv-card__title">{l.title}</div>
       <div className="trv-card__price">
@@ -60,7 +61,7 @@ function ListRow({ l }) {
       className={"trv-lrow" + (moved ? " trv-lrow--stay" : "")}
       {...(moved ? { id: "stay-tile-noida", "data-testid": "stay-tile-noida" } : {})}
     >
-      <div className="trv-lrow__img">{l.emoji}</div>
+      <div className="trv-lrow__img"><Pic name={l.img} /></div>
       <div className="trv-lrow__body">
         <div className="trv-lrow__title">{moved ? "Noida Home Stay" : l.title}</div>
         <div className="trv-lrow__meta">
@@ -96,7 +97,7 @@ function RedesignHome() {
           <div className="trv-rd__filters">
             <h3>Filters</h3>
             {CATS.map((c) => (
-              <label key={c.l}><input type="checkbox" /> {c.ic} {c.l}</label>
+              <label key={c.l}><input type="checkbox" /> <Pic name={c.img} inline /> {c.l}</label>
             ))}
           </div>
         </aside>
@@ -141,7 +142,7 @@ export default function TravelHome() {
         <div className="trv-cats">
           {CATS.map((c) => (
             <div className="trv-cat" key={c.l}>
-              <div className="ic">{c.ic}</div>
+              <div className="ic"><Pic name={c.img} small /></div>
               {c.l}
             </div>
           ))}

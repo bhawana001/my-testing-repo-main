@@ -4,6 +4,7 @@
 import { useState } from "react";
 import { Shell, TopBar, Page, Card, Btn, Badge, Row, Select, Field, Empty, useToast } from "../clones/kit/ui";
 import { BRAND, BASE, PRODUCTS, SUBSTITUTION_CHOICES, useStore, money, totals, findProduct } from "./shared";
+import Pic from "@/app/components/Pic";
 
 export default function Storefront() {
   const [s, update] = useStore();
@@ -15,7 +16,7 @@ export default function Storefront() {
     update((st) => {
       const line = st.cart.find((l) => l.id === p.id);
       if (line) line.qty += 1;
-      else st.cart.push({ id: p.id, title: p.title, price: p.price, qty: 1, emoji: p.emoji });
+      else st.cart.push({ id: p.id, title: p.title, price: p.price, qty: 1, img: p.img });
       return st;
     });
     showToast(`${p.title} added to cart`);
@@ -40,7 +41,7 @@ export default function Storefront() {
             <div className="ck-grid ck-grid--3" data-testid="catalog">
               {PRODUCTS.map((p) => (
                 <Card key={p.id} testId={`product-${p.id}`}>
-                  <div className="ck-thumb" aria-hidden="true">{p.emoji}</div>
+                  <div className="ck-thumb" aria-hidden="true"><Pic name={p.img} /></div>
                   <div className="ck-strong">{p.title}</div>
                   <div className="ck-muted">{p.aisle}</div>
                   <div style={{ fontSize: 18, fontWeight: 700, margin: "6px 0" }} data-testid={`price-${p.id}`}>{money(p.price)}</div>
@@ -59,7 +60,7 @@ export default function Storefront() {
                     <div key={l.id} style={{ borderBottom: "1px solid #eef1f4", paddingBottom: 10, marginBottom: 10 }}
                          data-testid={`cart-item-${l.id}`}>
                       <div className="ck-row">
-                        <span><span aria-hidden="true">{l.emoji}</span> {l.title}</span>
+                        <span><Pic name={l.img} inline /> {l.title}</span>
                         <span data-testid={`cart-total-${l.id}`}>{money(l.price * l.qty)}</span>
                       </div>
                       <div style={{ display: "flex", gap: 8, alignItems: "center" }}>

@@ -19,16 +19,16 @@ export const SHOPS = [
 export const findShop = (id) => SHOPS.find((s) => s.id === id) || null;
 
 export const LISTINGS = [
-  { id: "l_mug", shopId: "sh_kiln", title: "Hand-thrown Speckled Mug", price: 34.0, emoji: "🍵",
+  { id: "l_mug", shopId: "sh_kiln", title: "Hand-thrown Speckled Mug", price: 34.0, img: "ceramic-cups",
     personalize: false, tags: ["ceramic", "mug", "kitchen"] },
-  { id: "l_platter", shopId: "sh_kiln", title: "Stoneware Serving Platter", price: 68.0, emoji: "🍽️",
+  { id: "l_platter", shopId: "sh_kiln", title: "Stoneware Serving Platter", price: 68.0, img: "ceramic-plates",
     personalize: false, tags: ["ceramic", "serving"] },
-  { id: "l_print", shopId: "sh_press", title: "Custom Name Letterpress Print", price: 42.0, emoji: "🖼️",
+  { id: "l_print", shopId: "sh_press", title: "Custom Name Letterpress Print", price: 42.0, img: "framed-prints",
     personalize: true, personalizeLabel: "Name to print (max 20 characters)", personalizeMax: 20,
     tags: ["print", "custom", "gift"] },
-  { id: "l_card", shopId: "sh_press", title: "Letterpress Card Set of 6", price: 18.0, emoji: "💌",
+  { id: "l_card", shopId: "sh_press", title: "Letterpress Card Set of 6", price: 18.0, img: "envelopes",
     personalize: false, tags: ["paper", "cards"] },
-  { id: "l_board", shopId: "sh_wood", title: "Engraved Walnut Cutting Board", price: 78.0, emoji: "🪵",
+  { id: "l_board", shopId: "sh_wood", title: "Engraved Walnut Cutting Board", price: 78.0, img: "cutting-board",
     personalize: true, personalizeLabel: "Engraving text (max 24 characters)", personalizeMax: 24,
     tags: ["wood", "custom", "kitchen"] },
 ];

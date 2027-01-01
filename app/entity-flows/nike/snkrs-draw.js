@@ -5,6 +5,7 @@ import { getEntity } from "@/lib/registry";
 import { Topbar } from "@/app/components/eval/SkinChrome";
 import { Card, Btn, Chips, Alert, Badge, Modal, KV } from "@/app/components/eval/ui";
 import { money } from "@/lib/seed";
+import Pic from "@/app/components/Pic";
 
 const seed = () => ({ entry: null });
 export default function Flow({ flow }) {
@@ -16,7 +17,7 @@ export default function Flow({ flow }) {
       <Topbar entity={ent} nav={["SNKRZ", "Upcoming", "In Stock"]} active="Upcoming" light right={<Badge tone="ok">Member · Demo</Badge>} />
       <main className="ee-main">
         <div className="ee-split">
-          <div className="ee-product__img" style={{ fontSize: 120, maxWidth: 520 }} aria-hidden="true">👟</div>
+          <div className="ee-product__img" style={{ fontSize: 120, maxWidth: 520 }} aria-hidden="true"><Pic name="sneaker-street" /></div>
           <Card data-testid="launch">
             <Badge tone="accent">Draw · Launches Sep 18</Badge>
             <h1 className="ee-page-title" style={{ marginTop: 8 }}>Air Stride '26 “Volt”</h1>

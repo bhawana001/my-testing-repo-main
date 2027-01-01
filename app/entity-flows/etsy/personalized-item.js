@@ -4,6 +4,7 @@ import StoreCheckout from "@/app/components/engines/Store";
 import { Card, Btn, Field, Input, Alert } from "@/app/components/eval/ui";
 import { findProduct } from "@/lib/seed/products";
 import { money } from "@/lib/seed";
+import Pic from "@/app/components/Pic";
 
 const P = findProduct("p-mug-1");
 function Pdp({ s, set, go }) {
@@ -12,12 +13,12 @@ function Pdp({ s, set, go }) {
   function add() {
     if (!text.trim()) { setErr("Personalization is required for this item."); return; }
     if (text.length > 20) { setErr("Keep it to 20 characters or fewer."); return; }
-    set({ ...s, cart: [{ id: P.id + ":" + text, name: P.name, price: P.price, qty: 1, emoji: "☕", seller: P.shop, personalization: text.trim() }], view: "cart" });
+    set({ ...s, cart: [{ id: P.id + ":" + text, name: P.name, price: P.price, qty: 1, img: "ceramic-cups", seller: P.shop, personalization: text.trim() }], view: "cart" });
   }
   return (
     <div className="ee-split">
       <div className="ee-row" style={{ alignItems: "flex-start", gap: 24 }}>
-        <div className="ee-product__img" style={{ width: 280, fontSize: 90, flex: "none" }} aria-hidden="true">☕</div>
+        <div className="ee-product__img" style={{ width: 280, fontSize: 90, flex: "none" }} aria-hidden="true"><Pic name="ceramic-cups" /></div>
         <div style={{ flex: 1, minWidth: 240 }}>
           <div className="ee-small ee-muted">{P.shop} · ★ 4.9 ({P.reviews})</div>
           <h1 className="ee-page-title">{P.name}</h1>

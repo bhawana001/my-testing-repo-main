@@ -4,6 +4,7 @@ import { useFlowState, storageKey } from "@/lib/state";
 import { getEntity } from "@/lib/registry";
 import { Topbar } from "@/app/components/eval/SkinChrome";
 import { Card, Btn, Textarea, Badge, Alert, Segment } from "@/app/components/eval/ui";
+import Pic from "@/app/components/Pic";
 
 const seed = () => ({ tab: "purchases", reviews: [{ id: "rv1", by: "Maria C.", stars: 5, text: "Beautiful glaze, arrived well packed.", photo: false }], reviewed: false });
 export default function Flow({ flow }) {
@@ -28,7 +29,7 @@ export default function Flow({ flow }) {
           </Card>
         ) : (
           <Card title="Custom Name Ceramic Mug · Reviews" data-testid="listing-reviews">
-            {s.reviews.map((r) => <div key={r.id} className="ee-card ee-card--flat ee-card--tight" data-testid={`review-${r.id}`}><div style={{ color: "#f1641e" }}>{"★".repeat(r.stars)}<span style={{ color: "var(--ee-border)" }}>{"★".repeat(5 - r.stars)}</span></div><div className="ee-small">{r.text}</div>{r.photo && <div style={{ width: 72, height: 72, borderRadius: 8, background: "linear-gradient(135deg,#f1641e,#ffd6b3)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 28, marginTop: 6 }} data-testid={`review-photo-${r.id}`}>☕</div>}<div className="ee-tiny ee-muted">{r.by}</div></div>)}
+            {s.reviews.map((r) => <div key={r.id} className="ee-card ee-card--flat ee-card--tight" data-testid={`review-${r.id}`}><div style={{ color: "#f1641e" }}>{"★".repeat(r.stars)}<span style={{ color: "var(--ee-border)" }}>{"★".repeat(5 - r.stars)}</span></div><div className="ee-small">{r.text}</div>{r.photo && <div style={{ width: 72, height: 72, borderRadius: 8, background: "linear-gradient(135deg,#f1641e,#ffd6b3)", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden", marginTop: 6 }} data-testid={`review-photo-${r.id}`}><Pic name="ceramic-cups" small /></div>}<div className="ee-tiny ee-muted">{r.by}</div></div>)}
           </Card>
         )}
       </main>

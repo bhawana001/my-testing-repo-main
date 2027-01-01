@@ -6,6 +6,7 @@ import { useState } from "react";
 import { Alert, Badge, Btn, Card, Field, Input, KV, RadioCard, Select, Stepper, useDelay } from "../eval/ui";
 import { computeTotals, lookupCoupon, orderNumber } from "@/lib/engines/checkout-math";
 import { ADDRESSES, CARDS, cardOutcome, money, DEMO_USER } from "@/lib/seed";
+import Pic from "@/app/components/Pic";
 
 export { computeTotals, lookupCoupon, orderNumber };
 
@@ -15,7 +16,7 @@ export function CartLines({ lines, currency = "USD", onQty, onRemove, showSeller
     <div className="ee-stack" data-testid="cart-lines">
       {lines.map((l) => (
         <div key={l.id} className="ee-row" style={{ alignItems: "flex-start" }} data-testid="cart-line">
-          <div className="ee-product__img ee-product__img--sm" aria-hidden="true">{l.emoji || "📦"}</div>
+          <div className="ee-product__img ee-product__img--sm" aria-hidden="true"><Pic name={l.img} small /></div>
           <div style={{ flex: 1, minWidth: 0 }}>
             <div className="ee-strong">{l.name}</div>
             {l.variant && (

@@ -136,3 +136,10 @@
   .trv .trv-tabs, .trv .trv-header__right { display: none; }
 }
 .trv.trv-demo-visual .trv-btn { background: #fff; color: #fff; }
+
+/* Photo slots: badges sit above the photo */
+.trv .trv-badge, .trv .trv-heart { z-index: 1; }
+.trv .trv-heart { color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+.trv .trv-gallery div { overflow: hidden; min-height: 0; }
+.trv .trv-summary__img, .trv .trv-lrow__img { overflow: hidden; }
+.trv .trv-cat .ic { width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 50%; overflow: hidden; }

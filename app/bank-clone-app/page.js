@@ -3,6 +3,7 @@ import BankHeader from "./BankHeader";
 import BankFooter from "./BankFooter";
 import LevelTabs from "./LevelTabs";
 import { BASE, articleHref } from "./lib";
+import Pic from "@/app/components/Pic";
 
 const HEADLINES = [
   "Here's How Much Every Tax Bracket Would Gain — or Lose",
@@ -18,19 +19,19 @@ const FEATURED = [
     tag: "Saving Money",
     title: "5 Accounts With Low Fees and Strong Returns",
     desc: "These accounts keep costs low while your balance keeps growing.",
-    icon: "🏦",
+    img: "bank-facade",
   },
   {
     tag: "Banking",
     title: "9 Low-Risk Accounts Savvy Savers Trust",
     desc: "Reliable returns without the volatility of the market.",
-    icon: "📈",
+    img: "dashboard",
   },
   {
     tag: "Saving Money",
     title: "The Easiest Way To Pocket an Extra $250",
     desc: "Pocket some extra cash just for doing your day-to-day shopping.",
-    icon: "💰",
+    img: "cash",
   },
 ];
 
@@ -38,22 +39,22 @@ const PERSONALIZED = [
   {
     title: "This Year's Best Banks",
     desc: "Our experts released this year's list of best banks. Switch to a top-rated bank today.",
-    icon: "🏆",
+    img: "trophy",
   },
   {
     title: "Top 100 Money Experts",
     desc: "We gathered the best financial minds to answer your biggest money questions.",
-    icon: "🎓",
+    img: "graduation",
   },
   {
     title: "Leave Your Legacy",
     desc: "Practical guidance on budgeting, safeguarding loved ones, and long-term security.",
-    icon: "🌱",
+    img: "coin-plant",
   },
   {
     title: "Financially Savvy",
     desc: "Educating you about every phase of your financial life, from student loans to retirement.",
-    icon: "📓",
+    img: "notebook",
   },
 ];
 
@@ -81,7 +82,7 @@ export default function BankHome() {
             <div className="b-cards">
               {FEATURED.map((f) => (
                 <article className="b-card" key={f.title}>
-                  <div className="b-card__icon">{f.icon}</div>
+                  <div className="b-card__photo"><Pic name={f.img} /></div>
                   <span className="b-article__tag">{f.tag}</span>
                   <h3 style={{ marginTop: 6 }}>{f.title}</h3>
                   <p>{f.desc}</p>
@@ -126,7 +127,7 @@ export default function BankHome() {
             <div className="b-cards">
               {PERSONALIZED.map((p) => (
                 <article className="b-card" key={p.title}>
-                  <div className="b-card__icon">{p.icon}</div>
+                  <div className="b-card__photo"><Pic name={p.img} /></div>
                   <h3>{p.title}</h3>
                   <p>{p.desc}</p>
                   <Link href={`${BASE}/open-account`} className="b-card__link">

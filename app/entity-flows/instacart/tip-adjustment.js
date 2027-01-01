@@ -22,7 +22,7 @@ function TipEditor({ s, set }) {
 const CONFIG = {
   nav: ["Stores", "Orders"], active: "Orders", light: true,
   title: "Checkout",
-  seedCart: [{ id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 2, emoji: "🥛" }, { id: "p-bread-1", name: "Sourdough Loaf", price: 4.99, qty: 1, emoji: "🍞" }],
+  seedCart: [{ id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 2, img: "milk" }, { id: "p-bread-1", name: "Sourdough Loaf", price: 4.99, qty: 1, img: "bread" }],
   shippingOptions: [{ id: "del", label: "Delivery", price: 3.99, eta: "Today, 4:00–6:00 PM" }],
   fees: () => [{ label: "Service fee", amount: 1.5 }],
   tips: { options: TIPS, default: 2 },

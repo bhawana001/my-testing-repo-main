@@ -6,6 +6,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Shell, TopBar, Page, Card, Btn, Row, Badge, Empty, Banner } from "../../clones/kit/ui";
 import { BRAND, BASE, useStore, money, cartTotals } from "../shared";
+import Pic from "@/app/components/Pic";
 
 export default function CartPage() {
   const [s, update] = useStore();
@@ -65,7 +66,7 @@ export default function CartPage() {
                     return (
                       <div key={i} style={{ borderBottom: "1px solid #f0e8de", paddingBottom: 8, marginBottom: 8 }}>
                         <div className="ck-row">
-                          <span><span aria-hidden="true">{l.emoji}</span> <strong>{l.title}</strong></span>
+                          <span><Pic name={l.img} inline /> <strong>{l.title}</strong></span>
                           <span>{money(l.price * l.qty)}</span>
                         </div>
                         {l.personalization && (

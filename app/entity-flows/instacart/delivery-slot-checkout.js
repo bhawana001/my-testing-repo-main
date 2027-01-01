@@ -5,9 +5,9 @@ const CONFIG = {
   nav: ["Stores", "Orders"], active: "Stores", light: true,
   title: "Checkout",
   seedCart: [
-    { id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 2, emoji: "🥛" },
-    { id: "p-bread-1", name: "Sourdough Loaf", price: 4.99, qty: 1, emoji: "🍞" },
-    { id: "p-banana-1", name: "Bananas (bunch)", price: 1.29, qty: 1, emoji: "🍌" },
+    { id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 2, img: "milk" },
+    { id: "p-bread-1", name: "Sourdough Loaf", price: 4.99, qty: 1, img: "bread" },
+    { id: "p-banana-1", name: "Bananas (bunch)", price: 1.29, qty: 1, img: "bananas" },
   ],
   shippingOptions: [{ id: "del", label: "Delivery", price: 3.99, eta: "Chosen window" }],
   slots: [

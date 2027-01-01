@@ -12,12 +12,12 @@ export const BASE = "/walmart-clone-app";
 export { money };
 
 export const PRODUCTS = [
-  { id: "w_milk", title: "Whole Milk, 1 gal", price: 3.64, emoji: "🥛", grocery: true, substitutable: true, aisle: "Dairy" },
-  { id: "w_bread", title: "Honey Wheat Bread", price: 2.48, emoji: "🍞", grocery: true, substitutable: true, aisle: "Bakery" },
-  { id: "w_eggs", title: "Large Eggs, 12 ct", price: 3.12, emoji: "🥚", grocery: true, substitutable: true, aisle: "Dairy" },
-  { id: "w_bananas", title: "Bananas, 3 lb", price: 1.74, emoji: "🍌", grocery: true, substitutable: true, aisle: "Produce" },
-  { id: "w_tv", title: '55" 4K Smart TV', price: 268.0, emoji: "📺", grocery: false, substitutable: false, aisle: "Electronics" },
-  { id: "w_pan", title: "Nonstick Fry Pan 10in", price: 16.88, emoji: "🍳", grocery: false, substitutable: false, aisle: "Kitchen" },
+  { id: "w_milk", title: "Whole Milk, 1 gal", price: 3.64, img: "milk", grocery: true, substitutable: true, aisle: "Dairy" },
+  { id: "w_bread", title: "Honey Wheat Bread", price: 2.48, img: "bread", grocery: true, substitutable: true, aisle: "Bakery" },
+  { id: "w_eggs", title: "Large Eggs, 12 ct", price: 3.12, img: "eggs", grocery: true, substitutable: true, aisle: "Dairy" },
+  { id: "w_bananas", title: "Bananas, 3 lb", price: 1.74, img: "bananas", grocery: true, substitutable: true, aisle: "Produce" },
+  { id: "w_tv", title: '55" 4K Smart TV', price: 268.0, img: "television", grocery: false, substitutable: false, aisle: "Electronics" },
+  { id: "w_pan", title: "Nonstick Fry Pan 10in", price: 16.88, img: "frying-pan", grocery: false, substitutable: false, aisle: "Kitchen" },
 ];
 export const findProduct = (id) => PRODUCTS.find((p) => p.id === id) || null;
 

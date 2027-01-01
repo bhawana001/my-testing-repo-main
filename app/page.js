@@ -2,19 +2,20 @@ import Link from "next/link";
 import "./evals.css";
 import "./entity-evals-home.css";
 import EntityEvals from "./components/EntityEvals";
+import Pic from "@/app/components/Pic";
 
 const GITHUB = "https://github.com/bhawana001/my-testing-repo-main";
 
 const CLONES = [
-  { ic: "🏦", industry: "Banking", brand: "GO Money Rates", clone: "fictional test app", slug: "/bank-clone-app", api: "calculators · open-account" },
-  { ic: "🩺", industry: "Healthcare", brand: "CareWell", clone: "fictional test app", slug: "/health-clone-app", api: "/api/health/* · 4 routes" },
-  { ic: "🛒", industry: "E-commerce", brand: "ShopKart", clone: "fictional test app", slug: "/shop-clone-app", api: "/api/shop/* · 5 routes" },
-  { ic: "🛡️", industry: "Insurance", brand: "SafeGuard", clone: "fictional test app", slug: "/insurance-clone-app", api: "/api/insurance/* · 4 routes" },
-  { ic: "🏝️", industry: "Travel", brand: "StayNest", clone: "fictional test app", slug: "/travel-clone-app", api: "/api/travel/* · 4 routes" },
-  { ic: "📡", industry: "Telecom", brand: "AirWave", clone: "fictional test app", slug: "/telecom-clone-app", api: "/api/telecom/* · 4 routes" },
-  { ic: "🎬", industry: "Streaming", brand: "StreamFlix", clone: "fictional test app", slug: "/stream-clone-app", api: "/api/stream/* · 4 routes" },
-  { ic: "🏛️", industry: "Government", brand: "USAServices", clone: "fictional test app", slug: "/gov-clone-app", api: "/api/gov/* · 4 routes" },
-  { ic: "🎧", industry: "Interactive site", brand: "Auralis", clone: "motion-heavy product landing page", slug: "/interactive-website", api: "UI only · scroll, canvas, parallax" },
+  { img: "bank-facade", industry: "Banking", brand: "GO Money Rates", clone: "fictional test app", slug: "/bank-clone-app", api: "calculators · open-account" },
+  { img: "stethoscope", industry: "Healthcare", brand: "CareWell", clone: "fictional test app", slug: "/health-clone-app", api: "/api/health/* · 4 routes" },
+  { img: "shopping", industry: "E-commerce", brand: "ShopKart", clone: "fictional test app", slug: "/shop-clone-app", api: "/api/shop/* · 5 routes" },
+  { img: "house", industry: "Insurance", brand: "SafeGuard", clone: "fictional test app", slug: "/insurance-clone-app", api: "/api/insurance/* · 4 routes" },
+  { img: "resort", industry: "Travel", brand: "StayNest", clone: "fictional test app", slug: "/travel-clone-app", api: "/api/travel/* · 4 routes" },
+  { img: "router", industry: "Telecom", brand: "AirWave", clone: "fictional test app", slug: "/telecom-clone-app", api: "/api/telecom/* · 4 routes" },
+  { img: "clapperboard", industry: "Streaming", brand: "StreamFlix", clone: "fictional test app", slug: "/stream-clone-app", api: "/api/stream/* · 4 routes" },
+  { img: "bank-columns", industry: "Government", brand: "USAServices", clone: "fictional test app", slug: "/gov-clone-app", api: "/api/gov/* · 4 routes" },
+  { img: "headset", industry: "Interactive site", brand: "Auralis", clone: "motion-heavy product landing page", slug: "/interactive-website", api: "UI only · scroll, canvas, parallax" },
 ];
 
 export default function RealEvals() {
@@ -55,7 +56,7 @@ export default function RealEvals() {
         <div className="e-grid">
           {CLONES.map((c) => (
             <Link href={c.slug} key={c.slug} className="e-card">
-              <span className="e-card__ic">{c.ic}</span>
+              <span className="e-card__ic"><Pic name={c.img} /></span>
               <span className="e-card__ind">{c.industry}</span>
               <span className="e-card__brand">{c.brand}</span>
               <span className="e-card__clone">{c.clone}</span>

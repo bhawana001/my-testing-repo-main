@@ -2,12 +2,13 @@ import Link from "next/link";
 import BankHeader from "../BankHeader";
 import BankFooter from "../BankFooter";
 import { BASE, articleHref } from "../lib";
+import Pic from "@/app/components/Pic";
 
 const CATEGORIES = [
-  { icon: "🏛️", label: "Best Banks of 2026" },
-  { icon: "💵", label: "Best High-Yield Savings" },
-  { icon: "✅", label: "Best Checking Accounts" },
-  { icon: "📜", label: "Best CD Accounts" },
+  { img: "bank-columns", label: "Best Banks of 2026" },
+  { img: "coin-seedling", label: "Best High-Yield Savings" },
+  { img: "signing", label: "Best Checking Accounts" },
+  { img: "tax-forms", label: "Best CD Accounts" },
 ];
 
 const LEARN = [
@@ -28,42 +29,42 @@ const ARTICLES = [
     title: "How Many CDs Can You Have at One Bank? FDIC Rules Explained",
     desc: "Most banks don't limit the number, but FDIC insurance covers up to $250K per depositor.",
     meta: "By Kara McGinley · 6 min read",
-    icon: "📄",
+    img: "paperwork",
   },
   {
     tag: "Banking",
     title: "I Kept $10,000 in a Regular Savings Account for 6 Years",
     desc: "Here's how much money I lost by not switching to a high-yield account sooner.",
     meta: "By A. Nadelle · 5 min read",
-    icon: "💸",
+    img: "coins",
   },
   {
     tag: "Banking",
     title: "4 Costly Banking Mistakes Putting Your Money at Risk",
     desc: "Weak passwords, paper checks, and ignoring fraud monitoring can cost you.",
     meta: "By J. Taylor · 4 min read",
-    icon: "⚠️",
+    img: "padlock",
   },
   {
     tag: "Banking",
     title: "Best CD Rates Today — Earn Up To 4.34% APY",
     desc: "A daily roundup of the most competitive certificate of deposit rates available.",
     meta: "By Staff · Updated daily",
-    icon: "📊",
+    img: "trading-chart",
   },
   {
     tag: "Banking",
     title: "9 Best Banks With No ATM Fees for 2026",
     desc: "Skip the surcharges with these fee-free networks and reimbursement programs.",
     meta: "By L. Rivera · 7 min read",
-    icon: "🏧",
+    img: "atm",
   },
   {
     tag: "Banking",
     title: "4 Axos Bank Tips To Help Grow Your Social Security Benefits",
     desc: "Customer-centered digital banking with tools that stretch your monthly benefit.",
     meta: "By D. Cole · 5 min read",
-    icon: "📱",
+    img: "phone-and-laptop",
   },
 ];
 
@@ -97,7 +98,7 @@ export default function BankingPage() {
             <div className="b-quicklinks" style={{ marginTop: 0 }}>
               {CATEGORIES.map((c) => (
                 <Link href={articleHref(c.label)} className="b-quicklink" key={c.label}>
-                  <span className="b-card__icon">{c.icon}</span>
+                  <span className="b-card__icon"><Pic name={c.img} small /></span>
                   {c.label}
                 </Link>
               ))}
@@ -115,7 +116,7 @@ export default function BankingPage() {
             <div className="b-articles">
               {ARTICLES.map((a) => (
                 <Link href={articleHref(a.title)} className="b-article" key={a.title}>
-                  <div className="b-article__thumb">{a.icon}</div>
+                  <div className="b-article__thumb"><Pic name={a.img} /></div>
                   <div className="b-article__body">
                     <span className="b-article__tag">{a.tag}</span>
                     <h3>{a.title}</h3>

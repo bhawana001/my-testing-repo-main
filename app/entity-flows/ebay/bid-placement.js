@@ -5,6 +5,7 @@ import { getEntity } from "@/lib/registry";
 import { Topbar } from "@/app/components/eval/SkinChrome";
 import { Card, Input, Btn, Field, Alert, Badge, KV } from "@/app/components/eval/ui";
 import { money, round2 } from "@/lib/seed";
+import Pic from "@/app/components/Pic";
 
 // Proxy bidding: rival max is $125.00, increment $2.50.
 const RIVAL_MAX = 125, INC = 2.5;
@@ -35,7 +36,7 @@ export default function Flow({ flow }) {
       <main className="ee-main">
         <div className="ee-split">
           <div className="ee-row" style={{ alignItems: "flex-start", gap: 24 }}>
-            <div className="ee-product__img" style={{ width: 280, fontSize: 90, flex: "none" }} aria-hidden="true">⌚</div>
+            <div className="ee-product__img" style={{ width: 280, fontSize: 90, flex: "none" }} aria-hidden="true"><Pic name="dive-watch" /></div>
             <div style={{ flex: 1, minWidth: 240 }}>
               <h1 className="ee-page-title">Vintage Automatic Watch · 1974 · Serviced</h1>
               <div className="ee-small ee-muted">Condition: Used · Seller timekeeper_co (99.8% positive)</div>

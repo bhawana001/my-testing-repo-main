@@ -6,6 +6,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Shell, TopBar, Page, Card, Btn, Row, Radio, Badge, Banner, Empty, Field, Input } from "../../clones/kit/ui";
 import { BRAND, BASE, STORES, SLOTS, TIP_PRESETS, useStore, money, storeTotals, findItem, findStore } from "../shared";
+import Pic from "@/app/components/Pic";
 
 export default function CheckoutPage() {
   const [s, update] = useStore();
@@ -97,7 +98,7 @@ export default function CheckoutPage() {
         <div className="ck-split">
           <div>
             {perStore.map((p) => (
-              <Card key={p.store.id} title={`${p.store.emoji} ${p.store.name}`} testId={`checkout-store-${p.store.id}`}>
+              <Card key={p.store.id} title={<><Pic name={p.store.img} inline /> {p.store.name}</>} testId={`checkout-store-${p.store.id}`}>
                 {p.lines.map((l) => (
                   <Row key={l.itemId} label={`${findItem(l.itemId).title} × ${l.qty}`}
                        value={money(findItem(l.itemId).price * l.qty)} />

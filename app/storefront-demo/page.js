@@ -5,6 +5,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Shell, TopBar, Page, Card, Btn, Badge, Select, Field, useToast } from "../clones/kit/ui";
 import { BRAND, BASE, PRODUCTS, THEMES, useStore, money } from "./shared";
+import Pic from "@/app/components/Pic";
 
 export default function Storefront() {
   const [s, update] = useStore();
@@ -26,7 +27,7 @@ export default function Storefront() {
     update((st) => {
       const line = st.cart.find((l) => l.id === p.id && l.variant === variant);
       if (line) line.qty += 1;
-      else st.cart.push({ id: p.id, title: p.title, variant, price: p.price, qty: 1, emoji: p.emoji });
+      else st.cart.push({ id: p.id, title: p.title, variant, price: p.price, qty: 1, img: p.img });
       return st;
     });
     showToast(`Added ${p.title} to cart`);
@@ -56,7 +57,7 @@ export default function Storefront() {
             const out = p.stock === 0;
             return (
               <Card key={p.id} testId={`product-${p.id}`}>
-                <div className="ck-thumb" aria-hidden="true">{p.emoji}</div>
+                <div className="ck-thumb" aria-hidden="true"><Pic name={p.img} /></div>
                 <h3 style={{ margin: "8px 0 2px", fontSize: 16 }}>{p.title}</h3>
                 <div className="ck-muted">{p.blurb}</div>
                 <div className="ck-strong" style={{ fontSize: 18, margin: "8px 0" }} data-testid={`price-${p.id}`}>

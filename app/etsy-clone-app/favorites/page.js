@@ -4,6 +4,7 @@
 import Link from "next/link";
 import { Shell, TopBar, Page, Card, Btn, Badge, Empty } from "../../clones/kit/ui";
 import { BRAND, BASE, LISTINGS, findShop, useStore, money } from "../shared";
+import Pic from "@/app/components/Pic";
 
 export default function FavoritesPage() {
   const [s, update] = useStore();
@@ -22,7 +23,7 @@ export default function FavoritesPage() {
           <div className="ck-grid ck-grid--3" data-testid="favorites-list">
             {items.map((l) => (
               <Card key={l.id} testId={`favorite-${l.id}`}>
-                <div className="ck-thumb" aria-hidden="true">{l.emoji}</div>
+                <div className="ck-thumb" aria-hidden="true"><Pic name={l.img} /></div>
                 <div className="ck-strong" data-testid={`favorite-title-${l.id}`}>{l.title}</div>
                 <div className="ck-muted">{findShop(l.shopId).name}</div>
                 <div style={{ fontWeight: 700 }}>{money(l.price)}</div>

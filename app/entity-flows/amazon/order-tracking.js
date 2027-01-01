@@ -5,18 +5,19 @@ import { money } from "@/lib/seed";
 import { Topbar } from "@/app/components/eval/SkinChrome";
 import { Btn, Card, Badge } from "@/app/components/eval/ui";
 import { TrackerTimeline, TrackerHeader, ScriptedAdvance } from "@/app/components/engines/Tracker";
+import Pic from "@/app/components/Pic";
 
 const ORDERS = [
-  { number: "112-4471932-2010451", placed: "September 12, 2026", total: 129.0, item: "AuraBuds Pro Wireless Earbuds", emoji: "🎧", eta: "Tuesday, September 15, 2026",
+  { number: "112-4471932-2010451", placed: "September 12, 2026", total: 129.0, item: "AuraBuds Pro Wireless Earbuds", img: "headphones", eta: "Tuesday, September 15, 2026",
     steps: [
       { id: "ordered", title: "Ordered", at: "Saturday, September 12, 2026 · 9:14 AM" },
       { id: "shipped", title: "Shipped", at: "Sunday, September 13, 2026 · 6:40 PM", meta: "Left the fulfilment centre" },
       { id: "out", title: "Out for delivery", at: "Tuesday, September 15, 2026 · 7:05 AM" },
       { id: "delivered", title: "Delivered", at: "Tuesday, September 15, 2026 · 2:22 PM", meta: "Handed to resident" },
     ] },
-  { number: "112-3391020-7710233", placed: "September 2, 2026", total: 18.0, item: "Everyday Cotton Tee (M, Black)", emoji: "👕", eta: "Delivered September 5, 2026", steps: [
+  { number: "112-3391020-7710233", placed: "September 2, 2026", total: 18.0, item: "Everyday Cotton Tee (M, Black)", img: "white-tee", eta: "Delivered September 5, 2026", steps: [
     { id: "ordered", title: "Ordered", at: "September 2, 2026" }, { id: "shipped", title: "Shipped", at: "September 3, 2026" }, { id: "delivered", title: "Delivered", at: "September 5, 2026" } ], doneIndex: 3 },
-  { number: "112-0028811-4412207", placed: "August 20, 2026", total: 449.0, item: 'Vista 55" 4K TV', emoji: "📺", eta: "Delivered August 24, 2026", steps: [
+  { number: "112-0028811-4412207", placed: "August 20, 2026", total: 449.0, item: 'Vista 55" 4K TV', img: "television", eta: "Delivered August 24, 2026", steps: [
     { id: "ordered", title: "Ordered", at: "August 20, 2026" }, { id: "shipped", title: "Shipped", at: "August 21, 2026" }, { id: "delivered", title: "Delivered", at: "August 24, 2026" } ], doneIndex: 3 },
 ];
 const seed = () => ({ view: "list", selected: null, progress: { "112-4471932-2010451": 1 } });
@@ -46,7 +47,7 @@ export default function Flow({ flow }) {
                 </div>
                 <div className="ee-divider" />
                 <div className="ee-row">
-                  <div className="ee-product__img ee-product__img--sm" aria-hidden="true">{o.emoji}</div>
+                  <div className="ee-product__img ee-product__img--sm" aria-hidden="true"><Pic name={o.img} small /></div>
                   <div style={{ flex: 1 }}>
                     <div className="ee-strong">{statusOf(o) === "Delivered" ? "Delivered" : `Arriving ${o.eta}`}</div>
                     <div className="ee-small">{o.item}</div>
