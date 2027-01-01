@@ -5,9 +5,13 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Shell, TopBar, Page, Card, Btn, Field, Input, Select, Textarea, Badge, Banner, Row, Check } from "../../clones/kit/ui";
 import { BRAND, BASE, CONDITIONS, useStore, money } from "../shared";
+import Pic from "@/app/components/Pic";
 
 const PHOTOS = ["front.jpg", "back.jpg", "detail.jpg", "box.jpg"];
-const EMOJIS = ["📦", "📷", "⌚", "🎧", "🔭", "🛹", "💻", "🎸"];
+const THUMBNAILS = [
+  ["parcel", "Parcel"], ["film-camera", "Camera"], ["dive-watch", "Watch"], ["headphones", "Headphones"],
+  ["camera-lens", "Lens"], ["skateboard", "Skateboard"], ["laptop", "Laptop"], ["guitar", "Guitar"],
+];
 
 export default function SellPage() {
   const [s, update] = useStore();
@@ -16,7 +20,7 @@ export default function SellPage() {
   const [format, setFormat] = useState("bin");
   const [price, setPrice] = useState("");
   const [shipping, setShipping] = useState("0");
-  const [emoji, setEmoji] = useState(EMOJIS[0]);
+  const [img, setImg] = useState(THUMBNAILS[0][0]);
   const [photos, setPhotos] = useState([]);
   const [bestOffer, setBestOffer] = useState(true);
   const [desc, setDesc] = useState("");
@@ -34,7 +38,7 @@ export default function SellPage() {
 
     const id = "lst_u" + (s.listings.length + 1);
     const listing = {
-      id, title: title.trim(), emoji, condition, seller: "priya_n",
+      id, title: title.trim(), img, condition, seller: "priya_n",
       shipping: Number(shipping) || 0, watchers: 0, photos, description: desc,
       ...(format === "auction"
         ? { format: "auction", currentBid: Number(price), bidIncrement: 2.5, bidCount: 0, highBidder: "—", endsIn: "7d 00h" }
@@ -92,9 +96,10 @@ export default function SellPage() {
               </div>
             </Field>
             <Field label="Thumbnail">
-              <Select value={emoji} onChange={(e) => setEmoji(e.target.value)} aria-label="Thumbnail" data-testid="listing-emoji">
-                {EMOJIS.map((x) => <option key={x}>{x}</option>)}
+              <Select value={img} onChange={(e) => setImg(e.target.value)} aria-label="Thumbnail" data-testid="listing-thumbnail">
+                {THUMBNAILS.map(([id, label]) => <option key={id} value={id}>{label}</option>)}
               </Select>
+              <div style={{ marginTop: 8 }}><Pic name={img} inline /></div>
             </Field>
             <Field label="Description">
               <Textarea value={desc} onChange={(e) => setDesc(e.target.value)} aria-label="Description" data-testid="listing-description" />

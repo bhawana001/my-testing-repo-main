@@ -12,19 +12,19 @@ export const BASE = "/grocery-demo";
 export { money };
 
 export const STORES = [
-  { id: "s_green", name: "GreenLeaf Market", eta: "in 2 hours", serviceFee: 3.99, deliveryFee: 3.99, emoji: "🥬" },
-  { id: "s_costo", name: "BulkBarn Wholesale", eta: "in 3 hours", serviceFee: 5.49, deliveryFee: 0, emoji: "📦" },
-  { id: "s_petco", name: "PetPantry", eta: "tomorrow", serviceFee: 2.99, deliveryFee: 4.99, emoji: "🐾" },
+  { id: "s_green", name: "GreenLeaf Market", eta: "in 2 hours", serviceFee: 3.99, deliveryFee: 3.99, img: "produce-market" },
+  { id: "s_costo", name: "BulkBarn Wholesale", eta: "in 3 hours", serviceFee: 5.49, deliveryFee: 0, img: "warehouse" },
+  { id: "s_petco", name: "PetPantry", eta: "tomorrow", serviceFee: 2.99, deliveryFee: 4.99, img: "french-bulldog" },
 ];
 export const findStore = (id) => STORES.find((s) => s.id === id) || null;
 
 export const ITEMS = [
-  { id: "i_straw", storeId: "s_green", title: "Organic Strawberries, 1 lb", price: 5.49, emoji: "🍓", flaky: true },
-  { id: "i_spin", storeId: "s_green", title: "Baby Spinach, 5 oz", price: 3.99, emoji: "🥬", flaky: true },
-  { id: "i_milk", storeId: "s_green", title: "Oat Milk, 64 oz", price: 4.79, emoji: "🥛", flaky: false },
-  { id: "i_paper", storeId: "s_costo", title: "Paper Towels, 12 rolls", price: 21.99, emoji: "🧻", flaky: false },
-  { id: "i_coffee", storeId: "s_costo", title: "Coffee Beans, 2 lb", price: 17.49, emoji: "☕", flaky: true },
-  { id: "i_kib", storeId: "s_petco", title: "Grain-Free Dog Food, 12 lb", price: 32.99, emoji: "🦴", flaky: false },
+  { id: "i_straw", storeId: "s_green", title: "Organic Strawberries, 1 lb", price: 5.49, img: "strawberries", flaky: true },
+  { id: "i_spin", storeId: "s_green", title: "Baby Spinach, 5 oz", price: 3.99, img: "spinach", flaky: true },
+  { id: "i_milk", storeId: "s_green", title: "Oat Milk, 64 oz", price: 4.79, img: "milk", flaky: false },
+  { id: "i_paper", storeId: "s_costo", title: "Paper Towels, 12 rolls", price: 21.99, img: "paper-towels", flaky: false },
+  { id: "i_coffee", storeId: "s_costo", title: "Coffee Beans, 2 lb", price: 17.49, img: "coffee-beans", flaky: true },
+  { id: "i_kib", storeId: "s_petco", title: "Grain-Free Dog Food, 12 lb", price: 32.99, img: "dog-food", flaky: false },
 ];
 export const findItem = (id) => ITEMS.find((i) => i.id === id) || null;
 

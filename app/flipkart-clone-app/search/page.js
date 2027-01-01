@@ -6,6 +6,7 @@ import { Suspense, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Shell, TopBar, Page, Card, Btn, Badge, Check, Radio, Empty, Field, Select, useToast } from "../../clones/kit/ui";
 import { BRAND, BASE, PRODUCTS, PRICE_BANDS, useStore, money, findProduct } from "../shared";
+import Pic from "@/app/components/Pic";
 
 const ALL_SIZES = ["6", "7", "8", "9", "10", "11"];
 
@@ -42,7 +43,7 @@ function SearchInner() {
     if (product.sizes && !chosenSize) { showToast("Select a size first"); return; }
     update((st) => {
       st.cart.push({ id: product.id, title: product.title, price: product.price, qty: 1,
-                     variant: chosenSize ? `Size ${chosenSize}` : "", emoji: product.emoji });
+                     variant: chosenSize ? `Size ${chosenSize}` : "", img: product.img });
       return st;
     });
     showToast("Added to cart");
@@ -57,7 +58,7 @@ function SearchInner() {
           <Btn variant="ghost" onClick={() => { setOpen(null); setChosenSize(""); }} data-testid="back-to-results">← Back to results</Btn>
           <div className="ck-split">
             <Card testId="pdp">
-              <div className="ck-thumb" style={{ fontSize: 96 }} aria-hidden="true">{product.emoji}</div>
+              <div className="ck-thumb ck-thumb--lg" aria-hidden="true"><Pic name={product.img} /></div>
               <h2 data-testid="pdp-title">{product.title}</h2>
               <div className="ck-muted">{product.brand} · ★ {product.rating} ({product.ratings.toLocaleString()} ratings)</div>
               <div style={{ fontSize: 24, fontWeight: 700, margin: "10px 0" }} data-testid="pdp-price">{money(product.price)}</div>
@@ -98,7 +99,7 @@ function SearchInner() {
     <Shell brand={BRAND}>
       <TopBar brand={BRAND} nav={[{ href: `${BASE}/cart`, label: "Cart" }]} />
       <Page title={`Results for “${params.get("q") || "everything"}”`} wide>
-        <div className="ck-split">
+        <div className="ck-split ck-split--side">
           <Card title="Filters" testId="filters">
             <div className="ck-strong" style={{ marginBottom: 6 }}>Size</div>
             {ALL_SIZES.map((sz) => (
@@ -126,7 +127,7 @@ function SearchInner() {
               <div className="ck-grid ck-grid--2" data-testid="results">
                 {results.map((p, i) => (
                   <Card key={p.id} testId={`result-${i}`}>
-                    <div className="ck-thumb" aria-hidden="true">{p.emoji}</div>
+                    <div className="ck-thumb" aria-hidden="true"><Pic name={p.img} /></div>
                     <button className="ck-btn ck-btn--ghost" style={{ padding: 0, fontWeight: 700 }}
                             onClick={() => setOpen(p.id)} data-testid={`open-${i}`}>
                       {p.title}

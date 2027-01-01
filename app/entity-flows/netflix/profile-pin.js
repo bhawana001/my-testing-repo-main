@@ -4,6 +4,7 @@ import { getEntity } from "@/lib/registry";
 import { Topbar } from "@/app/components/eval/SkinChrome";
 import { Card, Btn, Badge } from "@/app/components/eval/ui";
 import { PinGate } from "@/app/components/engines/Auth";
+import Pic from "@/app/components/Pic";
 
 const PROFILES = [{ id: "demo", name: "Demo", color: "#e50914", locked: false }, { id: "kids", name: "Kids", color: "#f5c518", locked: false }, { id: "priya", name: "Priya", color: "#1db954", locked: true }];
 const ROWS = { demo: ["Signal Lost", "Deep Current", "Paper Moons"], kids: ["Robo Pals", "Ocean Friends"], priya: ["The Long Con", "Midnight Kitchen", "Northern Line"] };
@@ -29,7 +30,7 @@ export default function Flow({ flow }) {
           <div data-testid="profile-home">
             <div className="ee-row" style={{ marginBottom: 12 }}><Badge data-testid="active-profile">Profile: {prof.name}</Badge></div>
             <h2 style={{ fontSize: 20, marginBottom: 10 }}>Continue watching for {prof.name}</h2>
-            <div className="ee-grid ee-grid--3">{ROWS[prof.id].map((t) => <Card key={t} tight data-testid={`title-${t.replace(/\s+/g, "-").toLowerCase()}`}><div className="ee-product__img" style={{ aspectRatio: "16/9", fontSize: 30 }} aria-hidden="true">🎞️</div><div className="ee-strong ee-small" style={{ marginTop: 6 }}>{t}</div></Card>)}</div>
+            <div className="ee-grid ee-grid--3">{ROWS[prof.id].map((t) => <Card key={t} tight data-testid={`title-${t.replace(/\s+/g, "-").toLowerCase()}`}><div className="ee-product__img" style={{ aspectRatio: "16/9", fontSize: 30 }} aria-hidden="true"><Pic name="clapperboard" /></div><div className="ee-strong ee-small" style={{ marginTop: 6 }}>{t}</div></Card>)}</div>
           </div>
         )}
       </main>

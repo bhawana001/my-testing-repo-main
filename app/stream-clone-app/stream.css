@@ -105,3 +105,10 @@
 .flx-resume__btn { background: #e50914; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; cursor: pointer; font: inherit; }
 .flx-resume__btn--ghost { background: transparent; border: 1px solid #555; }
 .flx-resume__hint { color: #9a9a9a; margin-top: 8px; font-size: 13px; }
+
+/* Photo slots: the photo sits behind a shade so the title stays readable */
+.flx .flx-tile img.pic.pic { position: absolute; inset: 0; }
+.flx .flx-tile::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(0deg, rgba(0,0,0,.8), transparent 65%); }
+.flx .flx-tile img.pic.pic { object-position: 50% 22%; }
+.flx .flx-detail-hero__bg img.pic.pic { object-position: 50% 30%; }
+.flx .flx-tile__tag { top: 0; bottom: auto; border-radius: 0 0 6px 0; }

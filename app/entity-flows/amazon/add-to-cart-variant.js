@@ -7,6 +7,7 @@ import { money } from "@/lib/seed";
 import { Topbar } from "@/app/components/eval/SkinChrome";
 import { Btn, Card, Badge, Chips, Alert } from "@/app/components/eval/ui";
 import { CartLines, OrderSummary, computeTotals } from "@/app/components/engines/Checkout";
+import Pic from "@/app/components/Pic";
 
 const PRODUCT = findProduct("p-tee-1");
 const seed = () => ({ view: "pdp", cart: [], lastAdded: null });
@@ -32,7 +33,7 @@ export default function Flow({ flow }) {
     const id = `${PRODUCT.id}:${size}:${color}`;
     set((st) => {
       const existing = st.cart.find((l) => l.id === id);
-      const cart = existing ? st.cart.map((l) => (l.id === id ? { ...l, qty: l.qty + 1 } : l)) : [...st.cart, { id, name: PRODUCT.name, price: priceFor(size), qty: 1, variant: { size, color }, emoji: "👕" }];
+      const cart = existing ? st.cart.map((l) => (l.id === id ? { ...l, qty: l.qty + 1 } : l)) : [...st.cart, { id, name: PRODUCT.name, price: priceFor(size), qty: 1, variant: { size, color }, img: "white-tee" }];
       return { ...st, cart, lastAdded: { size, color } };
     });
   }
@@ -46,7 +47,7 @@ export default function Flow({ flow }) {
         {s.view === "pdp" ? (
           <div className="ee-split">
             <div className="ee-row" style={{ alignItems: "flex-start", gap: 24 }}>
-              <div className="ee-product__img" style={{ width: 300, fontSize: 96, flex: "none" }} aria-hidden="true">👕</div>
+              <div className="ee-product__img" style={{ width: 300, fontSize: 96, flex: "none" }} aria-hidden="true"><Pic name="white-tee" /></div>
               <div style={{ flex: 1, minWidth: 260 }}>
                 <div className="ee-small ee-muted">Brand: {PRODUCT.brand}</div>
                 <h1 className="ee-page-title" data-testid="pdp-title">{PRODUCT.name}</h1>

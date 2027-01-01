@@ -3,12 +3,14 @@ import FlxHeader from "./FlxHeader";
 import StreamFooter from "./StreamFooter";
 import { BASE } from "./lib";
 import { ROWS, getTitle, titlesByIds } from "./data";
+import Pic from "@/app/components/Pic";
 
 function Tile({ t, rank }) {
   return (
     <Link href={`${BASE}/title/${t.id}`} className="flx-ranked">
       {rank && <span className="flx-rank-num">{rank}</span>}
-      <div className="flx-tile" style={{ background: `linear-gradient(135deg, ${t.c}, #000)` }}>
+      <div className="flx-tile" style={{ background: t.c }}>
+        <Pic name={t.img} />
         {t.tag && <span className="flx-tile__tag">{t.tag}</span>}
         <span className="flx-tile__title">{t.title}</span>
       </div>
@@ -17,17 +19,17 @@ function Tile({ t, rank }) {
 }
 
 export default function StreamHome() {
-  const hero = getTitle("suits");
+  const hero = getTitle("spiderman");
   return (
     <>
       <FlxHeader />
 
       <section className="flx-hero">
-        <div className="flx-hero__bg" style={{ background: `linear-gradient(135deg, ${hero.c}, #000)` }} />
+        <div className="flx-hero__bg" style={{ background: hero.c }}><Pic name={hero.img} /></div>
         <div className="flx-hero__inner">
           <h1>{hero.title}</h1>
           <div className="flx-hero__meta">
-            Series · {hero.genre} · {hero.year} · {hero.seasons} Seasons · {hero.rating}
+            Film · {hero.genre} · {hero.year} · {hero.rating}
           </div>
           <p>{hero.desc}</p>
           <div className="flx-hero__btns">

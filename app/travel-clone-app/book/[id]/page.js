@@ -4,6 +4,7 @@ import TrvHeader from "../../TrvHeader";
 import TrvFooter from "../../TrvFooter";
 import { BASE, inr } from "../../lib";
 import { getListing } from "../../data";
+import Pic from "@/app/components/Pic";
 
 export default async function ConfirmPay({ params }) {
   const { id } = await params;
@@ -41,7 +42,7 @@ export default async function ConfirmPay({ params }) {
 
           <div className="trv-summary">
             <div className="trv-summary__head">
-              <div className="trv-summary__img">{l.emoji}</div>
+              <div className="trv-summary__img"><Pic name={l.img} small /></div>
               <div>
                 <b>{l.title}</b>
                 <div style={{ color: "var(--trv-muted)", fontSize: 13 }}>

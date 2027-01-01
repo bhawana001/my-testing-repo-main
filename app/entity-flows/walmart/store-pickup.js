@@ -6,7 +6,7 @@ const P = findProduct("p-tv-1");
 const CONFIG = {
   nav: ["Departments", "Grocery", "Electronics", "Pickup & delivery"], active: "Electronics",
   title: "Checkout",
-  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 1, emoji: "📺" }],
+  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 1, img: "television" }],
   shippingOptions: [{ id: "std", label: "Shipping", price: 9.99, eta: "Fri, Sep 18" }],
   pickup: {
     stores: [

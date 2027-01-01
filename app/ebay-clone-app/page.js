@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Shell, TopBar, Page, Card, Btn, Badge, Row, Input, Field, Banner, Empty, useToast } from "../clones/kit/ui";
 import { BRAND, BASE, BUYER, useStore, money, minBid } from "./shared";
+import Pic from "@/app/components/Pic";
 
 export default function Browse() {
   const [s, update] = useStore();
@@ -72,7 +73,7 @@ export default function Browse() {
           <Btn variant="ghost" onClick={() => { setOpen(null); setErr(""); }} data-testid="back">← Back to listings</Btn>
           <div className="ck-split">
             <Card testId="listing-detail">
-              <div className="ck-thumb" style={{ fontSize: 92 }} aria-hidden="true">{listing.emoji}</div>
+              <div className="ck-thumb ck-thumb--lg" aria-hidden="true"><Pic name={listing.img} /></div>
               <h2 data-testid="listing-title">{listing.title}</h2>
               <div className="ck-muted">{listing.condition} · seller {listing.seller} · {listing.watchers} watching</div>
               {isAuction ? (
@@ -151,7 +152,7 @@ export default function Browse() {
           <div className="ck-grid ck-grid--3" data-testid="listings">
             {s.listings.map((l, i) => (
               <Card key={l.id} testId={`listing-${l.id}`}>
-                <div className="ck-thumb" aria-hidden="true">{l.emoji}</div>
+                <div className="ck-thumb" aria-hidden="true"><Pic name={l.img} /></div>
                 <button className="ck-btn ck-btn--ghost" style={{ padding: 0, fontWeight: 700, textAlign: "left" }}
                         onClick={() => { setOpen(l.id); setErr(""); }} data-testid={`open-${i}`}>{l.title}</button>
                 <div className="ck-muted">{l.condition}</div>

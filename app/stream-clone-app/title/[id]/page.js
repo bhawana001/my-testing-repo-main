@@ -4,6 +4,7 @@ import FlxHeader from "../../FlxHeader";
 import StreamFooter from "../../StreamFooter";
 import { BASE } from "../../lib";
 import { getTitle } from "../../data";
+import Pic from "@/app/components/Pic";
 
 export default async function TitleDetail({ params }) {
   const { id } = await params;
@@ -14,7 +15,7 @@ export default async function TitleDetail({ params }) {
     <>
       <FlxHeader />
       <section className="flx-detail-hero">
-        <div className="flx-detail-hero__bg" style={{ background: `linear-gradient(135deg, ${t.c}, #000)` }} />
+        <div className="flx-detail-hero__bg" style={{ background: t.c }}><Pic name={t.img} /></div>
       </section>
       <div className="flx-detail__body">
         <h1 style={{ fontSize: 44 }}>{t.title}</h1>

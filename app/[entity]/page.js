@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getEntityByRoute, getFlowsForEntity, PATTERN_LABELS, skinText } from "@/lib/registry";
 import { hasFlow } from "@/lib/flow-loaders";
+import Pic from "@/app/components/Pic";
+import { ENTITY_IMAGES } from "@/lib/entity-images";
 
 export async function generateMetadata({ params }) {
   const { entity } = await params;
@@ -24,7 +26,7 @@ export default async function EntityLanding({ params }) {
             <Link href="/">Real Evals</Link> / Entity Evals / {ent.industry}
           </div>
           <h1 className="ee-page-title" style={{ marginTop: 6 }}>
-            {ent.icon} {ent.skin}
+            <Pic name={ENTITY_IMAGES[ent.slug]} inline /> {ent.skin}
           </h1>
           <p className="ee-page-sub">
             {ent.tagline} · fictional test app · {flows.length} flows · {live} live

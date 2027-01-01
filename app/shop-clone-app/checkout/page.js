@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import Pic from "@/app/components/Pic";
 import { PRODUCTS } from "../data";
 import { BASE, usd } from "../lib";
 
@@ -194,7 +195,7 @@ export default function CheckoutPage() {
           {items.map((i) => (
             <div className="pay-row" key={i.id}>
               <span>
-                {i.emoji} {i.title} × {i.qty}
+                <Pic name={i.img} inline /> {i.title} × {i.qty}
               </span>
               <span>{usd(i.price * i.qty)}</span>
             </div>

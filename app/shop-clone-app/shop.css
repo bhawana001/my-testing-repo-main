@@ -1617,3 +1617,10 @@
   .amz .ord-card-head { gap: 16px; }
   .amz .ord-card-id { margin-left: 0; text-align: left; }
 }
+
+/* Photo slots */
+.amz .modal-img-container, .amz .pdp-gallery, .amz .srp-thumb { overflow: hidden; }
+.amz .modal-img-container { height: 340px; }
+.amz .pdp-gallery img.pic.pic { object-fit: contain; }
+.amz .ord-item-img { height: 70px; border-radius: 6px; overflow: hidden; }
+.amz .grid-item { min-width: 0; }

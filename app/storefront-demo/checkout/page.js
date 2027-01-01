@@ -9,7 +9,7 @@ import { Shell, TopBar, Page, Card, Btn, Field, Input, Select, Row, Check, Badge
 import { BRAND, BASE, THEMES, DISCOUNTS, PRODUCTS, useStore, money, totals, nextOrderId } from "../shared";
 
 const STEPS = ["Contact", "Shipping", "Payment"];
-const GIFT_WRAP = { id: "p_wrap", title: "Gift wrapping", price: 4.5, emoji: "🎁" };
+const GIFT_WRAP = { id: "p_wrap", title: "Gift wrapping", price: 4.5, img: "gift" };
 
 export default function CheckoutPage() {
   const [s, update] = useStore();

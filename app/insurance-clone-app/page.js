@@ -6,22 +6,23 @@ import { useRouter } from "next/navigation";
 import InsHeader from "./InsHeader";
 import InsFooter from "./InsFooter";
 import { BASE } from "./lib";
+import Pic from "@/app/components/Pic";
 
 const POPULAR = [
-  { key: "auto", label: "Auto", ic: "🚗" },
-  { key: "homeowners", label: "Homeowners", ic: "🏠" },
-  { key: "renters", label: "Renters", ic: "🏢" },
-  { key: "motorcycle", label: "Motorcycle/ Off-Road", ic: "🏍️" },
-  { key: "boat", label: "Boat", ic: "⛵" },
-  { key: "commercial", label: "Commercial Auto/Business", ic: "🚚" },
+  { key: "auto", label: "Auto", img: "car" },
+  { key: "homeowners", label: "Homeowners", img: "house" },
+  { key: "renters", label: "Renters", img: "apartment-block" },
+  { key: "motorcycle", label: "Motorcycle/ Off-Road", img: "motorcycle" },
+  { key: "boat", label: "Boat", img: "boat" },
+  { key: "commercial", label: "Commercial Auto/Business", img: "truck" },
 ];
 const ADDITIONAL = [
-  { key: "life", label: "Life", ic: "❤️" },
-  { key: "umbrella", label: "Umbrella", ic: "☂️" },
-  { key: "travel", label: "Travel", ic: "🧳" },
-  { key: "pet", label: "Pet", ic: "🐾" },
-  { key: "jewelry", label: "Jewelry", ic: "💍" },
-  { key: "flood", label: "Flood", ic: "🌊" },
+  { key: "life", label: "Life", img: "family-sunset" },
+  { key: "umbrella", label: "Umbrella", img: "umbrella" },
+  { key: "travel", label: "Travel", img: "passport" },
+  { key: "pet", label: "Pet", img: "dogs" },
+  { key: "jewelry", label: "Jewelry", img: "ring" },
+  { key: "flood", label: "Flood", img: "flood" },
 ];
 const ACCESS = [
   { label: "Log In to Your Policy", href: `${BASE}/login` },
@@ -30,10 +31,10 @@ const ACCESS = [
   { label: "Request Roadside Assistance", href: `${BASE}/claim` },
 ];
 const NEEDS = [
-  { h: "Vehicle Insurance", p: "Whether you're on the road, the trail, or the water we're here to help you get the insurance you need.", ic: "🚗", href: `${BASE}/auto` },
-  { h: "Property Insurance", p: "We can help with insurance for your home and belongings whether you own or rent.", ic: "🏠", href: `${BASE}/auto` },
-  { h: "Business Insurance", p: "Business insurance can be tricky. Finding the right protection doesn't have to be.", ic: "🏢", href: `${BASE}/auto` },
-  { h: "Additional Insurance", p: "Protect more of what you love — life, umbrella, travel, overseas, pet, and more.", ic: "🛡️", href: `${BASE}/auto` },
+  { h: "Vehicle Insurance", p: "Whether you're on the road, the trail, or the water we're here to help you get the insurance you need.", img: "car-rear", href: `${BASE}/auto` },
+  { h: "Property Insurance", p: "We can help with insurance for your home and belongings whether you own or rent.", img: "house", href: `${BASE}/auto` },
+  { h: "Business Insurance", p: "Business insurance can be tricky. Finding the right protection doesn't have to be.", img: "office-towers", href: `${BASE}/auto` },
+  { h: "Additional Insurance", p: "Protect more of what you love — life, umbrella, travel, overseas, pet, and more.", img: "family", href: `${BASE}/auto` },
 ];
 
 export default function InsuranceHome() {
@@ -90,7 +91,7 @@ export default function InsuranceHome() {
                   role="button"
                   tabIndex={0}
                 >
-                  <div className="ic">{t.ic}</div>
+                  <div className="ic"><Pic name={t.img} small /></div>
                   <span>{t.label}</span>
                 </div>
               ))}
@@ -101,7 +102,7 @@ export default function InsuranceHome() {
 
       <div className="ins-container">
         <div className="ins-access">
-          <div className="ins-access__photo">🧑‍🔧</div>
+          <div className="ins-access__photo"><Pic name="engine" /></div>
           <div>
             <h3>Get Instant Access to Claims and Your Policy</h3>
             <div className="ins-linklist">
@@ -121,7 +122,7 @@ export default function InsuranceHome() {
           <div className="ins-cards2">
             {NEEDS.map((n) => (
               <div className="ins-needcard" key={n.h}>
-                <div className="ins-needcard__img">{n.ic}</div>
+                <div className="ins-needcard__img"><Pic name={n.img} /></div>
                 <div className="ins-needcard__body">
                   <h4>{n.h}</h4>
                   <p>{n.p}</p>
@@ -161,7 +162,7 @@ export default function InsuranceHome() {
             </ul>
             <button className="ins-btn ins-btn--primary">Download Now</button>
           </div>
-          <div className="ins-phone">📱</div>
+          <div className="ins-phone"><Pic name="smartphone" /></div>
         </div>
       </div>
 

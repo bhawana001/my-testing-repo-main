@@ -35,3 +35,5 @@
   .evals .ee-home__pat { display: none; }
   .evals .ee-home__ent-head { flex-wrap: wrap; }
 }
+
+.evals .ee-home__ic { overflow: hidden; }

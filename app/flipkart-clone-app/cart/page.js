@@ -6,6 +6,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Shell, TopBar, Page, Card, Btn, Row, Badge, Empty, Field, Select, Radio, Modal } from "../../clones/kit/ui";
 import { BRAND, BASE, EXCHANGE_MODELS, CONDITIONS, useStore, money, cartTotals, findProduct } from "../shared";
+import Pic from "@/app/components/Pic";
 
 export default function CartPage() {
   const [s, update] = useStore();
@@ -45,7 +46,7 @@ export default function CartPage() {
                 {s.cart.map((l, i) => (
                   <div key={i} className="ck-row" data-testid={`line-${i}`}>
                     <span>
-                      <span aria-hidden="true">{l.emoji}</span> <strong>{l.title}</strong>
+                      <Pic name={l.img} inline /> <strong>{l.title}</strong>
                       {l.variant && <span className="ck-muted"> — {l.variant}</span>}
                       <br />
                       <Btn variant="ghost" size="sm" data-testid={`remove-${i}`}

@@ -6,7 +6,7 @@ const P = findProduct("p-mug-1");
 const CONFIG = {
   nav: ["Catalog", "Home", "Sale"], active: "Sale", light: true,
   title: "Checkout", coupons: true,
-  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 2, emoji: "☕" }, { id: "p-print-1", name: "Botanical Art Print A3", price: 35, qty: 1, emoji: "🖼️" }],
+  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 2, img: "ceramic-cups" }, { id: "p-print-1", name: "Botanical Art Print A3", price: 35, qty: 1, img: "framed-prints" }],
   shippingOptions: [{ id: "std", label: "Standard shipping", price: 6.0, eta: "3–5 business days" }],
   taxRate: 0, orderPrefix: "SF",
   labels: { discount: "Discount", total: "Total" },

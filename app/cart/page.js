@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Pic from "@/app/components/Pic";
 
 const PRICE = 24;
 
@@ -88,7 +89,7 @@ export default function CartDemo() {
       <section className="product">
         <div className="product__card">
           <div className="product__media" aria-hidden="true">
-            <span className="product__mug">☕</span>
+            <Pic name="ceramic-cups" />
           </div>
 
           <div className="product__info">

@@ -22,17 +22,17 @@ export const CONDITIONS = ["New", "Open box", "Used — excellent", "Used — go
 
 const SEED = {
   listings: [
-    { id: "lst_cam", title: "Vintage Rangefinder Camera 35mm", format: "auction", emoji: "📷",
+    { id: "lst_cam", title: "Vintage Rangefinder Camera 35mm", format: "auction", img: "film-camera",
       currentBid: 82.0, bidIncrement: 2.5, bidCount: 7, highBidder: "m_torres", endsIn: "2d 04h",
       condition: "Used — excellent", seller: "retro_optics", shipping: 9.4, watchers: 31 },
-    { id: "lst_watch", title: "Automatic Dive Watch 200m", format: "auction", emoji: "⌚",
+    { id: "lst_watch", title: "Automatic Dive Watch 200m", format: "auction", img: "dive-watch",
       currentBid: 145.0, bidIncrement: 5.0, bidCount: 12, highBidder: "j_okafor", endsIn: "6h 12m",
       condition: "Used — good", seller: "timepiece_hut", shipping: 6.0, watchers: 88 },
-    { id: "lst_head", title: "Studio Monitor Headphones", format: "bin", emoji: "🎧",
+    { id: "lst_head", title: "Studio Monitor Headphones", format: "bin", img: "headphones",
       price: 129.99, condition: "New", seller: "audio_supply", shipping: 0, bestOffer: true, watchers: 14 },
-    { id: "lst_lens", title: "50mm f/1.8 Prime Lens", format: "bin", emoji: "🔭",
+    { id: "lst_lens", title: "50mm f/1.8 Prime Lens", format: "bin", img: "camera-lens",
       price: 219.0, condition: "Open box", seller: "retro_optics", shipping: 7.5, bestOffer: true, watchers: 42 },
-    { id: "lst_deck", title: "Skate Deck — Limited Run", format: "bin", emoji: "🛹",
+    { id: "lst_deck", title: "Skate Deck — Limited Run", format: "bin", img: "skateboard",
       price: 74.5, condition: "New", seller: "board_lab", shipping: 5.0, bestOffer: false, watchers: 9 },
   ],
   bids: [],

@@ -17,8 +17,8 @@ function Detail({ l }) {
 const CONFIG = {
   nav: ["Stores", "Orders"], active: "Stores", light: true, title: "Your cart · Green Grocer",
   seedCart: [
-    { id: "p-straw", name: "Organic Strawberries 1 lb", price: 5.99, qty: 1, emoji: "🍓", risk: true, replacement: "best" },
-    { id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 1, emoji: "🥛", replacement: "best" },
+    { id: "p-straw", name: "Organic Strawberries 1 lb", price: 5.99, qty: 1, img: "strawberries", risk: true, replacement: "best" },
+    { id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 1, img: "milk", replacement: "best" },
   ],
   shippingOptions: [{ id: "del", label: "Delivery", price: 3.99, eta: "Today, 4–6 PM" }], taxRate: 0, orderPrefix: "IC",
   primaryStyle: { background: "#0aad0a", color: "#fff", borderRadius: 999 }, payment: { methods: ["card"], allow3ds: false },

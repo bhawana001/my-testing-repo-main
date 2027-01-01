@@ -145,3 +145,7 @@
 .ins .ins-policy__table td { padding: 10px 0; border-bottom: 1px solid var(--ins-border); }
 .ins .ins-policy__table td:first-child { color: var(--ins-muted); width: 42%; }
 .ins .ins-policy__table tr:last-child td { border-bottom: none; }
+
+/* Photo slots */
+.ins .ins-prod .ic { width: 52px; height: 52px; margin: 0 auto; border-radius: 50%; overflow: hidden; }
+.ins .ins-access__photo, .ins .ins-needcard__img, .ins .ins-phone { overflow: hidden; }

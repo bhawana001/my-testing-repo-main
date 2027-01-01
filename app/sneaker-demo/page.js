@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Shell, TopBar, Page, Card, Btn, Badge, Row, Modal, Field, Input, Banner, useToast } from "../clones/kit/ui";
 import { BRAND, BASE, PRODUCTS, SIZE_CHART, MEMBER, useStore, money, findProduct } from "./shared";
+import Pic from "@/app/components/Pic";
 
 export default function Storefront() {
   const [s, update] = useStore();
@@ -35,7 +36,7 @@ export default function Storefront() {
     setErr("");
     update((st) => {
       st.cart.push({ id: product.id, title: product.title, price: product.price, size, qty: 1,
-                     emoji: product.emoji, colorway: product.colorway });
+                     img: product.img, colorway: product.colorway });
       return st;
     });
     showToast(`Added US ${size}`);
@@ -54,7 +55,7 @@ export default function Storefront() {
           <Btn variant="ghost" onClick={() => { setOpen(null); setErr(""); setSize(""); }} data-testid="back">← Back</Btn>
           <div className="ck-split">
             <Card testId="product-detail">
-              <div className="ck-thumb" style={{ fontSize: 110 }} aria-hidden="true">{product.emoji}</div>
+              <div className="ck-thumb ck-thumb--lg" aria-hidden="true"><Pic name={product.img} /></div>
               <h2 data-testid="product-title">{product.title}</h2>
               <div className="ck-muted">{product.category} · {product.colorway}</div>
               <div style={{ fontSize: 22, fontWeight: 700, margin: "8px 0" }} data-testid="product-price">{money(product.price)}</div>
@@ -144,7 +145,7 @@ export default function Storefront() {
         <div className="ck-grid ck-grid--3" data-testid="product-grid">
           {PRODUCTS.map((p, i) => (
             <Card key={p.id} testId={`product-${p.id}`}>
-              <div className="ck-thumb" aria-hidden="true">{p.emoji}</div>
+              <div className="ck-thumb" aria-hidden="true"><Pic name={p.img} /></div>
               <button className="ck-btn ck-btn--ghost" style={{ padding: 0, fontWeight: 700, textAlign: "left" }}
                       onClick={() => setOpen(p.id)} data-testid={`open-${i}`}>{p.title}</button>
               <div className="ck-muted">{p.category} · {p.colorway}</div>

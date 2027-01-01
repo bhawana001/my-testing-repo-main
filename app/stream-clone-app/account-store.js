@@ -22,9 +22,9 @@ export const EPISODES = [
 const SEED = {
   membership: { status: "none", planId: null, startedAt: null, endsOn: null, card: null },
   profiles: [
-    { id: "pf_priya", name: "Priya", kids: false, pin: null, avatar: "🟣" },
-    { id: "pf_marco", name: "Marco", kids: false, pin: "4821", avatar: "🔵" },
-    { id: "pf_kids", name: "Kids", kids: true, pin: null, avatar: "🟡" },
+    { id: "pf_priya", name: "Priya", kids: false, pin: null, img: "mountains" },
+    { id: "pf_marco", name: "Marco", kids: false, pin: "4821", img: "car" },
+    { id: "pf_kids", name: "Kids", kids: true, pin: null, img: "teddy-face" },
   ],
   activeProfile: "pf_priya",
   progress: {

@@ -9,7 +9,7 @@ const OLD_PHONES = [{ id: "none", label: "No exchange", value: 0 }, { id: "nova-
 const CONFIG = {
   nav: ["Mobiles", "Electronics", "Fashion", "Grocery"], active: "Mobiles", light: true, currency: "INR",
   title: "My Cart",
-  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 1, emoji: "📱", exchange: 0, exchangeId: "none" }],
+  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 1, img: "smartphone", exchange: 0, exchangeId: "none" }],
   shippingOptions: [{ id: "std", label: "Standard delivery", price: 40, eta: "Thu, 17 Sep" }],
   taxRate: 0, orderPrefix: "OD", primaryStyle: { background: "#fb641b", color: "#fff", borderRadius: 4 },
   labels: { subtotal: "Price (1 item)", shipping: "Delivery charges", total: "Total amount", proceed: "Place order" },

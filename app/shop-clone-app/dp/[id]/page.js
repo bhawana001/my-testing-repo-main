@@ -13,6 +13,7 @@ import { findProduct, variantPrice, defaultSelection } from "../../data";
 import { BASE, usd } from "../../lib";
 import { addLine } from "../../cart";
 import { useAccount, placeOrder } from "../../store";
+import Pic from "@/app/components/Pic";
 
 function Stars({ n }) {
   return <span className="pdp-stars">{"★".repeat(Math.floor(n))}{"☆".repeat(5 - Math.floor(n))}</span>;
@@ -51,7 +52,7 @@ export default function ProductPage({ params }) {
   }
 
   function handleAdd() {
-    addLine({ id: product.id, title: product.title, emoji: product.emoji, price, qty, variant: label });
+    addLine({ id: product.id, title: product.title, img: product.img, price, qty, variant: label });
     setAdded({ qty, label, price });
   }
 
@@ -77,7 +78,7 @@ export default function ProductPage({ params }) {
       </nav>
 
       <div className="pdp">
-        <div className="pdp-gallery" aria-hidden="true">{product.emoji}</div>
+        <div className="pdp-gallery" aria-hidden="true"><Pic name={product.img} /></div>
 
         <div className="pdp-info">
           <h1 className="pdp-title" data-testid="pdp-title">{product.title}</h1>

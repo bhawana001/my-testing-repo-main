@@ -4,6 +4,7 @@ import StoreCheckout from "@/app/components/engines/Store";
 import { Card, Btn, Modal, Chips, Alert } from "@/app/components/eval/ui";
 import { findProduct } from "@/lib/seed/products";
 import { money } from "@/lib/seed";
+import Pic from "@/app/components/Pic";
 
 const P = findProduct("p-shoe-1");
 const GUIDE = [["US 7", "UK 6", "EU 40", "25 cm"], ["US 8", "UK 7", "EU 41", "26 cm"], ["US 9", "UK 8", "EU 42.5", "27 cm"], ["US 10", "UK 9", "EU 44", "28 cm"], ["US 11", "UK 10", "EU 45", "29 cm"]];
@@ -11,11 +12,11 @@ function Pdp({ s, set }) {
   const [size, setSize] = useState(null); const [open, setOpen] = useState(false); const [err, setErr] = useState(null);
   function add() {
     if (!size) { setErr("Please select a size."); return; }
-    set({ ...s, cart: [{ id: P.id + ":" + size, name: P.name, price: P.price, qty: 1, emoji: "👟", variant: { size, color: "Black" } }], view: "cart" });
+    set({ ...s, cart: [{ id: P.id + ":" + size, name: P.name, price: P.price, qty: 1, img: "sneaker-street", variant: { size, color: "Black" } }], view: "cart" });
   }
   return (
     <div className="ee-split">
-      <div className="ee-product__img" style={{ fontSize: 120, maxWidth: 520 }} aria-hidden="true">👟</div>
+      <div className="ee-product__img" style={{ fontSize: 120, maxWidth: 520 }} aria-hidden="true"><Pic name="sneaker-street" /></div>
       <div className="ee-stack">
         <div className="ee-small ee-muted">Men's Road Running Shoes</div>
         <h1 className="ee-page-title">{P.name}</h1>

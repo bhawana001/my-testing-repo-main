@@ -7,6 +7,8 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { ENTITIES, FLOWS, INDUSTRIES, PATTERN_LABELS } from "@/lib/registry";
 import CLONE_MAP from "@/lib/clone-map.json";
+import Pic from "@/app/components/Pic";
+import { ENTITY_IMAGES } from "@/lib/entity-images";
 
 const appOf = (e) => CLONE_MAP.entities[e.slug];
 const pathOf = (f) => CLONE_MAP.flows[`${f.entitySlug}/${f.slug}`];
@@ -69,7 +71,7 @@ export default function EntityEvals() {
           return (
             <article key={e.slug} className="ee-home__ent" data-entity={e.slug}>
               <div className="ee-home__ent-head">
-                <span className="ee-home__ic" aria-hidden="true">{e.icon}</span>
+                <span className="ee-home__ic" aria-hidden="true"><Pic name={ENTITY_IMAGES[e.slug]} small /></span>
                 <div className="ee-home__ent-meta">
                   <Link href={app.app} className="ee-home__ent-name">{app.brand}</Link>
                   <span className="ee-home__ent-sub">

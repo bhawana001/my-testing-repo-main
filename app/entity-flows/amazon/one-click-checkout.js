@@ -7,7 +7,7 @@ const CONFIG = {
   nav: ["Today's Deals", "Electronics", "Fashion", "Home"], active: "Electronics",
   title: "Buy now with 1-Click",
   labels: { cart: "Your item", proceed: "Buy now", oneClick: "Place your order (1-Click)", subtotal: "Item" },
-  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 1, emoji: "🎧", variant: { color: "Black" } }],
+  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 1, img: "headphones", variant: { color: "Black" } }],
   readonlyCart: true, oneClick: true, orderPrefix: "112", eta: "Tuesday, September 15, 2026",
   primaryStyle: { background: "#ffd814", color: "#0f1111" },
   extras: {

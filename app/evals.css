@@ -84,3 +84,5 @@
 @media (max-width: 520px) {
   .evals .e-grid { grid-template-columns: 1fr; }
 }
+
+.evals .e-card__ic { display: block; height: 130px; border-radius: 12px; overflow: hidden; }

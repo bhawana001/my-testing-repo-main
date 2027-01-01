@@ -5,6 +5,7 @@ import Link from "next/link";
 import TelHeader from "../TelHeader";
 import TelFooter from "../TelFooter";
 import { BASE } from "../lib";
+import Pic from "@/app/components/Pic";
 
 export default function BillPayment() {
   const [account, setAccount] = useState("");
@@ -53,7 +54,7 @@ export default function BillPayment() {
             </div>
             <h1>Online Wi-Fi Bill Payment</h1>
             <p style={{ marginTop: 16 }}>Let&apos;s get your payment done!</p>
-            <div style={{ fontSize: 60, marginTop: 20 }}>🧾</div>
+            <div style={{ height: 200, maxWidth: 320, marginTop: 20, borderRadius: 12, overflow: "hidden" }}><Pic name="tax-forms" /></div>
           </div>
 
           <div className="tel-billpage__panel">

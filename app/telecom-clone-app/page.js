@@ -6,17 +6,18 @@ import { useRouter } from "next/navigation";
 import TelHeader from "./TelHeader";
 import TelFooter from "./TelFooter";
 import { BASE } from "./lib";
+import Pic from "@/app/components/Pic";
 
 const CONNECT = [
-  { ic: "📶", l: "Wi-Fi" }, { ic: "📱", l: "Postpaid" }, { ic: "💳", l: "Financial Services" },
-  { ic: "🔋", l: "Prepaid" }, { ic: "📺", l: "IPTV" }, { ic: "🎁", l: "Refer & Earn" },
-  { ic: "🖤", l: "AirWave Black" }, { ic: "🛰️", l: "DTH" },
+  { img: "router", l: "Wi-Fi" }, { img: "smartphone", l: "Postpaid" }, { img: "online-payment", l: "Financial Services" },
+  { img: "phone-and-laptop", l: "Prepaid" }, { img: "television", l: "IPTV" }, { img: "gift", l: "Refer & Earn" },
+  { img: "smartphone-dark", l: "AirWave Black" }, { img: "satellite-dish", l: "DTH" },
 ];
 const RECHARGE_TABS = ["Prepaid", "Postpaid", "DTH", "Wi-Fi", "AirWave Black"];
 const PLANS = [
-  { ey: "Fiber", h: "Enjoy unlimited wi-fi at ₹999", p: "Up to 100 Mbps speed, unlimited calls & OTT apps", ic: "📡" },
-  { ey: "Postpaid Advantage", h: "Faster speeds, just for you", p: "Experience faster speeds with unlimited data at just ₹449", ic: "🚀" },
-  { ey: "Prepaid", h: "Enjoy high-speed, seamless network", p: "Home delivery of SIM & Quick activation", ic: "🔒" },
+  { ey: "Fiber", h: "Enjoy unlimited wi-fi at ₹999", p: "Up to 100 Mbps speed, unlimited calls & OTT apps", img: "router" },
+  { ey: "Postpaid Advantage", h: "Faster speeds, just for you", p: "Experience faster speeds with unlimited data at just ₹449", img: "phone-and-laptop" },
+  { ey: "Prepaid", h: "Enjoy high-speed, seamless network", p: "Home delivery of SIM & Quick activation", img: "smartphone-dark" },
 ];
 
 export default function TelecomHome() {
@@ -60,7 +61,7 @@ export default function TelecomHome() {
           <div className="tel-icons">
             {CONNECT.map((c) => (
               <div className="tel-icon" key={c.l}>
-                <div className="circle">{c.ic}</div>
+                <div className="circle"><Pic name={c.img} small /></div>
                 {c.l}
               </div>
             ))}
@@ -107,7 +108,7 @@ export default function TelecomHome() {
           <div className="tel-cards">
             {PLANS.map((p) => (
               <div className="tel-plancard" key={p.h}>
-                <div className="tel-plancard__img">{p.ic}</div>
+                <div className="tel-plancard__img"><Pic name={p.img} /></div>
                 <div className="tel-plancard__body">
                   <div className="ey">{p.ey}</div>
                   <h4>{p.h}</h4>
@@ -151,7 +152,7 @@ export default function TelecomHome() {
               ))}
             </div>
             <div className="tel-wizard__col tel-wizard__result">
-              <div style={{ fontSize: 40 }}>📶</div>
+              <div style={{ height: 90, borderRadius: 8, overflow: "hidden", marginBottom: 10 }}><Pic name="router" /></div>
               <p>The best plan for you is</p>
               <div className="big">{bestPlan}</div>
               <p style={{ color: "var(--tel-muted)" }}>Rs. {bestPrice} per month</p>

@@ -4,8 +4,8 @@ import { Card, Btn, Badge } from "@/app/components/eval/ui";
 import { money } from "@/lib/seed";
 
 const HISTORY = [
-  { number: "WM-104466", placed: "September 3, 2026", total: 19.25, lines: [{ id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 2, emoji: "🥛" }, { id: "p-banana-1", name: "Bananas (bunch)", price: 1.29, qty: 1, emoji: "🍌" }, { id: "p-bread-1", name: "Sourdough Loaf", price: 4.99, qty: 2, emoji: "🍞" }] },
-  { number: "WM-103980", placed: "August 21, 2026", total: 449.0, lines: [{ id: "p-tv-1", name: 'Vista 55" 4K TV', price: 449, qty: 1, emoji: "📺" }] },
+  { number: "WM-104466", placed: "September 3, 2026", total: 19.25, lines: [{ id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 2, img: "milk" }, { id: "p-banana-1", name: "Bananas (bunch)", price: 1.29, qty: 1, img: "bananas" }, { id: "p-bread-1", name: "Sourdough Loaf", price: 4.99, qty: 2, img: "bread" }] },
+  { number: "WM-103980", placed: "August 21, 2026", total: 449.0, lines: [{ id: "p-tv-1", name: 'Vista 55" 4K TV', price: 449, qty: 1, img: "television" }] },
 ];
 const CONFIG = {
   nav: ["Departments", "Grocery", "Purchase history"], active: "Purchase history",

@@ -5,6 +5,7 @@ import { getEntity } from "@/lib/registry";
 import { Topbar } from "@/app/components/eval/SkinChrome";
 import { Card, Input, Btn, Check, RadioCard, Badge, Chips } from "@/app/components/eval/ui";
 import { money } from "@/lib/seed";
+import Pic from "@/app/components/Pic";
 
 const SHOES = [
   { id: "r1", name: "Stride Runner 3", brand: "Stride", price: 2499, sizes: ["7", "8", "9", "10"] }, { id: "r2", name: "Velocity Racer", brand: "Velocity", price: 4299, sizes: ["8", "9", "10", "11"] },
@@ -31,7 +32,7 @@ export default function Flow({ flow }) {
               <div className="ee-strong ee-small" style={{ marginTop: 10 }}>Price</div><div className="ee-stack" style={{ gap: 6 }}>{BANDS.map((b) => <RadioCard key={b.id} name="band" value={b.id} checked={s.band === b.id} onChange={(v) => set({ ...s, band: v })} title={b.l} />)}</div>
             </Card>
             <div><div className="ee-small ee-muted" data-testid="fk-count">Showing {res.length} results for “{s.q}”{s.sizes.length ? ` · UK ${s.sizes.join(", ")}` : ""}{band ? ` · ${band.l}` : ""}</div>
-              <div className="ee-grid ee-grid--3" style={{ marginTop: 8 }}>{res.map((x, i) => <Card key={x.id} tight data-testid={`fk-result-${i}`}><div className="ee-product__img" aria-hidden="true">👟</div><button className="ee-link" style={{ color: "var(--ee-text)", textAlign: "left" }} onClick={() => set({ ...s, open: x.id })} data-testid={`fk-open-${i}`}>{x.name}</button><div className="ee-price">{money(x.price, "INR")}</div><div className="ee-tiny ee-muted">Sizes {x.sizes.join(", ")}</div></Card>)}</div></div>
+              <div className="ee-grid ee-grid--3" style={{ marginTop: 8 }}>{res.map((x, i) => <Card key={x.id} tight data-testid={`fk-result-${i}`}><div className="ee-product__img" aria-hidden="true"><Pic name="sneaker-street" /></div><button className="ee-link" style={{ color: "var(--ee-text)", textAlign: "left" }} onClick={() => set({ ...s, open: x.id })} data-testid={`fk-open-${i}`}>{x.name}</button><div className="ee-price">{money(x.price, "INR")}</div><div className="ee-tiny ee-muted">Sizes {x.sizes.join(", ")}</div></Card>)}</div></div>
           </div>
         )}
       </main>

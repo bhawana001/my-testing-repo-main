@@ -9,6 +9,7 @@ import Header from "../../Header";
 import { useAccount, stageIndex, TIMELINE, createReturn, RETURN_REASONS, RETURN_METHODS } from "../../store";
 import { findProduct } from "../../data";
 import { BASE, usd } from "../../lib";
+import Pic from "@/app/components/Pic";
 
 function OrderDetail({ id }) {
   const [account, update] = useAccount();
@@ -117,7 +118,7 @@ function OrderDetail({ id }) {
             const p = findProduct(it.productId);
             return (
               <div className="ord-item" key={it.productId + it.variant}>
-                <div className="ord-item-img" aria-hidden="true">{p ? p.emoji : "📦"}</div>
+                <div className="ord-item-img" aria-hidden="true"><Pic name={p?.img} small /></div>
                 <div>
                   <Link href={`${BASE}/dp/${it.productId}`} className="ord-item-title">{p ? p.title : it.productId}</Link>
                   {it.variant && <div className="ord-muted">{it.variant}</div>}

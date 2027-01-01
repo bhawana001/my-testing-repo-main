@@ -9,6 +9,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import Header from "../Header";
 import { searchProducts, PRICE_BANDS } from "../data";
 import { BASE, usd } from "../lib";
+import Pic from "@/app/components/Pic";
 
 const SORTS = [
   { id: "featured", label: "Featured" },
@@ -126,7 +127,7 @@ function Results() {
             <ol className="srp-list" data-testid="results">
               {results.map((p, i) => (
                 <li key={p.id} className="srp-card" data-testid={`result-${i}`}>
-                  <Link href={`${BASE}/dp/${p.id}`} className="srp-thumb" aria-hidden="true">{p.emoji}</Link>
+                  <Link href={`${BASE}/dp/${p.id}`} className="srp-thumb" aria-hidden="true"><Pic name={p.img} /></Link>
                   <div className="srp-info">
                     <Link href={`${BASE}/dp/${p.id}`} className="srp-title" data-testid={`result-title-${i}`}>{p.title}</Link>
                     <div className="srp-brand">by {p.brand}</div>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import GovHeader from "./GovHeader";
 import GovFooter from "./GovFooter";
 import { BASE } from "./lib";
+import Pic from "@/app/components/Pic";
 
 const HOWDO = ["Check my tax refund", "Get or renew a passport", "Get housing help", "Find unclaimed money"];
 
@@ -46,7 +47,7 @@ export default function GovHome() {
 
       <div className="gov-benefband">
         <div className="gov-benefband__inner">
-          <span style={{ fontSize: 40 }}>🤝</span>
+          <span style={{ width: 72, height: 72, borderRadius: "50%", overflow: "hidden", flex: "none" }}><Pic name="handshake" small /></span>
           <h2>Government benefits and financial assistance</h2>
           <Link href={`${BASE}/report-fraud`} className="gov-btn">
             Find benefits

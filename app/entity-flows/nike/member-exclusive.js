@@ -6,6 +6,7 @@ import { Card, Btn, Badge, Chips, Alert } from "@/app/components/eval/ui";
 import { LoginForm, SEED_SESSION } from "@/app/components/engines/Auth";
 import { money } from "@/lib/seed";
 import { useState } from "react";
+import Pic from "@/app/components/Pic";
 
 const seed = () => ({ auth: { ...SEED_SESSION }, showLogin: false, added: null });
 export default function Flow({ flow }) {
@@ -24,7 +25,7 @@ export default function Flow({ flow }) {
           </div>
         ) : (
           <div className="ee-split">
-            <div className="ee-product__img" style={{ fontSize: 120, maxWidth: 520, filter: member ? "none" : "blur(6px)" }} aria-hidden="true">👟</div>
+            <div className="ee-product__img" style={{ fontSize: 120, maxWidth: 520, filter: member ? "none" : "blur(6px)" }} aria-hidden="true"><Pic name="sneaker-street" /></div>
             <div className="ee-stack" data-testid="member-product">
               <Badge tone="accent">Member Exclusive</Badge>
               <h1 className="ee-page-title">Stride Runner 3 · Member Edition</h1>

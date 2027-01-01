@@ -2,6 +2,9 @@ import Link from "next/link";
 import BankHeader from "../../BankHeader";
 import BankFooter from "../../BankFooter";
 import { BASE, titleize, articleHref } from "../../lib";
+import Pic from "@/app/components/Pic";
+
+const RELATED_IMAGES = ["coin-jar", "bank-facade", "paperwork", "cash"];
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -56,7 +59,7 @@ export default async function ArticlePage({ params }) {
         <section className="b-section">
           <div className="b-container" style={{ maxWidth: 760 }}>
             <div className="b-article__thumb" style={{ height: 240, borderRadius: 14, fontSize: 52 }}>
-              📰
+              <Pic name="newspapers" />
             </div>
 
             <p style={{ marginTop: 26, fontSize: 17 }}>
@@ -100,9 +103,9 @@ export default async function ArticlePage({ params }) {
               Related articles
             </h2>
             <div className="b-articles">
-              {RELATED.map((r) => (
+              {RELATED.map((r, i) => (
                 <Link href={articleHref(r)} className="b-article" key={r}>
-                  <div className="b-article__thumb">📄</div>
+                  <div className="b-article__thumb"><Pic name={RELATED_IMAGES[i % RELATED_IMAGES.length]} /></div>
                   <div className="b-article__body">
                     <span className="b-article__tag">Banking</span>
                     <h3>{r}</h3>

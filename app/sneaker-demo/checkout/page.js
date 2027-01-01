@@ -5,6 +5,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Shell, TopBar, Page, Card, Btn, Row, Badge, Banner, Empty, Modal, Field, Input } from "../../clones/kit/ui";
 import { BRAND, BASE, MEMBER, useStore, money } from "../shared";
+import Pic from "@/app/components/Pic";
 
 export default function CheckoutPage() {
   const [s, update] = useStore();
@@ -80,7 +81,7 @@ export default function CheckoutPage() {
               {s.cart.map((l, i) => (
                 <div key={i} style={{ borderBottom: "1px solid #eee", paddingBottom: 8, marginBottom: 8 }}
                      data-testid={`bag-item-${i}`}>
-                  <Row label={`${l.emoji} ${l.title}`} value={money(l.price * l.qty)} />
+                  <Row label={<><Pic name={l.img} inline /> {l.title}</>} value={money(l.price * l.qty)} />
                   <div className="ck-muted" data-testid={`bag-size-${i}`}>{l.colorway} · Size US {l.size}</div>
                   <Btn variant="ghost" size="sm" data-testid={`remove-${i}`}
                        onClick={() => update((st) => { st.cart.splice(i, 1); return st; })}>Remove</Btn>

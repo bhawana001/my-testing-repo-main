@@ -5,6 +5,7 @@ import { getEntity } from "@/lib/registry";
 import { Topbar } from "@/app/components/eval/SkinChrome";
 import { Card, Input, Btn, Field, Alert, Badge, KV, Textarea, Modal } from "@/app/components/eval/ui";
 import { money } from "@/lib/seed";
+import Pic from "@/app/components/Pic";
 
 const ASK = 240, FLOOR = 150;
 const seed = () => ({ offers: [] });
@@ -28,7 +29,7 @@ export default function Flow({ flow }) {
       <main className="ee-main">
         <div className="ee-split">
           <div className="ee-row" style={{ alignItems: "flex-start", gap: 24 }}>
-            <div className="ee-product__img" style={{ width: 280, fontSize: 90, flex: "none" }} aria-hidden="true">🎛️</div>
+            <div className="ee-product__img" style={{ width: 280, fontSize: 90, flex: "none" }} aria-hidden="true"><Pic name="synth" /></div>
             <div style={{ flex: 1, minWidth: 240 }}>
               <h1 className="ee-page-title">Analog Synthesizer · 37 keys · Boxed</h1>
               <div className="ee-small ee-muted">Condition: Used · Seller synthhaus (100% positive)</div>

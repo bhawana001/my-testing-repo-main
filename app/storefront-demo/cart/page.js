@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { Shell, TopBar, Page, Card, Btn, Row, Empty } from "../../clones/kit/ui";
 import { BRAND, BASE, THEMES, useStore, money, totals } from "../shared";
+import Pic from "@/app/components/Pic";
 
 export default function CartPage() {
   const [s, update] = useStore();
@@ -26,7 +27,7 @@ export default function CartPage() {
               {s.cart.map((l, i) => (
                 <div key={l.id + l.variant} className="ck-row" data-testid={`line-${i}`}>
                   <span>
-                    <span aria-hidden="true">{l.emoji}</span> <strong>{l.title}</strong>
+                    <Pic name={l.img} inline /> <strong>{l.title}</strong>
                     {l.variant && <span className="ck-muted"> — {l.variant}</span>}
                     <br />
                     <input

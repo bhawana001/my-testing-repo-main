@@ -4,33 +4,34 @@ import { useState } from "react";
 import HealthHeader from "./HealthHeader";
 import HealthFooter from "./HealthFooter";
 import ConsultModal from "./ConsultModal";
+import Pic from "@/app/components/Pic";
 
 const CATS = [
-  { icon: "📱", title: "Instant Video Consultation", sub: "Connect within 60 secs", c: "c1" },
-  { icon: "👩‍⚕️", title: "Find Doctors Near You", sub: "Confirmed appointments", c: "c2" },
-  { icon: "🧪", title: "Lab Tests", sub: "Safe and trusted lab tests", c: "c3" },
-  { icon: "🏥", title: "Surgeries", sub: "Safe and trusted surgery centers", c: "c4" },
+  { img: "doctor-phone", title: "Instant Video Consultation", sub: "Connect within 60 secs", c: "c1" },
+  { img: "doctor-a", title: "Find Doctors Near You", sub: "Confirmed appointments", c: "c2" },
+  { img: "lab", title: "Lab Tests", sub: "Safe and trusted lab tests", c: "c3" },
+  { img: "surgery", title: "Surgeries", sub: "Safe and trusted surgery centers", c: "c4" },
 ];
 
 const SPECS = [
-  { icon: "🤰", label: "Period doubts or Pregnancy", symptom: "pregnancy" },
-  { icon: "🧴", label: "Acne, pimple or skin issues", symptom: "acne skin" },
-  { icon: "🛏️", label: "Performance issues in bed", symptom: "performance in bed" },
-  { icon: "🤧", label: "Cold, cough or fever", symptom: "cold cough fever" },
-  { icon: "👶", label: "Child not feeling well", symptom: "child not feeling well" },
-  { icon: "😔", label: "Depression or anxiety", symptom: "depression anxiety" },
+  { img: "pregnancy", label: "Period doubts or Pregnancy", symptom: "pregnancy" },
+  { img: "serum", label: "Acne, pimple or skin issues", symptom: "acne skin" },
+  { img: "bedroom-calm", label: "Performance issues in bed", symptom: "performance in bed" },
+  { img: "tablets", label: "Cold, cough or fever", symptom: "cold cough fever" },
+  { img: "teddy-bear", label: "Child not feeling well", symptom: "child not feeling well" },
+  { img: "stressed", label: "Depression or anxiety", symptom: "depression anxiety" },
 ];
 
 const CLINIC = [
-  { icon: "🦷", h: "Dentist", p: "Teething troubles? Schedule a dental checkup" },
-  { icon: "🤰", h: "Gynecologist/Obstetrician", p: "Explore for women's health, pregnancy and infertility treatments" },
-  { icon: "🥗", h: "Dietitian/Nutrition", p: "Get guidance on eating right, weight management and sports nutrition" },
-  { icon: "🧘", h: "Physiotherapist", p: "Pulled a muscle? Get it treated by a trained physiotherapist" },
+  { img: "dentist", h: "Dentist", p: "Teething troubles? Schedule a dental checkup" },
+  { img: "pregnancy", h: "Gynecologist/Obstetrician", p: "Explore for women's health, pregnancy and infertility treatments" },
+  { img: "salad", h: "Dietitian/Nutrition", p: "Get guidance on eating right, weight management and sports nutrition" },
+  { img: "dumbbells", h: "Physiotherapist", p: "Pulled a muscle? Get it treated by a trained physiotherapist" },
 ];
 
 const ARTICLES = [
-  { icon: "💉", tag: "Coronavirus", title: "12 Coronavirus Myths and Facts That You Should Be Aware Of", by: "Dr. Diana Borgio" },
-  { icon: "🥦", tag: "Vitamins and Supplements", title: "Eating Right to Build Immunity Against Cold and Viral Infections", by: "Dr. Diana Borgio" },
+  { img: "vaccine", tag: "Coronavirus", title: "12 Coronavirus Myths and Facts That You Should Be Aware Of", by: "Dr. Diana Borgio" },
+  { img: "broccoli", tag: "Vitamins and Supplements", title: "Eating Right to Build Immunity Against Cold and Viral Infections", by: "Dr. Diana Borgio" },
 ];
 
 export default function HealthHome() {
@@ -69,7 +70,7 @@ export default function HealthHome() {
                 role="button"
                 tabIndex={0}
               >
-                <div className={"h-cat__img " + c.c}>{c.icon}</div>
+                <div className={"h-cat__img " + c.c}><Pic name={c.img} /></div>
                 <div className="h-cat__body">
                   <h3>{c.title}</h3>
                   <p>{c.sub}</p>
@@ -94,7 +95,7 @@ export default function HealthHome() {
             <div className="h-specs">
               {SPECS.map((s) => (
                 <div className="h-spec" key={s.label}>
-                  <div className="h-spec__circle">{s.icon}</div>
+                  <div className="h-spec__circle"><Pic name={s.img} small /></div>
                   <p>{s.label}</p>
                   <button className="h-consult-link" onClick={() => openConsult(s.symptom)}>
                     CONSULT NOW
@@ -113,7 +114,7 @@ export default function HealthHome() {
             <div className="h-clinic">
               {CLINIC.map((c) => (
                 <div key={c.h} role="button" tabIndex={0} onClick={() => openConsult(c.h)}>
-                  <div className="h-clinic__img">{c.icon}</div>
+                  <div className="h-clinic__img"><Pic name={c.img} /></div>
                   <h4>{c.h}</h4>
                   <p>{c.p}</p>
                 </div>
@@ -136,7 +137,7 @@ export default function HealthHome() {
               </div>
               {ARTICLES.map((a) => (
                 <div className="h-article" key={a.title}>
-                  <div className="h-article__img">{a.icon}</div>
+                  <div className="h-article__img"><Pic name={a.img} /></div>
                   <div className="h-article__tag">{a.tag}</div>
                   <h4>{a.title}</h4>
                   <small>{a.by}</small>
@@ -155,7 +156,7 @@ export default function HealthHome() {
               booking appointment via telephone.. Thanks Practo for making it simple.
             </p>
             <span className="h-testi__who">
-              <span className="h-avatar">👤</span> Jyothi Bhatia
+              <span className="h-avatar">J</span> Jyothi Bhatia
             </span>
           </div>
         </section>
@@ -164,7 +165,7 @@ export default function HealthHome() {
         <section className="h-download">
           <div className="h-container h-wide">
             <div className="h-download__grid">
-              <div className="h-phone">📱</div>
+              <div className="h-phone"><Pic name="smartphone" /></div>
               <div>
                 <h2>Download the Practo app</h2>
                 <p>

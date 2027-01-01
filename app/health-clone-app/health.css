@@ -771,3 +771,6 @@
   background: #fff;
   color: #fff;
 }
+
+/* Photo slots */
+.health .h-cat__img, .health .h-spec__circle, .health .h-clinic__img, .health .h-article__img, .health .h-phone, .health .h-vhero__img { overflow: hidden; }

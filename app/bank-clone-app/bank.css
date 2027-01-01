@@ -909,3 +909,8 @@
     display: none;
   }
 }
+
+/* Photo slots */
+.bank .b-card__photo { height: 150px; border-radius: 12px; overflow: hidden; margin-bottom: 14px; }
+.bank .b-card__icon, .bank .b-article__thumb { overflow: hidden; }
+.bank .b-quicklink .b-card__icon { flex: none; }

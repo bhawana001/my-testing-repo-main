@@ -3,12 +3,13 @@ import { useFlowState, storageKey } from "@/lib/state";
 import { getEntity } from "@/lib/registry";
 import { BankShell } from "@/app/components/engines/BankShell";
 import { Card, Btn, Badge } from "@/app/components/eval/ui";
+import Pic from "@/app/components/Pic";
 
 const OFFERS = [
-  { id: "o1", merchant: "Bloom & Co. Flowers", deal: "Spend $50 or more, get $10 back", expires: "Oct 31, 2026", emoji: "💐" },
-  { id: "o2", merchant: "Trailhead Outfitters", deal: "Get 10% back on purchases, up to $30", expires: "Nov 15, 2026", emoji: "🎒" },
-  { id: "o3", merchant: "Bean There Coffee", deal: "Spend $20, get $5 back", expires: "Sep 30, 2026", emoji: "☕" },
-  { id: "o4", merchant: "Northwind Travel", deal: "Spend $500, get $75 back", expires: "Dec 31, 2026", emoji: "✈️" },
+  { id: "o1", merchant: "Bloom & Co. Flowers", deal: "Spend $50 or more, get $10 back", expires: "Oct 31, 2026", img: "rose" },
+  { id: "o2", merchant: "Trailhead Outfitters", deal: "Get 10% back on purchases, up to $30", expires: "Nov 15, 2026", img: "backpack" },
+  { id: "o3", merchant: "Bean There Coffee", deal: "Spend $20, get $5 back", expires: "Sep 30, 2026", img: "ceramic-cups" },
+  { id: "o4", merchant: "Northwind Travel", deal: "Spend $500, get $75 back", expires: "Dec 31, 2026", img: "passport" },
 ];
 const seed = () => ({ added: [] });
 export default function Flow({ flow }) {
@@ -24,7 +25,7 @@ export default function Flow({ flow }) {
           return (
             <Card key={o.id} tight data-testid={`offer-${o.id}`}>
               <div className="ee-row" style={{ alignItems: "flex-start" }}>
-                <div className="ee-product__img ee-product__img--sm" aria-hidden="true">{o.emoji}</div>
+                <div className="ee-product__img ee-product__img--sm" aria-hidden="true"><Pic name={o.img} small /></div>
                 <div style={{ flex: 1 }}>
                   <div className="ee-strong">{o.merchant}</div>
                   <div className="ee-small">{o.deal}</div>

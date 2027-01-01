@@ -11,9 +11,9 @@ const CONFIG = {
   nav: ["Stores", "Orders"], active: "Stores", light: true,
   title: "Your carts", showSeller: true,
   seedCart: [
-    { id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 1, emoji: "🥛", seller: "Green Grocer" },
-    { id: "p-banana-1", name: "Bananas (bunch)", price: 1.29, qty: 2, emoji: "🍌", seller: "Green Grocer" },
-    { id: "p-vit", name: "Vitamin D3 1000 IU (90)", price: 9.5, qty: 1, emoji: "💊", seller: "Corner Pharmacy" },
+    { id: "p-milk-1", name: "Organic Whole Milk 1L", price: 3.49, qty: 1, img: "milk", seller: "Green Grocer" },
+    { id: "p-banana-1", name: "Bananas (bunch)", price: 1.29, qty: 2, img: "bananas", seller: "Green Grocer" },
+    { id: "p-vit", name: "Vitamin D3 1000 IU (90)", price: 9.5, qty: 1, img: "tablets", seller: "Corner Pharmacy" },
   ],
   seedExtra: { slotBy: {} },
   taxRate: 0, orderPrefix: "IC", primaryStyle: { background: "#0aad0a", color: "#fff", borderRadius: 999 },

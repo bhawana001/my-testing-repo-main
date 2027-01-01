@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Shell, TopBar, Page, Card, Btn, Badge, Input, Field, Textarea, Empty, useToast } from "../clones/kit/ui";
 import { BRAND, BASE, LISTINGS, SHOPS, findShop, useStore, money } from "./shared";
+import Pic from "@/app/components/Pic";
 
 export default function Marketplace() {
   const [s, update] = useStore();
@@ -41,7 +42,7 @@ export default function Marketplace() {
     setErr("");
     update((st) => {
       st.cart.push({ id: listing.id, title: listing.title, shopId: listing.shopId,
-                     price: listing.price, qty: 1, personalization: text.trim(), emoji: listing.emoji });
+                     price: listing.price, qty: 1, personalization: text.trim(), img: listing.img });
       return st;
     });
     showToast("Added to cart");
@@ -61,7 +62,7 @@ export default function Marketplace() {
           <Btn variant="ghost" onClick={() => { setOpen(null); setErr(""); }} data-testid="back">← Back to search</Btn>
           <div className="ck-split">
             <Card testId="listing">
-              <div className="ck-thumb" style={{ fontSize: 96 }} aria-hidden="true">{listing.emoji}</div>
+              <div className="ck-thumb ck-thumb--lg" aria-hidden="true"><Pic name={listing.img} /></div>
               <h2 data-testid="listing-title">{listing.title}</h2>
               <div className="ck-muted">{shop.name} · {shop.location} · ★ {shop.rating}</div>
               <div style={{ fontSize: 24, fontWeight: 700, margin: "10px 0" }} data-testid="listing-price">{money(listing.price)}</div>
@@ -111,7 +112,7 @@ export default function Marketplace() {
               const shop = findShop(l.shopId);
               return (
                 <Card key={l.id} testId={`listing-${l.id}`}>
-                  <div className="ck-thumb" aria-hidden="true">{l.emoji}</div>
+                  <div className="ck-thumb" aria-hidden="true"><Pic name={l.img} /></div>
                   <button className="ck-btn ck-btn--ghost" style={{ padding: 0, fontWeight: 700, textAlign: "left" }}
                           onClick={() => setOpen(l.id)} data-testid={`open-${i}`}>{l.title}</button>
                   <div className="ck-muted">{shop.name}</div>

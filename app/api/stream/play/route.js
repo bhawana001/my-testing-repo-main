@@ -2,7 +2,7 @@
 // POST /api/stream/play  body: { titleId, videoUrl? }
 // Echoes back a play session; streamUrl is the caller-supplied videoUrl (so you
 // can stream ANY video, e.g. a kane-cli demo recording) or null, in which case
-// the player shows the title card instead of a broken <video>.
+// the player falls back to one of the bundled Kane CLI videos.
 import { TITLES } from "../../../stream-clone-app/data";
 
 export async function POST(request) {

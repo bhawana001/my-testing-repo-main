@@ -4,28 +4,29 @@ import { useState } from "react";
 import HealthHeader from "../HealthHeader";
 import HealthFooter from "../HealthFooter";
 import ConsultModal from "../ConsultModal";
+import Pic from "@/app/components/Pic";
 
 const SPECIALITIES = [
-  { icon: "🤰", h: "Gynaecology", fee: "₹649" },
-  { icon: "🛏️", h: "Sexology", fee: "₹649" },
-  { icon: "🩺", h: "General physician", fee: "₹799" },
-  { icon: "🧴", h: "Dermatology", fee: "₹799" },
-  { icon: "🧠", h: "Psychiatry", fee: "₹799" },
-  { icon: "🍽️", h: "Stomach and digestion", fee: "₹749" },
+  { img: "pregnancy", h: "Gynaecology", fee: "₹649" },
+  { img: "bedroom-calm", h: "Sexology", fee: "₹649" },
+  { img: "stethoscope", h: "General physician", fee: "₹799" },
+  { img: "serum", h: "Dermatology", fee: "₹799" },
+  { img: "brain-model", h: "Psychiatry", fee: "₹799" },
+  { img: "healthy-bowl", h: "Stomach and digestion", fee: "₹749" },
 ];
 
 const CONCERNS = [
-  { h: "Cough & Cold?", fee: "₹799", s: "cough cold" },
-  { h: "Period problems?", fee: "₹799", s: "period problems" },
-  { h: "Performance issues in bed?", fee: "₹849", s: "performance in bed" },
-  { h: "Skin problems?", fee: "₹799", s: "skin problems" },
+  { h: "Cough & Cold?", fee: "₹799", s: "cough cold", img: "tablets" },
+  { h: "Period problems?", fee: "₹799", s: "period problems", img: "pregnancy" },
+  { h: "Performance issues in bed?", fee: "₹849", s: "performance in bed", img: "bedroom-calm" },
+  { h: "Skin problems?", fee: "₹799", s: "skin problems", img: "serum" },
 ];
 
 const DOCTORS = [
-  { n: "Dr. Aastha Jain", s: "Obstetrician · 8 years experience" },
-  { n: "Dr. Shalabh Singla", s: "Dermatologist · 9 years experience" },
-  { n: "Dr. Hitesh Viradiya", s: "Dermatologist, Cosmetologist · 11 yrs" },
-  { n: "Dr. Simoni Sarodia", s: "Dermatologist · 13 years experience" },
+  { n: "Dr. Aastha Jain", s: "Obstetrician · 8 years experience", img: "doctor-a" },
+  { n: "Dr. Shalabh Singla", s: "Dermatologist · 9 years experience", img: "doctor-b" },
+  { n: "Dr. Hitesh Viradiya", s: "Dermatologist, Cosmetologist · 11 yrs", img: "doctor-phone" },
+  { n: "Dr. Simoni Sarodia", s: "Dermatologist · 13 years experience", img: "lab" },
 ];
 
 const BENEFITS = [
@@ -80,7 +81,7 @@ export default function VideoConsult() {
                   <span>✔ Free Followup</span>
                 </div>
               </div>
-              <div className="h-vhero__img">🧑‍⚕️</div>
+              <div className="h-vhero__img"><Pic name="doctor-c" /></div>
             </div>
           </div>
         </section>
@@ -96,7 +97,7 @@ export default function VideoConsult() {
             <div className="h-specs">
               {SPECIALITIES.map((s) => (
                 <div className="h-spec" key={s.h}>
-                  <div className="h-spec__circle">{s.icon}</div>
+                  <div className="h-spec__circle"><Pic name={s.img} small /></div>
                   <p>
                     {s.h}
                     <br />
@@ -119,7 +120,7 @@ export default function VideoConsult() {
             <div className="h-clinic">
               {CONCERNS.map((c) => (
                 <div key={c.h} role="button" tabIndex={0} onClick={() => consult(c.s)}>
-                  <div className="h-clinic__img">🩹</div>
+                  <div className="h-clinic__img"><Pic name={c.img} /></div>
                   <h4>{c.h}</h4>
                   <p>{c.fee}</p>
                   <button className="h-consult-link">Consult Now →</button>
@@ -147,7 +148,7 @@ export default function VideoConsult() {
             <div className="h-clinic" style={{ marginTop: 16 }}>
               {DOCTORS.map((d) => (
                 <div key={d.n}>
-                  <div className="h-clinic__img">🧑‍⚕️</div>
+                  <div className="h-clinic__img"><Pic name={d.img} /></div>
                   <h4>{d.n}</h4>
                   <p>{d.s}</p>
                 </div>

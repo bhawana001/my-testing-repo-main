@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Shell, TopBar, Page, Card, Btn, Input, Badge } from "../clones/kit/ui";
 import { BRAND, BASE, PRODUCTS, useStore, money } from "./shared";
+import Pic from "@/app/components/Pic";
 
 export default function Home() {
   const [s] = useStore();
@@ -35,7 +36,7 @@ export default function Home() {
         <div className="ck-grid ck-grid--3">
           {PRODUCTS.map((p) => (
             <Card key={p.id} testId={`tile-${p.id}`}>
-              <div className="ck-thumb" aria-hidden="true">{p.emoji}</div>
+              <div className="ck-thumb" aria-hidden="true"><Pic name={p.img} /></div>
               <div className="ck-strong">{p.title}</div>
               <div className="ck-muted">{p.brand}</div>
               <div style={{ fontSize: 18, fontWeight: 700, margin: "6px 0" }}>{money(p.price)}</div>

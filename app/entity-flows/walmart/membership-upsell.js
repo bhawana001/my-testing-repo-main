@@ -35,7 +35,7 @@ const P = findProduct("p-milk-1");
 const CONFIG = {
   nav: ["Departments", "Grocery", "Walmartly+"], active: "Grocery",
   title: "Checkout",
-  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 2, emoji: "🥛" }, { id: "p-bread-1", name: "Sourdough Loaf", price: 4.99, qty: 1, emoji: "🍞" }],
+  seedCart: [{ id: P.id, name: P.name, price: P.price, qty: 2, img: "milk" }, { id: "p-bread-1", name: "Sourdough Loaf", price: 4.99, qty: 1, img: "bread" }],
   shippingOptions: [{ id: "del", label: "Delivery", price: 7.95, eta: "Today, 5–6 PM" }],
   taxRate: 0, orderPrefix: "WM", primaryStyle: { background: "#0071dc", color: "#fff", borderRadius: 999 },
   payment: { methods: ["card"], allow3ds: false },

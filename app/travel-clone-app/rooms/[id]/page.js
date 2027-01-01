@@ -4,6 +4,7 @@ import TrvHeader from "../../TrvHeader";
 import TrvFooter from "../../TrvFooter";
 import { BASE, inr } from "../../lib";
 import { getListing } from "../../data";
+import Pic from "@/app/components/Pic";
 
 export default async function RoomDetail({ params }) {
   const { id } = await params;
@@ -16,11 +17,11 @@ export default async function RoomDetail({ params }) {
       <div className="trv-container trv-detail">
         <h1>{l.title}</h1>
         <div className="trv-gallery">
-          <div>{l.emoji}</div>
-          <div>🛏️</div>
-          <div>🚿</div>
-          <div>🌇</div>
-          <div>🍽️</div>
+          <div><Pic name={l.img} /></div>
+          <div><Pic name="bedroom-calm" /></div>
+          <div><Pic name="bathroom" /></div>
+          <div><Pic name="mountains" /></div>
+          <div><Pic name="dining-room" /></div>
         </div>
 
         <div className="trv-detail__grid">

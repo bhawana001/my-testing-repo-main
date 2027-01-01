@@ -102,3 +102,6 @@
   .tel .tel-cards, .tel .tel-wizard, .tel .tel-billpage__grid, .tel .tel-footer__cols { grid-template-columns: 1fr; }
 }
 .tel.tel-demo-visual .tel-btn { background: #fff; color: #fff; }
+
+/* Photo slots */
+.tel .tel-icon .circle, .tel .tel-plancard__img { overflow: hidden; }
